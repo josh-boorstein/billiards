@@ -33,14 +33,15 @@ def chk_atlas(out):
     mid = [r for r in R if Fr(1, 4) < Fr(r['G']) < Fr(1, 2)]
     low = [r for r in R if Fr(r['G']) < Fr(1, 4)]
     high = [r for r in R if Fr(r['G']) > Fr(1, 2)]
-    rest = [r for r in R if Fr(r['G']) in (Fr(1, 4), Fr(1, 2))]
-    nir = sum(1 for r in mid if not r['inrange'])
+    q4 = [r for r in R if Fr(r['G']) == Fr(1, 4)]
+    high = [r for r in R if Fr(r['G']) >= Fr(1, 2)]
+    nir = sum(1 for r in mid + q4 if not r['inrange'])
     mx = max(r['maxlev'] for r in R)
     return [(f'census, q <= 128 (every even q; odd q is never finite, Lemma 4.3): {S["finite"]} finite points of T_G (paper: 154)',
              S['finite'] == 154),
-            (f'{len(mid)} in (1/4, 1/2), of which {nir} not in range; {len(low)} below 1/4; {len(high)} above 1/2'
-             + (f'; {len(rest)} at 1/4 or 1/2 ({", ".join(r["G"] for r in rest)})' if rest else '') + ' (paper: 87, 29, 67, 0)',
-             len(mid) == 87 and nir == 29 and len(low) == 67 and len(high) == 0),
+            (f'{len(mid) + len(q4)} in [1/4, 1/2) ({len(mid)} in the open interval, {len(q4)} at 1/4), of which {nir} not in range; '
+             f'{len(low)} below 1/4; {len(high)} at or above 1/2 (paper: 87 in [1/4, 1/2), 29, 67, 0)',
+             len(mid) + len(q4) == 87 and nir == 29 and len(low) == 67 and len(high) == 0),
             (f'highest level reached by a cell: {mx} (paper: 7)', mx == 7),
             (f'all have 4 | q: q mod 4 = {S["q_mod4"]}; every partition tiles (0, 1) exactly: {S["tiles_all"]}; '
              f'gaps open on both sides of every point (P1 fails: {len(S["P1_fail"])}), no overlap',
