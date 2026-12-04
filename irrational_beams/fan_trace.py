@@ -1,4 +1,4 @@
-"""[Deposit] Section 5: the floating-point fan scan in the polygon P (shapes). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: data/scratch/s979/ftrace.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py."""
+"""[Deposit] Section 9: the floating-point fan scan in the polygon P (shapes). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: data/scratch/s979/ftrace.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py."""
 import _setup  # noqa: F401  (deposit: this directory on the path, cwd = irrational_beams/)
 # s979 scratch: FLOAT P-tracer (fast) ⊕ adaptive fan scan. Same geometry as ptrace.py.
 import math

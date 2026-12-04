@@ -1,4 +1,4 @@
-"""[Deposit] Section 5, the census: the grid sweep and the exact stage (exact_row). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s977_connection_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 9, the census: the grid sweep and the exact stage (exact_row). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s977_connection_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
 
 s977 — CONNECTION CENSUS: finite L1 partitions found from their A–O saddle connection (user s977: *we can build the census using
 connections*; queue s976-c, re-scoped).

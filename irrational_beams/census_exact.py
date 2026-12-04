@@ -1,4 +1,4 @@
-"""[Deposit] Section 5 (the census table) and Appendix B (its certification). Paper: "Finite perpendicular-beam partitions at
+"""[Deposit] Section 9 (the census table) and Appendix B (its certification). Paper: "Finite perpendicular-beam partitions at
 irrational angles". New for the deposit: it replaces the research run's three small drivers (exact stage at n <= 4, at n = 6, and a
 retry of the root-isolation failures), which looped census_sweep.exact_row over the sweep's output; the certificate itself is
 census_sweep.exact_row -> exact_partition (research keepers, copied).

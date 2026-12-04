@@ -1,4 +1,4 @@
-"""[Deposit] Section 5: launch-side helper of the tracer. Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s960_launch_side.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 9: launch-side helper of the tracer. Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s960_launch_side.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
 
 s960 keeper (queue s959-a: *is the right triangle's slow N(ε) the right ANGLE or the launch geometry?*): the s959 perpendicular-
 beam N(ε) of one-free-angle triangle families, launched from EACH of the three sides, same instrument (`beam_families.trace_nb`).

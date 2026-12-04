@@ -205,27 +205,37 @@ statements that are not scripted here.
 ## The irrational-angle paper (`irrational_beams/`)
 
 *Finite perpendicular-beam partitions at irrational angles.* The scripts are the research keepers, copied (README), except the
-two marked *new*; `run_all.py` runs them in order and checks each record against the paper's figures. Theorem A, Proposition 4.3
-and everything in §§2–4 are proved by hand; the scripts marked *check* verify steps of those hand proofs and are not part of them.
+ones marked *new*; `run_all.py` runs them in order and checks each record against the paper's figures. Theorems A and B and
+everything in §§2–8 are proved by hand; the scripts marked *check* verify steps of those hand proofs and are not part of them.
+Statement numbers are those of the current version of the paper (§9 is the census, Appendix B the computer-checked steps,
+Appendix C the proof of Proposition 6.3); releases up to v1.5 cite an earlier version, in which the census was §5.
 
 | Statement | Script | Research name |
 |---|---|---|
 | Lemma 4.1 (Appendix B), even `J` — the `201` admissible patterns of the six-term sum (Mann's theorem), their lattices in Hermite normal form (`191` with a constant `≤ 120`, `10` linear in `m`; the only vanishing form `4(m − 2)` at `m = 2`), and the `319` rationals `p′/Q`, `Q ≤ 120`, in the location windows excluded in interval arithmetic (`min |E| ≥ 2.5·10⁻⁵`) | `firr_J_even.py` | `s975_fmj_irrational.py` |
 | Lemma 4.1 (Appendix B), odd `J ≥ 3` — the same, with the sign of the `±(m − 1)` terms changed (`254` rationals, `min |E| ≥ 1.7·10⁻⁴`) | `firr_J_odd.py` | `s976_fmJ_irrational.py` |
-| Section 5, the table — the census points with `n(α) ≤ 6`: `193` found and certified with `n = 2, 4` (rational `x = 2/5, 2/3, 4/5`; `192` distinct angles), `611` found and `609` certified with `n = 6` (rational `x = 2/7, 4/7, 6/7, 8/15`; `x = 0.2446654957, 0.6729409541` uncertified in the root isolation), every irrational point a unit, every count even, minimal polynomials of degrees `1` to `33` | `census_exact.py` (*new*) over `census_sweep.exact_row` → `exact_partition.run_poly`; input `data/census_record.json` | drivers `s978/exact_n4.py`, `s979/exact_n6.py`, `s979/retry_failed.py`; `s977_connection_census.py`, `s973_exact_partition.py` |
-| Section 5, the sweep (`--sweep` only) — the grid `x ∈ [0.1, 0.9]`, step `2.5·10⁻⁵`, `5000` reflections, candidate `A`–`O` coincidences and the floating-point finiteness retest | `census_sweep.py sweep`, `census_retest.py` | `s977_connection_census.py`, `s977/retest.py` |
-| Section 5, second paragraph — of the `192` certified angles with `n ≤ 4`, `6` have one fan (five roots of (F) with `J = 1`, and `x = 2/3`), `184` a fan `(m, m)` and one palindromic fan, `2` a second fan of width `< 0.004` resolved only in part (floating point) | `shapes.py` | `s979/classify_n4.py` (counts rows; see its docstring) |
+| Section 9, the table (Appendix B, the census) — the census points with `n(α) ≤ 6`: `193` found and certified with `n = 2, 4` (rational `x = 2/5, 2/3, 4/5`; `192` distinct angles), `611` found and `609` certified with `n = 6` (rational `x = 2/7, 4/7, 6/7, 8/15`; `x = 0.2446654957, 0.6729409541` uncertified in the root isolation), every irrational point a unit, every count even, minimal polynomials of degrees `1` to `33` | `census_exact.py` (*new*) over `census_sweep.exact_row` → `exact_partition.run_poly`; input `data/census_record.json` | drivers `s978/exact_n4.py`, `s979/exact_n6.py`, `s979/retry_failed.py`; `s977_connection_census.py`, `s973_exact_partition.py` |
+| Section 9, the sweep (`--sweep` only) — the grid `x ∈ [0.1, 0.9]`, step `2.5·10⁻⁵`, `5000` reflections, candidate `A`–`O` coincidences and the floating-point finiteness retest | `census_sweep.py sweep`, `census_retest.py` | `s977_connection_census.py`, `s977/retest.py` |
+| Section 9, second paragraph — of the `192` certified angles with `n ≤ 4`, `6` have one fan (five roots of (F) with `J = 1`, and `x = 2/3`), `184` a fan `(m, m)` and one palindromic fan, `2` a second fan of width `< 0.004` resolved only in part (floating point) | `shapes.py` | `s979/classify_n4.py` (counts rows; see its docstring) |
 | *Check* — Theorem A(ST), Section 4.2: the closed form of `M_{2k}`, the identity for `M_{2j−2}` at the root, `R` increasing, one root per window, and the control at `m = 2j − 2` | `st_count.py` | `s1009_st_count.py` |
 | *Check* — Proposition 4.3 at `m = 3`, Appendix A: the polynomial identities in `σ` and the rational values on `3.16 < σ < 3.17` | `prop_w_m3.py` (*new*) | — |
-| Figure 1 | `figures.py` | `s987_beam2_figures.py` (Figure 1 only) |
+| Theorem 6.2 at small denominators (Appendix B) — at the twelve finite points of `T_G` with denominator `≤ 24` (`5/24`, `3/16`, `1/16`, `7/24`, (F) `J = 1, 2, 3`, (ST) `j = 2, …, 6`) the limit calculus in exact rational arithmetic: the cells tile `(0, 1)`, every constraint at both ends of every cell ((H1)–(H3), strict (H5)), `γ′(e*)` ((H4)); at `3/16`, `1/16` three tight constraints at each end of the gluing cell, the designated pair (`O`-graze, `A`-graze at hit `10`, resp. `14`; `γ′(e*) = −24`, `−40`), the third constraint slack at order `α²` (`73/512`, `23/512`); `e₂` symbolic and nonzero at all twelve; Example 6.6 (`e₂ = 45/128` at `3/8`); the `κ` of Section 9 (`−0.0596`, `−0.218`, `0.152`, `0.0428`); controls (no limit tiling at any `e`) | `lift_check.py`, `lift_twelve.py` (*new*, the checks against the printed figures, and `γ′` at `3/16`, `1/16`) | `s979_lift.py` |
+| Section 9, near finite points of the limit — `q ≤ 60`: `37` in-range finite points of `T_G`, `30` non-degenerate (`28` strict ⊕ `3/16`, `1/16` through (H5)), the other `7` all below `1/4` (three with two doubly tight cells, two with four tight constraints at each end of one cell); the five not in range in `(1/4, 1/2)`; the upper strip of scale `1`, `q ≤ 240`: nine finite points staying at the scale, five non-degenerate with `κ ≠ 0` | `limit_census.py 60`, `limit_points.py` (*new*, a thin driver) | `s979_limit_census.py`; the upper-strip list from `data/scratch/s1004/step2/lift_strips.py` (room normal form; decided here by the exact splitting) |
+| Proposition 6.3, Remark 6.4 (Appendix B, *Effective thresholds*; Appendix C) — `M_eff` at the `59` non-degenerate points (ten of the twelve, `25` points of `(1/6, 1/4)`, `24` class points at `K = −1, …, 2`): the cleared constraints as exact combinations of `1`, `W_x`, `C_x`; (a)–(c) in rational arithmetic, `r ∈ {1/2, …, 1/64}` capped at `min(e*, 2 − e*)/2`; the assertion that the constraints omitted in (c) are exactly those named; the control (remainder bounds against the exact values at `50` digits in the panels `M_eff, M_eff + 4, …, M_eff + 40` and `m = 1000`; none exceeded); `M_eff / threshold` from `1.6` to `7.5`; `M_eff = 5` at `3/8` | `effective_M.py` (`--full`; record `data/effective_M_record.json`), `effective_M_sample.py` (*new*, the default run's sample of `19`) | `s1012_effective_M.py` |
+| Remark 6.4, the numerical threshold (not part of any proof) — the least panel from which the partition at the true gluing root is finite with fans `Σ` (families: every `m ≤ 400` and `600`, …, `10⁴`; census: `m ≤ 150` and `300`, `1000`, `3000`); on the class it is `1 − min δ` at all `24`; the second-order prediction within one panel at the `49` census points (`47` exact) | `lift_threshold.py` (families), `threshold_predict.py`; the census points' thresholds from the research record `data/lift_threshold_census.json` | `s1012_lift_threshold.py`, `s1012_lift_predict.py` |
+| Figures 1 and 2 (the polygon `P`; Example 6.6) | `figures.py` | `s987_beam2_figures.py` (its Figures 1 and 3) |
 
 Helpers, imported by the scripts above: `beam_families.py` (`s959_beam_families.py`, the floating-point beam tracer, which
 proposes), `launch_side.py` (`s960_launch_side.py`), `coincidence_census.py` (`s973_coincidence_census.py`, the retest),
 `fan_identity.py` (`s977_fan_identity.py`, exact height polynomials of a word), `fan_trace.py` (`s979/ftrace.py`, the
-floating-point fan scan in the polygon `P`).
+floating-point fan scan in the polygon `P`), `lift_shapes.py` (`s990_lift_check.py`, the cells of `T_G` at a rational `G`).
 
 ⚠ **Scope.** The census is a measurement: the sweep proposes in floating point, and the paper says it is neither complete nor
-saturated at `n = 6`. What is certified is each listed point, exactly.
+saturated at `n = 6`. What is certified is each listed point, exactly. The numerical threshold of Remark 6.4 is a 40-digit
+check at finitely many panels, not part of any proof; the census-mode thresholds (`49` points) are shipped as the research record
+and not recomputed here (`lift_threshold.py census` needs research inputs not in the deposit). Not scripted here: the panels in
+which the four families of Section 9 and the points `7/32`, `3/40`, `5/28`, … were traced in floating point, and the measured
+`(G − G*)m²` values Section 9 and Example 6.6 compare `κ` with.
 
 ## The beam note (`beam_note/`)
 
@@ -243,3 +253,29 @@ floating-point tracer, which proposes the words), `launch_side.py` (`s960_launch
 
 ⚠ **Scope.** Remark 5.3's 60-digit traces of the leaves across the boundary at the two angles of Proposition A.1 are numerical
 observations in the note and are not in this directory.
+
+## The limit-map paper (`tg_limit_map/`)
+
+*The limit map of perpendicular beams in right triangles: rooms, scales and finite points.* The paper's proofs use no
+computation; this directory reproduces its measurements (Section 9, the remark after Corollary 5.2) and Figure 1. The scripts are
+the research keepers, copied (README), except the four marked *new*; `run_all.py` runs them in order and checks each record
+against the paper's figures.
+
+| Statement | Script | Research name |
+|---|---|---|
+| Section 9, the census — `q ≤ 128`: `154` finite points of `T_G` (`87` in `(1/4, 1/2)`, `29` of them not in range; `67` below `1/4`; none above `1/2`); highest level `7`; all `4 \| q` | `finite_atlas.py 128` | `s1021_finite_atlas.py` |
+| Section 9, the census — the gaps alternate, the total kink is an odd multiple of `q/2` (Theorems 5.1, 5.4 checked at the `154`); `𝒦 = 1` at `99`, `𝒦 ∈ {1, 3, 5, 7, 9, 11, 13, 17, 19, 33}`; kinked cells `1` at `134`, `2` at `18`, `3` at `2` | `gap_alternation.py` | `s1049_gap_alternation.py` |
+| Remark after Corollary 5.2 — `η = 1/(qA_*)` exact at `\|G − G*\| = η` at all `154`, failing at `2η` at `98` (within a factor `16`); Corollary 7.6's cell count checked on the class | `count_eta.py` (helper `class_k1.py`) | `s1055_count_eta.py` (`s1052_class_k1.py`) |
+| Section 9, not in range — `q ≤ 60`: `15/52`, `19/56`, `19/52`, `13/32`, `19/44`; none of the `140` points of their predicted towers has the predicted cells | `towers_overstep.py` (*new*, a thin driver) over `selfsim_towers.py` (whole run `--full`) | `s980_selfsim_towers.py` (stage T2) |
+| Section 9, above `1/2` — at even `q` the launches of `(e − 1, 1)` that never close have measure exactly `2/q` (`144` values of `G`, `q ≤ 80`) | `above_half.py` (helper `tg_class.py`) | `data/scratch/s993/audit/audit_above.py` (the audit of the `G > 1/2` theorem), `s983_tg_class.py` |
+| Section 9, beyond the bottom strips — the upper strips of `K = 1, 2, 3`: `21`, `12`, `8` finite points staying at the scale, `q ≤ 500` | `upper_census.py` (helpers `upper_lib.py`, `ak_lib.py`) | `data/scratch/s1004/audit_b/t2_census.py` (`lib_b.py`, `audit/lib.py`): the independent audit's census T2 |
+| Section 9, beyond the bottom strips — one room up: `11`, `5`, `2` finite points for `K = 0, 1, 2` (`q ≤ 300, 400, 500`) against `25`, `13`, `8` class points; the recurring expansions `[c_K; 4, 3]` (`13/136`, `13/292`, `13/500`), `[c_K; 2, 7]`, `[c_K; 2, 1, 1, 2]`, `[c_K; 1, 2, 1, 3]`; `[11; 2, 5]`, `[19; 2, 3]` finite, `[5; 2, 5]`, `[5; 2, 3]`, `[11; 2, 3]`, `[19; 2, 7]` not | `strip_census.py`, `recurring_tails.py` (*new*, a thin driver; helper `inrange_levels.py`) | `data/scratch/s1006/census.py`, `s1006_inrange_levels.py` |
+| Figure 1 | `fig_scales.py` | `s1007_fig_scales.py` |
+
+Helpers: `limit_census.py` (`s979_limit_census.py`, the exact splitting `split_fans` of the leg at a rational `G`) and
+`lift_check.py` (`s979_lift.py`), the same files as in `irrational_beams/`.
+
+⚠ **Scope.** Every statement here is a measurement and the paper labels it so: finitely many `G`, exact arithmetic at each,
+with a cap on the number of steps (a point whose leg is still open at the cap counts as not finite; the census scripts report
+how many verdicts the cap decided). The census of Section 9 tests even `q` only (odd `q` is never finite, Lemma 4.3). Three of
+the research sources are scratch scripts (an audit's census and two scratch drivers), copied as they ran.

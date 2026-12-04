@@ -1,4 +1,4 @@
-"""[Deposit] Section 5: exact height polynomials of a word. Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s977_fan_identity.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 9: exact height polynomials of a word. Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s977_fan_identity.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
 
 s977 — THE FAN IDENTITY OF EACH FINITE POINT, AS POLYNOMIALS: which R-images are the fan centres, and which equations does
 the geometry impose? (queue s976-d; user s977: *realisability of the conditions imposed by geometry must play a role in the units

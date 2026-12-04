@@ -1,4 +1,4 @@
-"""[Deposit] Section 5: the floating-point beam tracer (proposes; the exact code decides). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s959_beam_families.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 9: the floating-point beam tracer (proposes; the exact code decides). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s959_beam_families.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
 
 s959 keeper (user: *the natural question is whether non-right triangles and other polygons show similar [γ = 1] behaviour —
 do we have the tools?* → *yes* to building the tracer): N(ε) of the PERPENDICULAR-BEAM partition, for triangle families beyond

@@ -1,0 +1,730 @@
+{
+ "families": [
+  {
+   "name": "ST1",
+   "ok": true,
+   "estar": "1/2",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    0
+   ],
+   "gprime": "-2",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "0",
+     "hi": "1",
+     "tight_lo": [
+      "p0>0",
+      "t2>-1"
+     ],
+     "tight_hi": [
+      "s<1",
+      "dir2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "F2",
+   "ok": true,
+   "estar": "1/6",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    0
+   ],
+   "gprime": "-6",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "1/3",
+     "hi": "1",
+     "tight_lo": [
+      "dir2",
+      "t4>-1"
+     ],
+     "tight_hi": [
+      "s<1",
+      "dir3"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "0",
+     "hi": "1/3",
+     "tight_lo": [
+      "p0>0"
+     ],
+     "tight_hi": [
+      "dir2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ST2",
+   "ok": true,
+   "estar": "3/4",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    1
+   ],
+   "gprime": "-4",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "1/2",
+     "hi": "1",
+     "tight_lo": [
+      "t2>-1"
+     ],
+     "tight_hi": [
+      "s<1"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "0",
+     "hi": "1/2",
+     "tight_lo": [
+      "p0>0",
+      "t4>-1"
+     ],
+     "tight_hi": [
+      "t2<1",
+      "dir6"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ST3",
+   "ok": true,
+   "estar": "5/6",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    2
+   ],
+   "gprime": "-6",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "2/3",
+     "hi": "1",
+     "tight_lo": [
+      "t2>-1"
+     ],
+     "tight_hi": [
+      "s<1"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "1/3",
+     "hi": "2/3",
+     "tight_lo": [
+      "t4>-1"
+     ],
+     "tight_hi": [
+      "t2<1"
+     ]
+    },
+    {
+     "fan": 2,
+     "lo": "0",
+     "hi": "1/3",
+     "tight_lo": [
+      "p0>0",
+      "t6>-1"
+     ],
+     "tight_hi": [
+      "t4<1",
+      "dir10"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ST4",
+   "ok": true,
+   "estar": "7/8",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    3
+   ],
+   "gprime": "-8",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "3/4",
+     "hi": "1",
+     "tight_lo": [
+      "t2>-1"
+     ],
+     "tight_hi": [
+      "s<1"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "1/2",
+     "hi": "3/4",
+     "tight_lo": [
+      "t4>-1"
+     ],
+     "tight_hi": [
+      "t2<1"
+     ]
+    },
+    {
+     "fan": 2,
+     "lo": "1/4",
+     "hi": "1/2",
+     "tight_lo": [
+      "t6>-1"
+     ],
+     "tight_hi": [
+      "t4<1"
+     ]
+    },
+    {
+     "fan": 3,
+     "lo": "0",
+     "hi": "1/4",
+     "tight_lo": [
+      "p0>0",
+      "t8>-1"
+     ],
+     "tight_hi": [
+      "t6<1",
+      "dir14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ST5",
+   "ok": true,
+   "estar": "9/10",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    4
+   ],
+   "gprime": "-10",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "4/5",
+     "hi": "1",
+     "tight_lo": [
+      "t2>-1"
+     ],
+     "tight_hi": [
+      "s<1"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "3/5",
+     "hi": "4/5",
+     "tight_lo": [
+      "t4>-1"
+     ],
+     "tight_hi": [
+      "t2<1"
+     ]
+    },
+    {
+     "fan": 2,
+     "lo": "2/5",
+     "hi": "3/5",
+     "tight_lo": [
+      "t6>-1"
+     ],
+     "tight_hi": [
+      "t4<1"
+     ]
+    },
+    {
+     "fan": 3,
+     "lo": "1/5",
+     "hi": "2/5",
+     "tight_lo": [
+      "t8>-1"
+     ],
+     "tight_hi": [
+      "t6<1"
+     ]
+    },
+    {
+     "fan": 4,
+     "lo": "0",
+     "hi": "1/5",
+     "tight_lo": [
+      "p0>0",
+      "t10>-1"
+     ],
+     "tight_hi": [
+      "t8<1",
+      "dir18"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ST6",
+   "ok": true,
+   "estar": "11/12",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    5
+   ],
+   "gprime": "-12",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "5/6",
+     "hi": "1",
+     "tight_lo": [
+      "t2>-1"
+     ],
+     "tight_hi": [
+      "s<1"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "2/3",
+     "hi": "5/6",
+     "tight_lo": [
+      "t4>-1"
+     ],
+     "tight_hi": [
+      "t2<1"
+     ]
+    },
+    {
+     "fan": 2,
+     "lo": "1/2",
+     "hi": "2/3",
+     "tight_lo": [
+      "t6>-1"
+     ],
+     "tight_hi": [
+      "t4<1"
+     ]
+    },
+    {
+     "fan": 3,
+     "lo": "1/3",
+     "hi": "1/2",
+     "tight_lo": [
+      "t8>-1"
+     ],
+     "tight_hi": [
+      "t6<1"
+     ]
+    },
+    {
+     "fan": 4,
+     "lo": "1/6",
+     "hi": "1/3",
+     "tight_lo": [
+      "t10>-1"
+     ],
+     "tight_hi": [
+      "t8<1"
+     ]
+    },
+    {
+     "fan": 5,
+     "lo": "0",
+     "hi": "1/6",
+     "tight_lo": [
+      "p0>0",
+      "t12>-1"
+     ],
+     "tight_hi": [
+      "t10<1",
+      "dir22"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WF4",
+   "ok": false,
+   "why": "empty fan at e*"
+  },
+  {
+   "name": "F3",
+   "ok": true,
+   "estar": "1/12",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    0
+   ],
+   "gprime": "-12",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "1/2",
+     "hi": "1",
+     "tight_lo": [
+      "dir3",
+      "t6>-1"
+     ],
+     "tight_hi": [
+      "s<1",
+      "dir4"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "1/6",
+     "hi": "1/2",
+     "tight_lo": [
+      "dir2"
+     ],
+     "tight_hi": [
+      "dir3"
+     ]
+    },
+    {
+     "fan": 2,
+     "lo": "0",
+     "hi": "1/6",
+     "tight_lo": [
+      "p0>0"
+     ],
+     "tight_hi": [
+      "dir2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WF-2",
+   "ok": true,
+   "estar": "5/12",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    0
+   ],
+   "gprime": "-12",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "5/6",
+     "hi": "1",
+     "tight_lo": [
+      "dir2",
+      "t6>-1"
+     ],
+     "tight_hi": [
+      "s<1",
+      "dir5"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "0",
+     "hi": "5/6",
+     "tight_lo": [
+      "p0>0"
+     ],
+     "tight_hi": [
+      "dir2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "WF-4",
+   "ok": false,
+   "why": "empty fan at e*"
+  },
+  {
+   "name": "N3",
+   "ok": false,
+   "estar": "3/8",
+   "tiles": true,
+   "pattern": false,
+   "glue_fan": [],
+   "gprime": "None",
+   "shared": true,
+   "degenerate": [
+    {
+     "fan": 0,
+     "lo": [
+      "dir2",
+      "t4>-1",
+      "t10>-1"
+     ],
+     "hi": [
+      "s<1",
+      "t6<1",
+      "dir9"
+     ]
+    }
+   ],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "3/4",
+     "hi": "1",
+     "tight_lo": [
+      "dir2",
+      "t4>-1",
+      "t10>-1"
+     ],
+     "tight_hi": [
+      "s<1",
+      "t6<1",
+      "dir9"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "0",
+     "hi": "3/4",
+     "tight_lo": [
+      "p0>0"
+     ],
+     "tight_hi": [
+      "dir2"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Y",
+   "ok": true,
+   "estar": "7/12",
+   "tiles": true,
+   "pattern": true,
+   "glue_fan": [
+    1
+   ],
+   "gprime": "-12",
+   "shared": true,
+   "degenerate": [],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "1/6",
+     "hi": "1",
+     "tight_lo": [
+      "t2>-1"
+     ],
+     "tight_hi": [
+      "s<1"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "0",
+     "hi": "1/6",
+     "tight_lo": [
+      "p0>0",
+      "t12>-1"
+     ],
+     "tight_hi": [
+      "t2<1",
+      "dir14"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Z",
+   "ok": false,
+   "estar": "1/8",
+   "tiles": true,
+   "pattern": false,
+   "glue_fan": [],
+   "gprime": "None",
+   "shared": true,
+   "degenerate": [
+    {
+     "fan": 0,
+     "lo": [
+      "dir3",
+      "t4>-1",
+      "t14>-1"
+     ],
+     "hi": [
+      "s<1",
+      "t10<1",
+      "dir12"
+     ]
+    }
+   ],
+   "ends": [
+    {
+     "fan": 0,
+     "lo": "3/4",
+     "hi": "1",
+     "tight_lo": [
+      "dir3",
+      "t4>-1",
+      "t14>-1"
+     ],
+     "tight_hi": [
+      "s<1",
+      "t10<1",
+      "dir12"
+     ]
+    },
+    {
+     "fan": 1,
+     "lo": "1/4",
+     "hi": "3/4",
+     "tight_lo": [
+      "dir2"
+     ],
+     "tight_hi": [
+      "dir3"
+     ]
+    },
+    {
+     "fan": 2,
+     "lo": "0",
+     "hi": "1/4",
+     "tight_lo": [
+      "p0>0"
+     ],
+     "tight_hi": [
+      "dir2"
+     ]
+    }
+   ]
+  }
+ ],
+ "controls": [
+  {
+   "name": "hybrid",
+   "tiling_e": [],
+   "n": 0
+  },
+  {
+   "name": "N4",
+   "tiling_e": [],
+   "n": 0
+  },
+  {
+   "name": "N5",
+   "tiling_e": [],
+   "n": 0
+  }
+ ],
+ "second_order": [
+  {
+   "name": "ST1",
+   "e2": "3/16",
+   "kappa": 0.23131885315053186
+  },
+  {
+   "name": "F2",
+   "e2": "25/432",
+   "kappa": 0.07139470776250983
+  },
+  {
+   "name": "ST2",
+   "e2": "45/128",
+   "kappa": 0.4337228496572472
+  },
+  {
+   "name": "ST3",
+   "e2": "665/1296",
+   "kappa": 0.6330330754942538
+  },
+  {
+   "name": "ST4",
+   "e2": "693/1024",
+   "kappa": 0.8349164855902008
+  },
+  {
+   "name": "ST5",
+   "e2": "1683/2000",
+   "kappa": 1.038159012939587
+  },
+  {
+   "name": "ST6",
+   "e2": "10439/10368",
+   "kappa": 1.2421489238880667
+  },
+  {
+   "name": "F3",
+   "e2": "49/1728",
+   "kappa": 0.03498340680362982
+  },
+  {
+   "name": "WF-2",
+   "e2": "-167/3456",
+   "kappa": -0.059614580981695704
+  },
+  {
+   "name": "N3",
+   "e2": "-181/1024",
+   "kappa": -0.21806621052211594,
+   "t4>-1": {
+    "order0": "0",
+    "order1": "73/512",
+    "slack_m2": 0.3517974224997672
+   },
+   "t6<1": {
+    "order0": "0",
+    "order1": "73/512",
+    "slack_m2": 0.3517974224997672
+   }
+  },
+  {
+   "name": "Y",
+   "e2": "1279/10368",
+   "kappa": 0.15218971871375012
+  },
+  {
+   "name": "Z",
+   "e2": "71/2048",
+   "kappa": 0.042769892118978546,
+   "t4>-1": {
+    "order0": "0",
+    "order1": "23/512",
+    "slack_m2": 0.11084028380129651
+   },
+   "t10<1": {
+    "order0": "0",
+    "order1": "23/512",
+    "slack_m2": 0.11084028380129651
+   }
+  }
+ ]
+}

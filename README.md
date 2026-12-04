@@ -1,8 +1,8 @@
 # Billiards in triangles and polygons — code deposit
 
-Exact-arithmetic code supporting nine papers — three on rational right triangles, three on right
-triangles whose angle is an irrational multiple of `π`, two on rational triangles in general and one on rational
-polygons:
+Exact-arithmetic code supporting ten papers — three on rational right triangles, three on right
+triangles whose angle is an irrational multiple of `π`, one on the limit map of perpendicular beams in right triangles, two on
+rational triangles in general and one on rational polygons:
 
 - **The orphan theorem: degenerate perpendicular orbits in rational right triangles** —
   `lib/` + `orphan/` (Hexagon, hexagon:2611.00191)
@@ -18,7 +18,8 @@ polygons:
   `lib/` + `triangles/` (Hexagon, hexagon:2611.00726)
 - **Perpendicular billiards in rational polygons of odd denominator** — `odd_polygons/` (in preparation)
 - **Finite perpendicular-beam partitions at irrational angles** — `irrational_beams/` (in preparation)
-- **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (in preparation)
+- **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (Hexagon, hexagon:2612.00369)
+- **The limit map of perpendicular beams in right triangles: rooms, scales and finite points** — `tg_limit_map/` (in preparation)
 
 `MANIFEST.md` maps each script to the statement it supports.
 
@@ -264,19 +265,23 @@ the control family of Example 4.7, the analysis of the six exceptions in Remark 
 ## The irrational-angle paper: `irrational_beams/`
 
 ```sh
-.venv/bin/python irrational_beams/run_all.py           # the census re-certified on a 27-point sample (see below)
-.venv/bin/python irrational_beams/run_all.py --full    # all 804 census points re-certified (about four hours, two cores)
+.venv/bin/python irrational_beams/run_all.py           # the census on a 27-point sample, M_eff on a 19-point sample (see below; about 25 minutes)
+.venv/bin/python irrational_beams/run_all.py --full    # all 804 census points and all 59 M_eff points recomputed (about five hours)
 .venv/bin/python irrational_beams/run_all.py --sweep   # the census sweep itself re-run first (about an hour more)
 ```
 
-This paper's theorems are proved by hand; its computer-assisted steps are Lemma 4.1 (the irrationality of the roots of (F) for
-`J ≥ 2`: Mann's theorem, an enumeration of `201` patterns, and interval arithmetic at the few small denominators it leaves) and
-the certified census of Section 5. Like `triangles/`, **`irrational_beams/` is not a port:** its scripts are the research keepers,
-copied verbatim except for their imports of each other (renamed to the names in `MANIFEST.md`), their paths (records to
-`irrational_beams/data/`, figures to `irrational_beams/figs/`) and a first docstring paragraph naming the research file. The
-directory is self-contained (nothing from `lib/`). Two scripts are new: `census_exact.py`, the driver that re-certifies census
-points (it replaces three small research drivers), and `prop_w_m3.py`, a symbolic check of the hand proof of Proposition 4.3 at
-`m = 3`; `st_count.py` checks the uniqueness and beam-count steps of Theorem A(ST) against the raw recursion.
+This paper's theorems are proved by hand; its computer-assisted steps (Appendix B) are Lemma 4.1 (the irrationality of the roots
+of (F) for `J ≥ 2`: Mann's theorem, an enumeration of `201` patterns, and interval arithmetic at the few small denominators it
+leaves), the certified census of Section 9, Theorem 6.2's hypotheses at the twelve finite points of `T_G` with denominator
+`≤ 24`, and the effective thresholds `M_eff` of Proposition 6.3. Like `triangles/`, **`irrational_beams/` is not a port:** its
+scripts are the research keepers, copied verbatim except for their imports of each other (renamed to the names in `MANIFEST.md`),
+their paths (records to `irrational_beams/data/`, figures to `irrational_beams/figs/`) and a first docstring paragraph naming the
+research file. The directory is self-contained (nothing from `lib/`). Six scripts are new: `census_exact.py`, the driver that
+re-certifies census points (it replaces three small research drivers); `prop_w_m3.py`, a symbolic check of the hand proof of
+Proposition 4.3 at `m = 3`; `lift_twelve.py` and `limit_points.py`, thin checks of the printed figures over the lift keepers'
+output; `effective_M_sample.py`, the default run's sample of the `M_eff` computation. `st_count.py` checks the uniqueness and
+beam-count steps of Theorem A(ST) against the raw recursion. Statement numbers follow the current version of the paper; releases
+up to v1.5 were written for an earlier version, in which the census was Section 5.
 
 **The census.** `census_sweep.py` splits the leg at each angle of the grid `x = 2α/π ∈ [0.1, 0.9]`, step `2.5·10⁻⁵`, up to
 `5000` reflections, and solves each nearby pair of an `A`-graze and an `O`-graze for an `A`–`O` coincidence; `census_retest.py`
@@ -290,6 +295,20 @@ rows (three of them were certified by the research run's retry, which never wrot
 recomputes them), its eight rational points and every 60th other point, and reads the rest from the record; `--full`
 re-certifies all `804`. `shapes.py` is the floating-point fan scan behind the paper's description of the shapes; it certifies
 nothing, as the paper says.
+
+**The lift.** `lift_check.py` runs the limit calculus of Section 5 in exact rational arithmetic at the twelve finite points of
+`T_G` with denominator `≤ 24` (research family names in its docstring): the cells, their tiling of `(0, 1)`, every constraint at
+both ends of every cell, `γ′(e*)`, and the second-order coefficient `e₂` symbolically (sympy); `lift_twelve.py` checks the
+paper's figures on its record. `limit_census.py 60` is the census of in-range finite points of `T_G` with `q ≤ 60`, and
+`limit_points.py` checks Section 9's counts on it (and on two small exact scans of its own). `effective_M.py` computes
+`M_eff(Σ)` of Proposition 6.3 in rational arithmetic at `59` points, asserts that the constraints it omits are exactly those of
+Appendix C, and runs the control at `50` digits; it takes about half an hour, so the default run recomputes a sample of `19`
+points (`effective_M_sample.py`, which compares every row with the research record `data/effective_M_record.json`, and runs the
+omitted-constraint assertion at all `59`) and checks the paper's figures over all `59` on the record; `--full` recomputes all
+`59`. The numerical thresholds `M_eff` is compared with (`lift_threshold.py`) and their second-order prediction
+(`threshold_predict.py`) are 40- and 50-digit checks at finitely many panels, not part of any proof; every run recomputes the
+named families' thresholds and the prediction, and reads the census points' thresholds from the research record
+`data/lift_threshold_census.json` (their selection needs research code not in the deposit).
 
 ## The beam note: `lib/` and `beam_note/`
 
@@ -316,6 +335,26 @@ and re-checks what it prints (the exact chain, the fan pairing, the decimals, an
 50 digits, certifies the perpendicular period-7338 cylinder found across its lower end and checks that the two boundary lines
 coincide exactly. `data/certificates_c944.txt` gives the two cylinders' strips, direction and words as text.
 
+## The limit-map paper: `tg_limit_map/`
+
+```sh
+.venv/bin/python tg_limit_map/run_all.py           # every measurement of Section 9 and Figure 1 (about twelve minutes)
+.venv/bin/python tg_limit_map/run_all.py --full    # also the whole tower census of the research run (about fifteen minutes more)
+```
+
+The paper's proofs use no computation; this directory reproduces what it reports as measured — Section 9 (the census of finite
+points of `T_G` with `q ≤ 128`, the points not in range and their towers, the measure `2/q` above `1/2`, the upper strips and the
+finite points one room up) and the remark after Corollary 5.2 — and draws Figure 1. Like `irrational_beams/`,
+**`tg_limit_map/` is not a port:** its scripts are the research keepers, copied verbatim except for their imports (renamed to the
+names in `MANIFEST.md`), their paths (records to `tg_limit_map/data/`, the figure to `tg_limit_map/figs/`) and a first docstring
+paragraph naming the research file. Three of them are scratch scripts of the research project, copied as they ran: the census
+of the upper strips is an independent audit's (`upper_census.py`), and so is the check of the measure `2/q` (`above_half.py`);
+the census of the bottom and middle strips is a scratch driver (`strip_census.py`).
+Two scripts are new thin drivers: `towers_overstep.py` runs the tower stage of `selfsim_towers.py` over the five seeds that are
+not in range (the whole research run, every `G ∈ (1/4, 1/2)` with `q ≤ 200`, is `--full`), and `recurring_tails.py` checks the
+expansions that recur from one scale to the next. Every verdict is exact arithmetic at a finite step cap; where the cap decides
+a verdict the script says how often. `limit_census.py` and `lift_check.py` are the same files as in `irrational_beams/`.
+
 ## Layout
 
 ```
@@ -329,6 +368,7 @@ triangles/    the prime-denominator paper
 odd_polygons/ the odd-denominator polygon paper
 irrational_beams/ the irrational-angle paper
 beam_note/    the beam note
+tg_limit_map/ the limit-map paper
 MANIFEST.md   script → paper statement
 ```
 

@@ -1,4 +1,4 @@
-"""[Deposit] Figure 1 (the polygon P, Section 3.1). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s987_beam2_figures.py (which draws the figures of the companion paper; its Figure 1 is this paper's Figure 1), copied verbatim except the output path (figs/ under irrational_beams/), save() no longer copying into the paper's source tree, and the main block drawing Figure 1 only. Run through run_all.py.
+"""[Deposit] Figures 1 and 2 (the polygon P, Section 3; Example 6.6). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s987_beam2_figures.py (which draws the figures of the companion paper; its Figures 1 and 3 are this paper's Figures 1 and 2, files fig1.pdf and fig3.pdf in both), copied verbatim except the output path (figs/ under irrational_beams/), save() no longer copying into the paper's source tree, and the main block drawing those two figures only. fig3() asserts its content first (the step sequences of Theorem A(ST) at j = 2, m = 4, and the two limit cells (0, 1/2), hit 6, and (1/2, 1), hit 2, at e* = 3/4). Run through run_all.py.
 
 s987 (`s974-b`): the three figures of paper 2 (`tex/beam2/beam2.tex`).
 
@@ -426,4 +426,5 @@ def fig4():
 
 if __name__ == '__main__':
     fig1()
+    fig3()
     print('ALL OK')

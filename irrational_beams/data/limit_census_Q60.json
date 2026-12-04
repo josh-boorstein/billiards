@@ -1,0 +1,1029 @@
+[
+{
+"G": "1/4",
+"q": 4,
+"nfans": 1,
+"shape": [
+"m m"
+],
+"hits": [
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-2",
+"degenerate": []
+},
+{
+"G": "3/8",
+"q": 8,
+"nfans": 2,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m"
+],
+"hits": [
+2,
+6
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-4",
+"degenerate": []
+},
+{
+"G": "1/12",
+"q": 12,
+"nfans": 2,
+"shape": [
+"m -m -m m",
+"m m"
+],
+"hits": [
+4,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-6",
+"degenerate": []
+},
+{
+"G": "5/12",
+"q": 12,
+"nfans": 3,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-6",
+"degenerate": []
+},
+{
+"G": "1/16",
+"q": 16,
+"nfans": 3,
+"shape": [
+"m -m m m -m-1 -m-2 -m-2 -m-2 -m-2 -m-1 m m -m m",
+"m -m -m m",
+"m m"
+],
+"hits": [
+14,
+4,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"dir3",
+"t4>-1",
+"t14>-1"
+],
+"hi": [
+"s<1",
+"t10<1",
+"dir12"
+]
+}
+]
+},
+{
+"G": "3/16",
+"q": 16,
+"nfans": 2,
+"shape": [
+"m -m -m-1 -m-2 -m-3 -m-3 -m-2 -m-1 -m m",
+"m m"
+],
+"hits": [
+10,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"dir2",
+"t4>-1",
+"t10>-1"
+],
+"hi": [
+"s<1",
+"t6<1",
+"dir9"
+]
+}
+]
+},
+{
+"G": "7/16",
+"q": 16,
+"nfans": 4,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-8",
+"degenerate": []
+},
+{
+"G": "9/20",
+"q": 20,
+"nfans": 5,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-10",
+"degenerate": []
+},
+{
+"G": "1/24",
+"q": 24,
+"nfans": 3,
+"shape": [
+"m -m m m -m m",
+"m -m -m m",
+"m m"
+],
+"hits": [
+6,
+4,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-12",
+"degenerate": []
+},
+{
+"G": "5/24",
+"q": 24,
+"nfans": 2,
+"shape": [
+"m -m -m-1 -m-1 -m m",
+"m m"
+],
+"hits": [
+6,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-12",
+"degenerate": []
+},
+{
+"G": "7/24",
+"q": 24,
+"nfans": 2,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-3 m-2 m-2 m-2 m-1 m"
+],
+"hits": [
+2,
+14
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-12",
+"degenerate": []
+},
+{
+"G": "11/24",
+"q": 24,
+"nfans": 6,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-12",
+"degenerate": []
+},
+{
+"G": "5/28",
+"q": 28,
+"nfans": 3,
+"shape": [
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m m"
+],
+"hits": [
+18,
+14,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"t8>-1",
+"t18>-1"
+],
+"hi": [
+"s<1",
+"t10<1"
+]
+},
+{
+"fan": 1,
+"lo": [
+"dir2",
+"t6>-1"
+],
+"hi": [
+"t8<1",
+"dir13"
+]
+}
+]
+},
+{
+"G": "13/28",
+"q": 28,
+"nfans": 7,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-14",
+"degenerate": []
+},
+{
+"G": "3/32",
+"q": 32,
+"nfans": 3,
+"shape": [
+"m -m -m m",
+"m -m -m m-1 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-1 -m -m m",
+"m m"
+],
+"hits": [
+4,
+18,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-16",
+"degenerate": []
+},
+{
+"G": "7/32",
+"q": 32,
+"nfans": 2,
+"shape": [
+"m -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m",
+"m m"
+],
+"hits": [
+26,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"dir2",
+"t10>-1",
+"t26>-1"
+],
+"hi": [
+"s<1",
+"t16<1",
+"dir25"
+]
+}
+]
+},
+{
+"G": "15/32",
+"q": 32,
+"nfans": 8,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-16",
+"degenerate": []
+},
+{
+"G": "17/36",
+"q": 36,
+"nfans": 9,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30,
+34
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-18",
+"degenerate": []
+},
+{
+"G": "1/40",
+"q": 40,
+"nfans": 4,
+"shape": [
+"m -m m -m -m m -m m",
+"m -m m m -m m",
+"m -m -m m",
+"m m"
+],
+"hits": [
+8,
+6,
+4,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-20",
+"degenerate": []
+},
+{
+"G": "3/40",
+"q": 40,
+"nfans": 3,
+"shape": [
+"m -m m m-1 m-2 m-2 m-1 -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-8 -m-9 -m-10 -m-11 -m-11 -m-10 -m-9 -m-8 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m-1 m-2 m-2 m-1 m -m m",
+"m -m -m m",
+"m m"
+],
+"hits": [
+38,
+4,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"dir3",
+"t18>-1",
+"t38>-1"
+],
+"hi": [
+"s<1",
+"t20<1",
+"dir36"
+]
+}
+]
+},
+{
+"G": "7/40",
+"q": 40,
+"nfans": 4,
+"shape": [
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-8 -m-9 -m-10 -m-11 -m-11 -m-10 -m-9 -m-8 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-8 -m-9 -m-9 -m-8 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m m"
+],
+"hits": [
+26,
+22,
+18,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"t12>-1",
+"t26>-1"
+],
+"hi": [
+"s<1",
+"t14<1"
+]
+},
+{
+"fan": 2,
+"lo": [
+"dir2",
+"t8>-1"
+],
+"hi": [
+"t10<1",
+"dir17"
+]
+}
+]
+},
+{
+"G": "9/40",
+"q": 40,
+"nfans": 2,
+"shape": [
+"m -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-4 m-4 m-3 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-4 m-4 m-3 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m",
+"m m"
+],
+"hits": [
+62,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"dir2",
+"t14>-1",
+"t38>-1",
+"t62>-1"
+],
+"hi": [
+"s<1",
+"t24<1",
+"t48<1",
+"dir61"
+]
+}
+]
+},
+{
+"G": "11/40",
+"q": 40,
+"nfans": 2,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-4 m-5 m-6 m-6 m-5 m-4 m-4 m-4 m-3 m-2 m-2 m-2 m-1 m"
+],
+"hits": [
+2,
+22
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-20",
+"degenerate": []
+},
+{
+"G": "19/40",
+"q": 40,
+"nfans": 10,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30,
+34,
+38
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-20",
+"degenerate": []
+},
+{
+"G": "13/44",
+"q": 44,
+"nfans": 3,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-3 m-2 m-2 m-2 m-1 m",
+"m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-3 m-2 m-2 m-3 m-4 m-4 m-4 m-5 m-6 m-6 m-5 m-4 m-4 m-4 m-3 m-2 m-2 m-3 m-4 m-4 m-3 m-2 m-2 m-2 m-1 m"
+],
+"hits": [
+2,
+14,
+34
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-22",
+"degenerate": []
+},
+{
+"G": "17/44",
+"q": 44,
+"nfans": 3,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+26
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-22",
+"degenerate": []
+},
+{
+"G": "21/44",
+"q": 44,
+"nfans": 11,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30,
+34,
+38,
+42
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-22",
+"degenerate": []
+},
+{
+"G": "23/48",
+"q": 48,
+"nfans": 12,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-21 m-22 m-22 m-21 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30,
+34,
+38,
+42,
+46
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-24",
+"degenerate": []
+},
+{
+"G": "5/52",
+"q": 52,
+"nfans": 4,
+"shape": [
+"m -m -m m",
+"m -m -m m-1 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-1 -m -m m",
+"m -m -m m-1 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-3 m-4 m-4 m-4 m-4 m-4 m-4 m-4 m-4 m-4 m-4 m-3 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-2 m-1 -m -m m",
+"m m"
+],
+"hits": [
+4,
+18,
+38,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-26",
+"degenerate": []
+},
+{
+"G": "9/52",
+"q": 52,
+"nfans": 5,
+"shape": [
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-8 -m-9 -m-10 -m-11 -m-12 -m-13 -m-14 -m-15 -m-15 -m-14 -m-13 -m-12 -m-11 -m-10 -m-9 -m-8 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-8 -m-9 -m-10 -m-11 -m-12 -m-13 -m-13 -m-12 -m-11 -m-10 -m-9 -m-8 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-8 -m-9 -m-10 -m-11 -m-11 -m-10 -m-9 -m-8 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m -m -m-1 -m-2 -m-3 -m-4 -m-5 -m-6 -m-7 -m-8 -m-9 -m-9 -m-8 -m-7 -m-6 -m-5 -m-4 -m-3 -m-2 -m-1 -m m",
+"m m"
+],
+"hits": [
+34,
+30,
+26,
+22,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 0,
+"lo": [
+"t16>-1",
+"t34>-1"
+],
+"hi": [
+"s<1",
+"t18<1"
+]
+},
+{
+"fan": 3,
+"lo": [
+"dir2",
+"t10>-1"
+],
+"hi": [
+"t12<1",
+"dir21"
+]
+}
+]
+},
+{
+"G": "11/52",
+"q": 52,
+"nfans": 3,
+"shape": [
+"m -m -m-1 -m-1 -m m",
+"m -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-2 m-1 -m -m-1 -m-2 -m-3 -m-3 -m-2 -m-1 -m-1 -m-2 -m-3 -m-3 -m-2 -m-1 -m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-4 m-4 m-3 m-2 m-2 m-2 m-2 m-3 m-4 m-4 m-4 m-4 m-3 m-2 m-2 m-2 m-1 -m -m-1 -m-2 -m-3 -m-3 -m-2 -m-1 -m-1 -m-2 -m-3 -m-3 -m-2 -m-1 -m m-1 m-2 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m",
+"m m"
+],
+"hits": [
+6,
+74,
+2
+],
+"lift_ok": false,
+"pattern": false,
+"shared": true,
+"gprime": "None",
+"degenerate": [
+{
+"fan": 1,
+"lo": [
+"dir2",
+"t14>-1",
+"t44>-1",
+"t68>-1"
+],
+"hi": [
+"t6<1",
+"t30<1",
+"t60<1",
+"dir73"
+]
+}
+]
+},
+{
+"G": "25/52",
+"q": 52,
+"nfans": 13,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-21 m-22 m-22 m-21 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-21 m-22 m-23 m-24 m-24 m-23 m-22 m-21 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30,
+34,
+38,
+42,
+46,
+50
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-26",
+"degenerate": []
+},
+{
+"G": "15/56",
+"q": 56,
+"nfans": 2,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-2 m-3 m-4 m-4 m-4 m-5 m-6 m-6 m-6 m-7 m-8 m-8 m-7 m-6 m-6 m-6 m-5 m-4 m-4 m-4 m-3 m-2 m-2 m-2 m-1 m"
+],
+"hits": [
+2,
+30
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-28",
+"degenerate": []
+},
+{
+"G": "27/56",
+"q": 56,
+"nfans": 14,
+"shape": [
+"m m",
+"m m-1 m-2 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-21 m-22 m-22 m-21 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-21 m-22 m-23 m-24 m-24 m-23 m-22 m-21 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m",
+"m m-1 m-2 m-3 m-4 m-5 m-6 m-7 m-8 m-9 m-10 m-11 m-12 m-13 m-14 m-15 m-16 m-17 m-18 m-19 m-20 m-21 m-22 m-23 m-24 m-25 m-26 m-26 m-25 m-24 m-23 m-22 m-21 m-20 m-19 m-18 m-17 m-16 m-15 m-14 m-13 m-12 m-11 m-10 m-9 m-8 m-7 m-6 m-5 m-4 m-3 m-2 m-1 m"
+],
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30,
+34,
+38,
+42,
+46,
+50,
+54
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-28",
+"degenerate": []
+},
+{
+"G": "1/60",
+"q": 60,
+"nfans": 5,
+"shape": [
+"m -m m -m m m -m m -m m",
+"m -m m -m -m m -m m",
+"m -m m m -m m",
+"m -m -m m",
+"m m"
+],
+"hits": [
+10,
+8,
+6,
+4,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-30",
+"degenerate": []
+},
+{
+"G": "13/60",
+"q": 60,
+"nfans": 2,
+"shape": [
+"m -m -m-1 -m-1 -m m-1 m-2 m-2 m-2 m-2 m-1 -m -m-1 -m-1 -m m",
+"m m"
+],
+"hits": [
+16,
+2
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-30",
+"degenerate": []
+},
+{
+"G": "29/60",
+"q": 60,
+"nfans": 15,
+"shape": null,
+"hits": [
+2,
+6,
+10,
+14,
+18,
+22,
+26,
+30,
+34,
+38,
+42,
+46,
+50,
+54,
+58
+],
+"lift_ok": true,
+"pattern": true,
+"shared": true,
+"gprime": "-30",
+"degenerate": []
+}
+]

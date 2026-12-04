@@ -1,4 +1,4 @@
-"""[Deposit] Section 5: the floating-point finiteness retest (test). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s973_coincidence_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 9: the floating-point finiteness retest (test). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s973_coincidence_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
 
 s973 — which irrational α give a FINITE L1 perpendicular-beam partition? Census over FIRST-LEG VERTEX COINCIDENCES.
 
