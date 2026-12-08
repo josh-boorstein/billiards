@@ -1,4 +1,4 @@
-"""[Deposit] the figures fig2.pdf (the family S1) and fig3.pdf (a trapezoid); also fig1, fig4 of an earlier version. Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s956_figures.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] the figures fig2.pdf (the family S1) and fig3.pdf (a trapezoid); run as figures.py 2 3 (fig1, fig4 belong to an earlier version). Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s956_figures.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s956 (`s955-e`): the figures of paper 2 (`tex/oddpoly/oddpoly.tex`).
 

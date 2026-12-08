@@ -187,10 +187,10 @@ its proof, Proposition 4.3, §6 — is proved by hand and has no script; rows 1 
 | Row 10, Problem 3 — `(2,7,8,13)π/15`: free cylinders at the two shapes found by bisecting the change set | `row10_free_scan.py` | `s930_free_scan.py` (run tag `d`) |
 | Row 11, Problem 1 — five trapezoid families with cyclic transfer graphs: the capped fraction falls like `1/L` | `row11_twist_survey.py` (helper `twist_walk.py`) | `s931_twist_survey.py` (`s931_twist_walk.py`) |
 | Row 12, Problem 4 — `S₂(m)`, `m = 2, 3`: components with no periodic orbit exactly for `N ≥ 16m − 1`, odd `N ≤ 51` | `row12_apex_census.py` | `s946_apex_census.py` |
-| Figures (`fig2`, `fig3`, `fig_ear`, `fig_thmA`, `fig_cut`, `fig_omega`, `fig_slots`, `fig_transfer`, `fig_visits`) | `figures.py`, `fig_ear.py`, `fig_schematics.py`, `fig_slots.py`, `fig_transfer.py`, `fig_visits.py` | `s956_figures.py`, `s1076_fig_ear.py`, `s1077_fig_schematics.py`, `s1078_fig_{slots,transfer,visits}.py` |
+| Figures (`fig2`, `fig3` — `figures.py 2 3`, `fig_ear`, `fig_thmA`, `fig_cut`, `fig_omega`, `fig_slots`, `fig_transfer`, `fig_visits`) | `figures.py`, `fig_ear.py`, `fig_schematics.py`, `fig_slots.py`, `fig_transfer.py`, `fig_visits.py` | `s956_figures.py`, `s1076_fig_ear.py`, `s1077_fig_schematics.py`, `s1078_fig_{slots,transfer,visits}.py` |
 
-Engines: `flow_decomp.py`, `flow_poly.py`, `poly_seps.py`, `poly_corners.py`, `poly_exact.py`, `signed_relation.py`,
-`numfield.py` (research `engine/`, same names). Other helpers keep their research names without the `sNNN_` prefix.
+Engines: `flow_decomp.py`, `flow_poly.py`, `poly_exact.py`, `numfield.py` (research `engine/`, same names). Other helpers keep
+their research names without the `sNNN_` prefix.
 
 ⚠ **Scope.** Rows 2, 3 (area test), 10 and 11 are high-precision or floating-point measurements, as the paper labels them. Not
 scripted here: row 5's analysis of the swapped pairs (the chord run at `182` rows, the six exceptions, the pair above the edge),

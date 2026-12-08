@@ -43,7 +43,7 @@ STEPS = [
     ('row10_free_scan.py', ['d', '120'], 12, True),
     ('row11_twist_survey.py', ['20000'], 30, True),
     ('row12_apex_census.py', ['9', '51'], 12, True),
-    ('figures.py', [], 1, False),
+    ('figures.py', ['2', '3'], 1, False),
     ('fig_ear.py', [], 1, False),
     ('fig_schematics.py', [], 1, False),
     ('fig_slots.py', [], 1, False),

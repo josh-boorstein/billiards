@@ -249,9 +249,7 @@ engines are
 |---|---|
 | `flow_decomp.py` | the exact flow decomposition of a rational triangle in a direction: an exact-arithmetic port of the decision procedure of `intervalxt` (Delecroix–Rüth), Boshernitzan certificates verified in exact integer arithmetic |
 | `flow_poly.py` | the same for a convex rational polygon with cyclotomic vertices (Appendix A.2) |
-| `poly_seps.py`, `poly_corners.py` | exact saddle connections with the component on each side; free components and their corners |
 | `poly_exact.py` | exact prong tracking on a one-parameter family of convex polygons with sides affine in the parameter |
-| `signed_relation.py` | the exact test for a signed relation among integer vectors |
 
 `run_all.py` recomputes the catalogue of non-periodic triangle classes (`28` triangles, all six directions, about 20 minutes;
 the input of row 6) from scratch and compares it with the research record, shipped as
