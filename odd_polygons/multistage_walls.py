@@ -1,4 +1,4 @@
-"""[Deposit] Helper, imported by the scripts of this directory. Paper: "Perpendicular billiards in rational polygons of odd denominator". Research name: probes/s932_multistage_walls.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] helper: wall families over several transits. Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s932_multistage_walls.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s932 keeper (queue `s931-c`): (M⁺) ⊕ CP at EVERY side length for trapezoids with an ACYCLIC cap transfer graph — the
 MULTI-STAGE generalisation of `probes/s931_twist_walls.py` ([POLY-TRAP-ALL]'s proof) to any number of strip transits.
@@ -43,7 +43,7 @@ from math import lcm
 import mpmath
 from scipy.optimize import linprog
 
-import s6_10_walls as TW
+import row08_walls as TW
 from poly_exact import Aff, Fam
 
 

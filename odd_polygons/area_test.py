@@ -1,4 +1,4 @@
-"""[Deposit] Helper, imported by the scripts of this directory. Paper: "Perpendicular billiards in rational polygons of odd denominator". Research name: probes/s928_poly_thmP.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] helper: the area test R of a perpendicular class (Lemma 4.1 along words). Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s928_poly_thmP.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s928 keeper (queue `s927-d`): Theorem P [TRI-THM-P] in rational POLYGONS — the area test of (M⁺).
 

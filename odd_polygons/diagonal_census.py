@@ -1,4 +1,4 @@
-"""[Deposit] Helper, imported by the scripts of this directory. Paper: "Perpendicular billiards in rational polygons of odd denominator". Research name: probes/s933_diagonal_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] helper: quadrilaterals from two triangles along a diagonal. Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s933_diagonal_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s933 keeper (queue `s929-e`, re-pointed): is every odd-N non-CP polygon class a MIRROR or a FOLD? — an exact census of the
 convex quadrilaterals cut by a rational diagonal into two rational triangles.

@@ -54,7 +54,7 @@
    "torus_rho": 0.22908794869358015,
    "nonCP": false,
    "err": null,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "N": 13,
@@ -138,7 +138,7 @@
    "torus_rho": 0.2911611909070229,
    "nonCP": false,
    "err": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "N": 25,
@@ -208,7 +208,7 @@
    "torus_rho": 0.5420627451571768,
    "nonCP": false,
    "err": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "N": 29,
@@ -222,7 +222,7 @@
    "torus_rho": 0.4078138685887126,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "N": 31,
@@ -236,7 +236,7 @@
    "torus_rho": 0.3584731175854473,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 35,
@@ -250,7 +250,7 @@
    "torus_rho": 0.2831024127962678,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 37,
@@ -264,7 +264,7 @@
    "torus_rho": 0.25397177367762364,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 41,
@@ -278,7 +278,7 @@
    "torus_rho": 0.20766888607788872,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 13,
@@ -306,7 +306,7 @@
    "torus_rho": 0.6617387872822834,
    "nonCP": false,
    "err": null,
-   "secs": 0.1
+   "secs": 0.0
   },
   {
    "N": 17,
@@ -376,7 +376,7 @@
    "torus_rho": 0.24738663991227283,
    "nonCP": false,
    "err": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "N": 27,
@@ -390,7 +390,7 @@
    "torus_rho": 0.21273471935317548,
    "nonCP": false,
    "err": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "N": 25,
@@ -404,7 +404,7 @@
    "torus_rho": 0.9283464100420069,
    "nonCP": false,
    "err": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "N": 27,
@@ -446,7 +446,7 @@
    "torus_rho": 0.6220661618486267,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 33,
@@ -460,7 +460,7 @@
    "torus_rho": 0.5525319237898597,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 35,
@@ -488,7 +488,7 @@
    "torus_rho": 0.443928491363121,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 39,
@@ -502,7 +502,7 @@
    "torus_rho": 0.40111447319299764,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 41,
@@ -530,7 +530,7 @@
    "torus_rho": 0.33200436422024415,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 45,
@@ -544,7 +544,7 @@
    "torus_rho": 0.30390380768714803,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "N": 47,
@@ -558,7 +558,7 @@
    "torus_rho": 0.2791968414797212,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "N": 49,
@@ -572,7 +572,7 @@
    "torus_rho": 0.25736259175322124,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "N": 51,
@@ -586,7 +586,7 @@
    "torus_rho": 0.23797561142843096,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "N": 53,
@@ -600,7 +600,7 @@
    "torus_rho": 0.22068581801050544,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "N": 55,
@@ -614,7 +614,7 @@
    "torus_rho": 0.20520314261728315,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "N": 37,
@@ -628,7 +628,7 @@
    "torus_rho": 0.9513854328855366,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "N": 41,
@@ -642,7 +642,7 @@
    "torus_rho": 0.787549178066724,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.3
   },
   {
    "N": 43,
@@ -656,7 +656,7 @@
    "torus_rho": 0.7206539568822173,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 47,
@@ -670,7 +670,7 @@
    "torus_rho": 0.6096151446507154,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "N": 49,
@@ -684,7 +684,7 @@
    "torus_rho": 0.5633012998045447,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "N": 53,
@@ -698,7 +698,7 @@
    "torus_rho": 0.48497751567675973,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "N": 55,
@@ -712,7 +712,7 @@
    "torus_rho": 0.451716778721835,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.6
   },
   {
    "N": 59,
@@ -726,7 +726,7 @@
    "torus_rho": 0.39457672413807254,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "N": 61,
@@ -740,7 +740,7 @@
    "torus_rho": 0.36994332496637716,
    "nonCP": false,
    "err": null,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "N": 65,
@@ -754,7 +754,7 @@
    "torus_rho": 0.3270597239795464,
    "nonCP": false,
    "err": null,
-   "secs": 1.2
+   "secs": 0.9
   },
   {
    "N": 67,
@@ -768,7 +768,7 @@
    "torus_rho": 0.30833588148180524,
    "nonCP": false,
    "err": null,
-   "secs": 1.3
+   "secs": 1.1
   },
   {
    "N": 71,
@@ -782,7 +782,7 @@
    "torus_rho": 0.2753708549599445,
    "nonCP": false,
    "err": null,
-   "secs": 1.4
+   "secs": 1.2
   },
   {
    "N": 73,
@@ -796,7 +796,7 @@
    "torus_rho": 0.26082122130677804,
    "nonCP": false,
    "err": null,
-   "secs": 1.5
+   "secs": 1.4
   },
   {
    "N": 77,
@@ -810,7 +810,7 @@
    "torus_rho": 0.23495684642735748,
    "nonCP": false,
    "err": null,
-   "secs": 1.5
+   "secs": 1.4
   },
   {
    "N": 79,
@@ -824,7 +824,7 @@
    "torus_rho": 0.2234347745017362,
    "nonCP": false,
    "err": null,
-   "secs": 1.8
+   "secs": 1.5
   },
   {
    "N": 83,
@@ -838,7 +838,7 @@
    "torus_rho": 0.20278079021063566,
    "nonCP": false,
    "err": null,
-   "secs": 2.0
+   "secs": 1.7
   },
   {
    "N": 19,
@@ -950,7 +950,7 @@
    "torus_rho": 0.3174929343376376,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 35,
@@ -964,7 +964,7 @@
    "torus_rho": 0.2831024127962678,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.2
   },
   {
    "N": 37,
@@ -992,7 +992,7 @@
    "torus_rho": 0.22908794869358015,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 41,
@@ -1034,7 +1034,7 @@
    "torus_rho": 0.8638705065376883,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 41,
@@ -1062,7 +1062,7 @@
    "torus_rho": 0.7206539568822173,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 45,
@@ -1076,7 +1076,7 @@
    "torus_rho": 0.6617387872822834,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 47,
@@ -1104,7 +1104,7 @@
    "torus_rho": 0.5633012998045447,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "N": 51,
@@ -1118,7 +1118,7 @@
    "torus_rho": 0.5219821655586817,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "N": 53,
@@ -1146,7 +1146,7 @@
    "torus_rho": 0.451716778721835,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "N": 57,
@@ -1160,7 +1160,7 @@
    "torus_rho": 0.42171898120721274,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "N": 59,
@@ -1174,7 +1174,7 @@
    "torus_rho": 0.39457672413807254,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "N": 61,
@@ -1188,7 +1188,7 @@
    "torus_rho": 0.36994332496637716,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "N": 63,
@@ -1202,7 +1202,7 @@
    "torus_rho": 0.34752245136801024,
    "nonCP": false,
    "err": null,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "N": 65,
@@ -1216,7 +1216,7 @@
    "torus_rho": 0.3270597239795464,
    "nonCP": false,
    "err": null,
-   "secs": 1.1
+   "secs": 0.9
   },
   {
    "N": 67,
@@ -1230,7 +1230,7 @@
    "torus_rho": 0.30833588148180524,
    "nonCP": false,
    "err": null,
-   "secs": 1.2
+   "secs": 1.0
   },
   {
    "N": 69,
@@ -1244,7 +1244,7 @@
    "torus_rho": 0.2911611909070229,
    "nonCP": false,
    "err": null,
-   "secs": 1.3
+   "secs": 1.1
   },
   {
    "N": 71,
@@ -1258,7 +1258,7 @@
    "torus_rho": 0.2753708549599445,
    "nonCP": false,
    "err": null,
-   "secs": 1.4
+   "secs": 1.3
   },
   {
    "N": 73,
@@ -1272,7 +1272,7 @@
    "torus_rho": 0.26082122130677804,
    "nonCP": false,
    "err": null,
-   "secs": 1.5
+   "secs": 1.3
   },
   {
    "N": 75,
@@ -1286,7 +1286,7 @@
    "torus_rho": 0.24738663991227283,
    "nonCP": false,
    "err": null,
-   "secs": 1.5
+   "secs": 1.3
   },
   {
    "N": 77,
@@ -1300,7 +1300,7 @@
    "torus_rho": 0.23495684642735748,
    "nonCP": false,
    "err": null,
-   "secs": 1.8
+   "secs": 1.3
   },
   {
    "N": 79,
@@ -1314,7 +1314,7 @@
    "torus_rho": 0.2234347745017362,
    "nonCP": false,
    "err": null,
-   "secs": 1.8
+   "secs": 1.5
   },
   {
    "N": 81,
@@ -1328,7 +1328,7 @@
    "torus_rho": 0.21273471935317548,
    "nonCP": false,
    "err": null,
-   "secs": 1.9
+   "secs": 1.4
   },
   {
    "N": 83,
@@ -1342,7 +1342,7 @@
    "torus_rho": 0.20278079021063566,
    "nonCP": false,
    "err": null,
-   "secs": 1.9
+   "secs": 1.6
   },
   {
    "N": 55,
@@ -1370,7 +1370,7 @@
    "torus_rho": 0.8504251795711862,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "N": 61,
@@ -1384,7 +1384,7 @@
    "torus_rho": 0.7995714389032634,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.8
   },
   {
    "N": 65,
@@ -1412,7 +1412,7 @@
    "torus_rho": 0.6710570531223565,
    "nonCP": false,
    "err": null,
-   "secs": 1.2
+   "secs": 1.1
   },
   {
    "N": 71,
@@ -1426,7 +1426,7 @@
    "torus_rho": 0.6015165979913718,
    "nonCP": false,
    "err": null,
-   "secs": 1.5
+   "secs": 1.2
   },
   {
    "N": 73,
@@ -1440,7 +1440,7 @@
    "torus_rho": 0.570653227914078,
    "nonCP": false,
    "err": null,
-   "secs": 1.5
+   "secs": 1.2
   },
   {
    "N": 77,
@@ -1454,7 +1454,7 @@
    "torus_rho": 0.51553175399146,
    "nonCP": false,
    "err": null,
-   "secs": 1.7
+   "secs": 1.3
   },
   {
    "N": 79,
@@ -1468,7 +1468,7 @@
    "torus_rho": 0.4908707596835396,
    "nonCP": false,
    "err": null,
-   "secs": 1.9
+   "secs": 1.5
   },
   {
    "N": 83,
@@ -1482,7 +1482,7 @@
    "torus_rho": 0.4465023896478289,
    "nonCP": false,
    "err": null,
-   "secs": 2.2
+   "secs": 1.6
   },
   {
    "N": 85,
@@ -1496,7 +1496,7 @@
    "torus_rho": 0.4265101239330335,
    "nonCP": false,
    "err": null,
-   "secs": 2.0
+   "secs": 1.6
   },
   {
    "N": 89,
@@ -1510,7 +1510,7 @@
    "torus_rho": 0.3903055078893485,
    "nonCP": false,
    "err": null,
-   "secs": 2.5
+   "secs": 1.7
   },
   {
    "N": 91,
@@ -1524,7 +1524,7 @@
    "torus_rho": 0.3738878010429349,
    "nonCP": false,
    "err": null,
-   "secs": 2.6
+   "secs": 1.8
   },
   {
    "N": 95,
@@ -1538,7 +1538,7 @@
    "torus_rho": 0.3439823377039599,
    "nonCP": false,
    "err": null,
-   "secs": 2.6
+   "secs": 2.0
   },
   {
    "N": 97,
@@ -1552,7 +1552,7 @@
    "torus_rho": 0.3303438939414577,
    "nonCP": false,
    "err": null,
-   "secs": 2.9
+   "secs": 2.3
   },
   {
    "N": 101,
@@ -1566,7 +1566,7 @@
    "torus_rho": 0.3053705900844449,
    "nonCP": false,
    "err": null,
-   "secs": 3.3
+   "secs": 2.4
   },
   {
    "N": 103,
@@ -1580,7 +1580,7 @@
    "torus_rho": 0.2939233333167169,
    "nonCP": false,
    "err": null,
-   "secs": 3.3
+   "secs": 2.4
   },
   {
    "N": 107,
@@ -1594,7 +1594,7 @@
    "torus_rho": 0.2728633570483576,
    "nonCP": false,
    "err": null,
-   "secs": 3.5
+   "secs": 2.6
   },
   {
    "N": 109,
@@ -1608,7 +1608,7 @@
    "torus_rho": 0.26316553602814835,
    "nonCP": false,
    "err": null,
-   "secs": 3.8
+   "secs": 2.9
   },
   {
    "N": 113,
@@ -1622,7 +1622,7 @@
    "torus_rho": 0.24524800481898038,
    "nonCP": false,
    "err": null,
-   "secs": 3.8
+   "secs": 3.0
   },
   {
    "N": 115,
@@ -1636,7 +1636,7 @@
    "torus_rho": 0.23696297075065673,
    "nonCP": false,
    "err": null,
-   "secs": 4.2
+   "secs": 3.1
   },
   {
    "N": 119,
@@ -1650,7 +1650,7 @@
    "torus_rho": 0.22159651090003768,
    "nonCP": false,
    "err": null,
-   "secs": 4.5
+   "secs": 3.2
   },
   {
    "N": 121,
@@ -1664,7 +1664,7 @@
    "torus_rho": 0.21446430980427264,
    "nonCP": false,
    "err": null,
-   "secs": 4.9
+   "secs": 3.4
   },
   {
    "N": 125,
@@ -1678,7 +1678,7 @@
    "torus_rho": 0.2011894968672579,
    "nonCP": false,
    "err": null,
-   "secs": 5.1
+   "secs": 3.4
   },
   {
    "N": 25,
@@ -1692,7 +1692,7 @@
    "torus_rho": 0.9283464100420069,
    "nonCP": false,
    "err": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "N": 27,
@@ -1706,7 +1706,7 @@
    "torus_rho": 0.8056828165944276,
    "nonCP": false,
    "err": null,
-   "secs": 0.2
+   "secs": 0.1
   },
   {
    "N": 29,
@@ -1748,7 +1748,7 @@
    "torus_rho": 0.5525319237898597,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 35,
@@ -1762,7 +1762,7 @@
    "torus_rho": 0.49385706799277806,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 37,
@@ -1790,7 +1790,7 @@
    "torus_rho": 0.40111447319299764,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 41,
@@ -1804,7 +1804,7 @@
    "torus_rho": 0.36414127846656474,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 43,
@@ -1818,7 +1818,7 @@
    "torus_rho": 0.33200436422024415,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.3
   },
   {
    "N": 45,
@@ -1832,7 +1832,7 @@
    "torus_rho": 0.30390380768714803,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 47,
@@ -1846,7 +1846,7 @@
    "torus_rho": 0.2791968414797212,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "N": 49,
@@ -1860,7 +1860,7 @@
    "torus_rho": 0.25736259175322124,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "N": 51,
@@ -1874,7 +1874,7 @@
    "torus_rho": 0.23797561142843096,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "N": 53,
@@ -1888,7 +1888,7 @@
    "torus_rho": 0.22068581801050544,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.5
   },
   {
    "N": 55,
@@ -1902,7 +1902,7 @@
    "torus_rho": 0.20520314261728315,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "N": 49,
@@ -1916,7 +1916,7 @@
    "torus_rho": 0.9632148633789498,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "N": 51,
@@ -1930,7 +1930,7 @@
    "torus_rho": 0.8952700540789883,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.5
   },
   {
    "N": 53,
@@ -1944,7 +1944,7 @@
    "torus_rho": 0.8340410417710559,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "N": 55,
@@ -1958,7 +1958,7 @@
    "torus_rho": 0.7787042407291237,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.7
   },
   {
    "N": 57,
@@ -1972,7 +1972,7 @@
    "torus_rho": 0.728552503580064,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.6
   },
   {
    "N": 59,
@@ -1986,7 +1986,7 @@
    "torus_rho": 0.6829772418699226,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "N": 61,
@@ -2000,7 +2000,7 @@
    "torus_rho": 0.6414533222054136,
    "nonCP": false,
    "err": null,
-   "secs": 1.0
+   "secs": 0.8
   },
   {
    "N": 63,
@@ -2014,7 +2014,7 @@
    "torus_rho": 0.6035263638278544,
    "nonCP": false,
    "err": null,
-   "secs": 1.1
+   "secs": 0.9
   },
   {
    "N": 65,
@@ -2028,7 +2028,7 @@
    "torus_rho": 0.5688020785117578,
    "nonCP": false,
    "err": null,
-   "secs": 1.2
+   "secs": 0.8
   },
   {
    "N": 67,
@@ -2042,7 +2042,7 @@
    "torus_rho": 0.536937329472662,
    "nonCP": false,
    "err": null,
-   "secs": 1.4
+   "secs": 1.0
   },
   {
    "N": 69,
@@ -2056,7 +2056,7 @@
    "torus_rho": 0.5076326283046289,
    "nonCP": false,
    "err": null,
-   "secs": 1.4
+   "secs": 1.1
   },
   {
    "N": 71,
@@ -2070,7 +2070,7 @@
    "torus_rho": 0.48062583083342997,
    "nonCP": false,
    "err": null,
-   "secs": 1.6
+   "secs": 1.3
   },
   {
    "N": 73,
@@ -2084,7 +2084,7 @@
    "torus_rho": 0.45568683100167157,
    "nonCP": false,
    "err": null,
-   "secs": 1.6
+   "secs": 1.2
   },
   {
    "N": 75,
@@ -2098,7 +2098,7 @@
    "torus_rho": 0.4326130853483204,
    "nonCP": false,
    "err": null,
-   "secs": 1.5
+   "secs": 1.2
   },
   {
    "N": 77,
@@ -2112,7 +2112,7 @@
    "torus_rho": 0.4112258291757747,
    "nonCP": false,
    "err": null,
-   "secs": 1.7
+   "secs": 1.2
   },
   {
    "N": 79,
@@ -2126,7 +2126,7 @@
    "torus_rho": 0.39136686945847043,
    "nonCP": false,
    "err": null,
-   "secs": 1.7
+   "secs": 1.4
   },
   {
    "N": 81,
@@ -2140,7 +2140,7 @@
    "torus_rho": 0.37289585947406484,
    "nonCP": false,
    "err": null,
-   "secs": 1.8
+   "secs": 1.4
   },
   {
    "N": 83,
@@ -2154,7 +2154,7 @@
    "torus_rho": 0.35568797661037993,
    "nonCP": false,
    "err": null,
-   "secs": 2.1
+   "secs": 1.5
   },
   {
    "N": 85,
@@ -2168,7 +2168,7 @@
    "torus_rho": 0.33963193836889866,
    "nonCP": false,
    "err": null,
-   "secs": 2.1
+   "secs": 1.5
   },
   {
    "N": 87,
@@ -2182,7 +2182,7 @@
    "torus_rho": 0.3246283027400705,
    "nonCP": false,
    "err": null,
-   "secs": 2.2
+   "secs": 1.6
   },
   {
    "N": 89,
@@ -2196,7 +2196,7 @@
    "torus_rho": 0.31058800829023586,
    "nonCP": false,
    "err": null,
-   "secs": 2.6
+   "secs": 2.0
   },
   {
    "N": 91,
@@ -2210,7 +2210,7 @@
    "torus_rho": 0.2974311168312976,
    "nonCP": false,
    "err": null,
-   "secs": 2.6
+   "secs": 2.0
   },
   {
    "N": 93,
@@ -2224,7 +2224,7 @@
    "torus_rho": 0.28508572773869795,
    "nonCP": false,
    "err": null,
-   "secs": 2.4
+   "secs": 1.8
   },
   {
    "N": 95,
@@ -2238,7 +2238,7 @@
    "torus_rho": 0.2734870380848523,
    "nonCP": false,
    "err": null,
-   "secs": 2.7
+   "secs": 2.1
   },
   {
    "N": 97,
@@ -2252,7 +2252,7 @@
    "torus_rho": 0.26257652696369793,
    "nonCP": false,
    "err": null,
-   "secs": 3.0
+   "secs": 2.3
   },
   {
    "N": 99,
@@ -2266,7 +2266,7 @@
    "torus_rho": 0.2523012458604301,
    "nonCP": false,
    "err": null,
-   "secs": 2.8
+   "secs": 2.1
   },
   {
    "N": 101,
@@ -2280,7 +2280,7 @@
    "torus_rho": 0.2426131998014624,
    "nonCP": false,
    "err": null,
-   "secs": 3.3
+   "secs": 2.5
   },
   {
    "N": 103,
@@ -2294,7 +2294,7 @@
    "torus_rho": 0.2334688064110784,
    "nonCP": false,
    "err": null,
-   "secs": 3.4
+   "secs": 2.4
   },
   {
    "N": 105,
@@ -2308,7 +2308,7 @@
    "torus_rho": 0.22482842199089187,
    "nonCP": false,
    "err": null,
-   "secs": 3.7
+   "secs": 2.3
   },
   {
    "N": 107,
@@ -2322,7 +2322,7 @@
    "torus_rho": 0.21665592539751502,
    "nonCP": false,
    "err": null,
-   "secs": 3.7
+   "secs": 2.6
   },
   {
    "N": 109,
@@ -2336,7 +2336,7 @@
    "torus_rho": 0.20891835188092128,
    "nonCP": false,
    "err": null,
-   "secs": 3.9
+   "secs": 2.7
   },
   {
    "N": 111,
@@ -2350,7 +2350,7 @@
    "torus_rho": 0.20158557020832643,
    "nonCP": false,
    "err": null,
-   "secs": 3.8
+   "secs": 2.9
   },
   {
    "N": 31,
@@ -2378,7 +2378,7 @@
    "torus_rho": 0.8398861808576037,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 35,
@@ -2392,7 +2392,7 @@
    "torus_rho": 0.7530203962825329,
    "nonCP": false,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 37,
@@ -2406,7 +2406,7 @@
    "torus_rho": 0.678650553219837,
    "nonCP": false,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 39,
@@ -2448,7 +2448,7 @@
    "torus_rho": 0.5104556345124363,
    "nonCP": false,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 45,
@@ -2462,7 +2462,7 @@
    "torus_rho": 0.46791111376204386,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.4
   },
   {
    "N": 47,
@@ -2476,7 +2476,7 @@
    "torus_rho": 0.430401229442678,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "N": 49,
@@ -2490,7 +2490,7 @@
    "torus_rho": 0.3971727562640866,
    "nonCP": false,
    "err": null,
-   "secs": 0.6
+   "secs": 0.5
   },
   {
    "N": 51,
@@ -2504,7 +2504,7 @@
    "torus_rho": 0.3676061752875567,
    "nonCP": false,
    "err": null,
-   "secs": 0.7
+   "secs": 0.6
   },
   {
    "N": 53,
@@ -2532,7 +2532,7 @@
    "torus_rho": 0.3174929343376376,
    "nonCP": false,
    "err": null,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "N": 57,
@@ -2546,7 +2546,7 @@
    "torus_rho": 0.2961611823233458,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "N": 59,
@@ -2560,7 +2560,7 @@
    "torus_rho": 0.2768918372123878,
    "nonCP": false,
    "err": null,
-   "secs": 0.9
+   "secs": 0.7
   },
   {
    "N": 61,
@@ -2574,7 +2574,7 @@
    "torus_rho": 0.25942951793968955,
    "nonCP": false,
    "err": null,
-   "secs": 1.1
+   "secs": 0.8
   },
   {
    "N": 63,
@@ -2588,7 +2588,7 @@
    "torus_rho": 0.24355685325954288,
    "nonCP": false,
    "err": null,
-   "secs": 1.1
+   "secs": 0.8
   },
   {
    "N": 65,
@@ -2602,7 +2602,7 @@
    "torus_rho": 0.22908794869358015,
    "nonCP": false,
    "err": null,
-   "secs": 1.2
+   "secs": 0.8
   },
   {
    "N": 67,
@@ -2616,7 +2616,7 @@
    "torus_rho": 0.21586311488522697,
    "nonCP": false,
    "err": null,
-   "secs": 1.3
+   "secs": 0.9
   },
   {
    "N": 69,
@@ -2630,7 +2630,7 @@
    "torus_rho": 0.20374458927260772,
    "nonCP": false,
    "err": null,
-   "secs": 1.3
+   "secs": 0.9
   }
  ],
  "ctrl": [
@@ -2650,7 +2650,7 @@
    "torus_rho": 0.17290908471479818,
    "nonCP": true,
    "err": null,
-   "secs": 0.4
+   "secs": 0.3
   },
   {
    "N": 29,
@@ -2668,7 +2668,7 @@
    "torus_rho": 0.1848491606580859,
    "nonCP": true,
    "err": null,
-   "secs": 0.3
+   "secs": 0.2
   },
   {
    "N": 43,
@@ -2686,7 +2686,7 @@
    "torus_rho": 0.18910352501370678,
    "nonCP": true,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 29,
@@ -2722,7 +2722,7 @@
    "torus_rho": 0.191285678604845,
    "nonCP": true,
    "err": null,
-   "secs": 1.0
+   "secs": 0.7
   },
   {
    "N": 85,
@@ -2740,7 +2740,7 @@
    "torus_rho": 0.19350560130774222,
    "nonCP": true,
    "err": null,
-   "secs": 2.0
+   "secs": 1.7
   },
   {
    "N": 43,
@@ -2758,7 +2758,7 @@
    "torus_rho": 0.18910352501370678,
    "nonCP": true,
    "err": null,
-   "secs": 0.5
+   "secs": 0.4
   },
   {
    "N": 85,
@@ -2776,7 +2776,7 @@
    "torus_rho": 0.19350560130774222,
    "nonCP": true,
    "err": null,
-   "secs": 2.0
+   "secs": 1.7
   },
   {
    "N": 127,
@@ -2794,7 +2794,7 @@
    "torus_rho": 0.19500696184514746,
    "nonCP": true,
    "err": null,
-   "secs": 5.3
+   "secs": 3.9
   },
   {
    "N": 57,
@@ -2812,7 +2812,7 @@
    "torus_rho": 0.191285678604845,
    "nonCP": true,
    "err": null,
-   "secs": 0.8
+   "secs": 0.6
   },
   {
    "N": 113,
@@ -2830,7 +2830,7 @@
    "torus_rho": 0.19462999737476866,
    "nonCP": true,
    "err": null,
-   "secs": 3.9
+   "secs": 3.0
   },
   {
    "N": 71,
@@ -2848,7 +2848,7 @@
    "torus_rho": 0.19261304472559226,
    "nonCP": true,
    "err": null,
-   "secs": 1.5
+   "secs": 1.1
   }
  ],
  "verdict": {

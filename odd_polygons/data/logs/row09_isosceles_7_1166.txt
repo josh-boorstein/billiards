@@ -1,0 +1,9 @@
+7:1,1,6,6 members 52 distinct D 24 p>=2 walls 2
+  D=1.000000 t=0.35689587 p 2 min_rel 4.0091470651382935e-51 1-R -2.6727647100921956e-51 capped 0 sprime 0
+  D=4.801938 t=0.15142624 p 2 min_rel 0.0 1-R 0.0 capped 0 sprime 0
+5:1,1,4,4 members 28 distinct D 12 p>=2 walls 2
+  D=1.000000 t=0.38196601 p 2 min_rel 4.0091470651382935e-51 1-R -2.6727647100921956e-51 capped 0 sprime 0
+  D=4.618034 t=0.16035746 p 2 min_rel 2.6727647100921956e-51 1-R 1.3363823550460978e-51 capped 0 sprime 0
+9:1,1,8,8 members 92 distinct D 44 p>=2 walls 2
+  D=1.000000 t=0.34729636 p 2 min_rel 1.0691058840368783e-50 1-R 0.0 capped 0 sprime 0
+  D=4.879385 t=0.14795590 p 2 min_rel 1.202744119541488e-50 1-R 1.3363823550460978e-51 capped 0 sprime 0

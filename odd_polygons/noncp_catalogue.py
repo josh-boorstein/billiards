@@ -1,4 +1,4 @@
-"""[Deposit] Example 5.2 and Proposition 5.3(b): the catalogue of non-periodic triangle classes. Paper: "Perpendicular billiards in rational polygons of odd denominator". Research name: probes/s626_noncp_catalogue.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] the catalogue of non-periodic triangle classes, recomputed (input of row 6). Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s626_noncp_catalogue.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s626 -- s623-a: ONE CATALOGUE of every known Conjecture 2.2(a) counterexample, on one instrument.
 

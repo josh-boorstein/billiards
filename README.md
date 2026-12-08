@@ -16,7 +16,7 @@ rational triangles in general and one on rational polygons:
   `lib/` + `polygon/` (Hexagon, hexagon:2611.00304)
 - **Complete periodicity of perpendicular billiards in rational triangles of prime denominator** —
   `lib/` + `triangles/` (Hexagon, hexagon:2611.00726)
-- **Perpendicular billiards in rational polygons of odd denominator** — `odd_polygons/` (in preparation)
+- **Non-periodic perpendicular billiards in rational polygons of every odd denominator N ≥ 15** — `odd_polygons/` (in preparation)
 - **Finite perpendicular-beam partitions at irrational angles** — `irrational_beams/` (in preparation)
 - **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (Hexagon, hexagon:2612.00369)
 - **The limit map of perpendicular beams in right triangles: rooms, scales and finite points** — `tg_limit_map/` (in preparation)
@@ -231,36 +231,37 @@ lists (the band census rows, the direct trace for Theorem C, the exact points of
 ## The odd-denominator polygon paper: `odd_polygons/`
 
 ```sh
-.venv/bin/python odd_polygons/run_all.py           # about two and a half hours, one core
-.venv/bin/python odd_polygons/run_all.py --quick   # about 15 minutes: everything but the long certificates and scans
+.venv/bin/python odd_polygons/run_all.py           # about one and three-quarter hours, one core
+.venv/bin/python odd_polygons/run_all.py --quick   # about 20 minutes: everything but the catalogue, the kites and the three scans
 .venv/bin/python odd_polygons/run_all.py --check   # only the checks, on the records in odd_polygons/data/
 ```
 
-This paper's computer-assisted steps are Theorem 5.4's identities and inequality certificates (Appendix B), the exact flow
-decompositions behind Example 5.2 and Proposition 5.3(b), the finite checks of Remarks 6.9 and 6.10, and the certificates of
-Appendix A. Like `triangles/`, **`odd_polygons/` is not a port:** its scripts are the research keepers, copied verbatim except
-for their imports of each other (renamed to the names in `MANIFEST.md`), their paths (records to `odd_polygons/data/`, figures
-to `odd_polygons/figs/`) and a first docstring paragraph naming the research file. **The directory is self-contained** — it
-uses nothing from `lib/`; its own engines are
+The paper's theorems are proved by hand. Its Table A.3 lists every computation in the text; `run_all.py` reruns each row and
+checks its record against the figures the paper prints. Two rows check hand proofs (row 1, the exact one-variable check of the
+proof of Theorem 5.1, Appendix A.1; row 3, the parallelogram of Proposition 4.3), two enter computer-assisted remarks (rows 7
+and 8, Remarks 6.9 and 6.10(a)), and the rest illustrate or give evidence for an open problem. Like `triangles/`,
+**`odd_polygons/` is not a port:** its scripts are the research keepers, copied verbatim except for their imports of each other
+(renamed to the names in `MANIFEST.md`), their paths (records to `odd_polygons/data/`, figures to `odd_polygons/figs/`) and a
+first docstring paragraph naming the research file. **The directory is self-contained** — it uses nothing from `lib/`; its own
+engines are
 
 | Module | What it is |
 |---|---|
 | `flow_decomp.py` | the exact flow decomposition of a rational triangle in a direction: an exact-arithmetic port of the decision procedure of `intervalxt` (Delecroix–Rüth), Boshernitzan certificates verified in exact integer arithmetic |
-| `flow_poly.py` | the same for a convex rational polygon with cyclotomic vertices |
+| `flow_poly.py` | the same for a convex rational polygon with cyclotomic vertices (Appendix A.2) |
 | `poly_seps.py`, `poly_corners.py` | exact saddle connections with the component on each side; free components and their corners |
 | `poly_exact.py` | exact prong tracking on a one-parameter family of convex polygons with sides affine in the parameter |
-| `signed_relation.py` | the exact test of Theorem 3.1's hypothesis (a signed relation among integer vectors) |
+| `signed_relation.py` | the exact test for a signed relation among integer vectors |
 
-`run_all.py` runs the scripts in order and checks each record against the figures the paper prints. It recomputes the
-catalogue of non-periodic triangle classes (`28` triangles, all six directions, about 20 minutes) from scratch and compares it
-with the research record, shipped as `odd_polygons/data/s626_noncp_catalogue_shipped.json`; `--quick` reads the shipped record
-instead.
+`run_all.py` recomputes the catalogue of non-periodic triangle classes (`28` triangles, all six directions, about 20 minutes;
+the input of row 6) from scratch and compares it with the research record, shipped as
+`odd_polygons/data/s626_noncp_catalogue_shipped.json`; `--quick` reads the shipped record instead and skips the three scans of
+rows 10–12, whose records are shipped.
 
-The measured statements of §4 (the kite census, the asymmetric witnesses) are evaluations at 50–60 digits along words read
-off a floating-point walk, as the paper says; they are measurements, not proofs. Not reproduced here: the Monte Carlo and
-perturbation checks of Remark 4.5, the parallelogram sweeps of Example 4.6 beyond its four ratios, the precision figures and
-the control family of Example 4.7, the analysis of the six exceptions in Remark 5.6, and the measurement that every chord
-`c_b` of Appendix A is a swapped connection.
+Rows 2, 3 (its area test), 10 and 11 are high-precision or floating-point measurements, as the paper says. Not reproduced here:
+row 5's analysis of the swapped pairs (the chord run, the six exceptions, the pair above the edge), row 12 at `m = 4` and the
+genus of its components. The scripts for the earlier version of the paper (Theorem 5.4's certificates, the tori of `Π_N`, the
+kite census, the fold obstruction) are in releases v1.3–v1.6; that material is not in this version.
 
 ## The irrational-angle paper: `irrational_beams/`
 

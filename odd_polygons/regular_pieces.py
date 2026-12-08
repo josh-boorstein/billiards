@@ -1,4 +1,4 @@
-"""[Deposit] Helper, imported by the scripts of this directory. Paper: "Perpendicular billiards in rational polygons of odd denominator". Research name: probes/s933_regular_pieces.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] helper: regular-polygon pieces. Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s933_regular_pieces.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s933 keeper (queue `s929-e` re-pointed → answered): EXPLICIT ODD-N NON-CP CONVEX QUADRILATERALS — regular-polygon pieces,
 inscribed quadrilaterals, and an ASYMMETRIC infinite family that is neither a mirror nor a fold.

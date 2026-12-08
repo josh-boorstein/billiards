@@ -1,125 +1,62 @@
 [
  {
-  "script": "area_test.py",
+  "script": "row01_ear_exact.py",
   "args": [],
   "rc": 0,
-  "secs": 166
+  "secs": 4
  },
  {
-  "script": "s4_5_kite_census.py",
-  "args": [],
-  "rc": 0,
-  "secs": 26
- },
- {
-  "script": "s4_4_rhombus.py",
-  "args": [],
-  "rc": 0,
-  "secs": 33
- },
- {
-  "script": "s4_7_scan.py",
-  "args": [],
-  "rc": 0,
-  "secs": 2041
- },
- {
-  "script": "s4_7_witnesses.py",
-  "args": [],
-  "rc": 0,
-  "secs": 70
- },
- {
-  "script": "s4_11_counts.py",
+  "script": "row02_rhombus.py",
   "args": [],
   "rc": 0,
   "secs": 27
  },
  {
-  "script": "noncp_catalogue.py",
-  "args": [
-   "30,41,67",
-   "23,46,201",
-   "45,90,119"
-  ],
+  "script": "row02_witnesses.py",
+  "args": [],
   "rc": 0,
-  "secs": 131,
-  "note": "this run recomputed only the three parents of Example 5.2 (an earlier run_all); the full rebuild is the entry below"
+  "secs": 64
  },
  {
-  "script": "s5_2_kites.py",
-  "args": [
-   "--trace"
-  ],
+  "script": "row03_para_sweep.py",
+  "args": [],
   "rc": 0,
-  "secs": 866
+  "secs": 114
  },
  {
-  "script": "s5_3_fold.py",
+  "script": "row03_para_rotation.py",
   "args": [],
   "rc": 0,
   "secs": 0
  },
  {
-  "script": "pi_n_torus.py",
+  "script": "row04_ear_cp.py",
   "args": [],
   "rc": 0,
-  "secs": 44
+  "secs": 10
  },
  {
-  "script": "thmC_identities.py",
+  "script": "row05_onset.py",
   "args": [],
   "rc": 0,
-  "secs": 16
+  "secs": 172
  },
  {
-  "script": "thmC_cert_s951.py",
-  "args": [],
-  "rc": 0,
-  "secs": 672
- },
- {
-  "script": "thmC_m1.py",
-  "args": [
-   "AB"
-  ],
-  "rc": 0,
-  "secs": 53
- },
- {
-  "script": "thmC_cert.py",
-  "args": [],
-  "rc": 0,
-  "secs": 898
- },
- {
-  "script": "thmC_family.py",
-  "args": [],
-  "rc": 0,
-  "secs": 81
- },
- {
-  "script": "s5_6_onset.py",
-  "args": [],
-  "rc": 0,
-  "secs": 224
- },
- {
-  "script": "s6_9_census.py",
+  "script": "row07_census.py",
   "args": [
    "15"
   ],
   "rc": 0,
-  "secs": 100
+  "secs": 87
  },
  {
-  "script": "s6_9_five.py",
+  "script": "row07_five.py",
   "args": [],
   "rc": 0,
-  "secs": 16
+  "secs": 14
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "5:1,2,3,4"
   ],
@@ -127,7 +64,7 @@
   "secs": 1
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "1256"
   ],
@@ -135,7 +72,7 @@
   "secs": 2
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "1346"
   ],
@@ -143,7 +80,7 @@
   "secs": 2
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "9:1,2,7,8"
   ],
@@ -151,15 +88,15 @@
   "secs": 2
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "9:1,3,6,8"
   ],
   "rc": 0,
-  "secs": 3
+  "secs": 2
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "9:1,4,5,8"
   ],
@@ -167,7 +104,7 @@
   "secs": 2
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "11:1,2,9,10"
   ],
@@ -175,23 +112,23 @@
   "secs": 3
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "11:1,3,8,10"
   ],
   "rc": 0,
-  "secs": 4
+  "secs": 3
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "11:1,4,7,10"
   ],
   "rc": 0,
-  "secs": 4
+  "secs": 3
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "11:1,5,6,10"
   ],
@@ -199,15 +136,15 @@
   "secs": 3
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "13:1,2,11,12"
   ],
   "rc": 0,
-  "secs": 4
+  "secs": 3
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "13:1,3,10,12"
   ],
@@ -215,15 +152,15 @@
   "secs": 4
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "13:1,4,9,12"
   ],
   "rc": 0,
-  "secs": 6
+  "secs": 5
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "13:1,5,8,12"
   ],
@@ -231,15 +168,15 @@
   "secs": 5
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "13:1,6,7,12"
   ],
   "rc": 0,
-  "secs": 5
+  "secs": 4
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "5:1,1,4,4"
   ],
@@ -247,7 +184,7 @@
   "secs": 1
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "7:1,1,6,6"
   ],
@@ -255,7 +192,7 @@
   "secs": 1
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "9:1,1,8,8"
   ],
@@ -263,15 +200,15 @@
   "secs": 1
  },
  {
-  "script": "s6_10_walls.py",
+  "script": "row08_walls.py",
   "args": [
    "11:1,1,10,10"
   ],
   "rc": 0,
-  "secs": 2
+  "secs": 1
  },
  {
-  "script": "s6_10_isosceles.py",
+  "script": "row09_isosceles.py",
   "args": [
    "7:1,1,6,6",
    "5:1,1,4,4",
@@ -281,91 +218,39 @@
   "secs": 2
  },
  {
-  "script": "appA_1_identities.py",
+  "script": "figures.py",
   "args": [],
   "rc": 0,
-  "secs": 3
+  "secs": 7
  },
  {
-  "script": "appA_1_per_m.py",
+  "script": "fig_ear.py",
   "args": [],
   "rc": 0,
-  "secs": 1257
+  "secs": 1
  },
  {
-  "script": "appA_1_all_m.py",
+  "script": "fig_schematics.py",
   "args": [],
   "rc": 0,
-  "secs": 868
+  "secs": 1
  },
  {
-  "script": "appA_2_identity.py",
+  "script": "fig_slots.py",
   "args": [],
   "rc": 0,
-  "secs": 4
+  "secs": 1
  },
  {
-  "script": "appA_2_legality.py",
+  "script": "fig_transfer.py",
   "args": [],
   "rc": 0,
   "secs": 2
  },
  {
-  "script": "appA_3_frontier.py",
+  "script": "fig_visits.py",
   "args": [],
   "rc": 0,
-  "secs": 4
- },
- {
-  "script": "appA_chain_law.py",
-  "args": [
-   "15",
-   "17",
-   "19",
-   "21",
-   "23",
-   "25",
-   "27",
-   "29",
-   "31",
-   "33",
-   "35",
-   "37",
-   "39",
-   "41",
-   "43",
-   "45",
-   "47",
-   "49",
-   "51",
-   "53",
-   "55",
-   "57",
-   "59",
-   "61",
-   "63"
-  ],
-  "rc": 0,
-  "secs": 94
- },
- {
-  "script": "figures.py",
-  "args": [],
-  "rc": 0,
-  "secs": 8
- },
- {
-  "script": "noncp_catalogue.py",
-  "args": [],
-  "rc": 0,
-  "secs": 1090,
-  "note": "all 28 rows from scratch, run separately after run_all was changed to rebuild the whole catalogue"
- },
- {
-  "script": "appA_corners.py",
-  "args": [],
-  "rc": 0,
-  "secs": 164,
-  "note": "added after the run; run separately"
+  "secs": 1
  }
 ]

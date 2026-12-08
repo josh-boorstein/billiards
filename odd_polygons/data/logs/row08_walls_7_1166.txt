@@ -1,0 +1,9 @@
+7:1,1,6,6 checks {'L_absorbs': True}
+  stage0 kinds {'0,1': 'exit', '1,13': 'exit', '2,15': 'exit', '2,17': 'exit', '2,19': 'exit', '2,21': 'perp', '2,23': 'perp', '2,25': 'perp', '3,17': 'perp', '3,19': 'perp', '3,21': 'perp', '3,23': 'exit', '3,25': 'exit', '3,27': 'exit'}
+  families 12 pair stats {'none': 40, 'unique_rational': 12, 'line': 10, 'infinite': 10, 'finite_coincidences': 0}
+  fail []  regular ends {'ends': 0, 'consistent': 0, 'bad': 0}
+  INFINITE NON-REVERSE {'u': 0, 'v': 2, 'a': ((0, 1), 'V2', 1, (1,)), 'b': ((1, 13), 'V3', 1, (1,)), 'reverse_ends': False}
+  INFINITE NON-REVERSE {'u': 0, 'v': 11, 'a': ((0, 1), 'V2', 1, (1,)), 'b': ((3, 27), 'V1', 1, (1,)), 'reverse_ends': False}
+  INFINITE NON-REVERSE {'u': 2, 'v': 5, 'a': ((1, 13), 'V3', 1, (1,)), 'b': ((2, 15), 'V0', 1, (1,)), 'reverse_ends': False}
+  INFINITE NON-REVERSE {'u': 5, 'v': 11, 'a': ((2, 15), 'V0', 1, (1,)), 'b': ((3, 27), 'V1', 1, (1,)), 'reverse_ends': False}
+  infinite overlaps all reversals: False

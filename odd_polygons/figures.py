@@ -1,4 +1,4 @@
-"""[Deposit] Figures 1-4 (content asserted against exact data first). Paper: "Perpendicular billiards in rational polygons of odd denominator". Research name: probes/s956_figures.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] the figures fig2.pdf (the family S1) and fig3.pdf (a trapezoid); also fig1, fig4 of an earlier version. Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s956_figures.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s956 (`s955-e`): the figures of paper 2 (`tex/oddpoly/oddpoly.tex`).
 
@@ -22,7 +22,7 @@ CONTROLS (asserted): Fig 1 — every leaf at s ∈ (φ⁻², 1) has word 1,3,2,0
   π/N, the folded path and the chord have the same length; the 2N copies close up.
 Paths are float-traced, for drawing only. Not pre-registered: figures. PRIOR ART: probes/s949_tri_figures.py (paper 1, same
 style), probes/s941_fig_decomp.py (Π_31 decomposition graph, research version). DATA: none.
-Output: probes/figs/s956_fig{1,2,3,4}.pdf (+ .png), copied to tex/oddpoly/fig{1,2,3,4}.pdf.
+Output: figs/fig{1,2,3,4}.pdf (+ .png), copied to tex/oddpoly/fig{1,2,3,4}.pdf.
 Run from the repo root:
 PYTHONPATH=.:engine:archive/scripts_2026-07:archive/scripts_2026-08:probes .venv/bin/python3.13 probes/s956_figures.py [1 2 3 4]
 """

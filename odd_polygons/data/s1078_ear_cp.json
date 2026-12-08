@@ -1,0 +1,1023 @@
+{
+ "rows": [
+  {
+   "m": 1,
+   "a": 1,
+   "N": 15,
+   "ear": [
+    9,
+    8,
+    13
+   ],
+   "den": 30,
+   "j": 34,
+   "ear_counts": {
+    "cylinder": 14
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 11
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 17,
+   "ear": [
+    11,
+    8,
+    15
+   ],
+   "den": 34,
+   "j": 38,
+   "ear_counts": {
+    "cylinder": 18
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 13
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 19,
+   "ear": [
+    13,
+    8,
+    17
+   ],
+   "den": 38,
+   "j": 42,
+   "ear_counts": {
+    "cylinder": 20
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 14
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 21,
+   "ear": [
+    15,
+    8,
+    19
+   ],
+   "den": 42,
+   "j": 46,
+   "ear_counts": {
+    "cylinder": 22
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 16
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 23,
+   "ear": [
+    17,
+    8,
+    21
+   ],
+   "den": 46,
+   "j": 50,
+   "ear_counts": {
+    "cylinder": 24
+   },
+   "quad_counts": {
+    "no_periodic": 4,
+    "cylinder": 15
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 25,
+   "ear": [
+    19,
+    8,
+    23
+   ],
+   "den": 50,
+   "j": 54,
+   "ear_counts": {
+    "cylinder": 26
+   },
+   "quad_counts": {
+    "no_periodic": 4,
+    "cylinder": 17
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 27,
+   "ear": [
+    21,
+    8,
+    25
+   ],
+   "den": 54,
+   "j": 58,
+   "ear_counts": {
+    "cylinder": 28
+   },
+   "quad_counts": {
+    "no_periodic": 4,
+    "cylinder": 18
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 29,
+   "ear": [
+    23,
+    8,
+    27
+   ],
+   "den": 58,
+   "j": 62,
+   "ear_counts": {
+    "cylinder": 30
+   },
+   "quad_counts": {
+    "no_periodic": 4,
+    "cylinder": 20
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 31,
+   "ear": [
+    25,
+    8,
+    29
+   ],
+   "den": 62,
+   "j": 66,
+   "ear_counts": {
+    "cylinder": 32
+   },
+   "quad_counts": {
+    "no_periodic": 6,
+    "cylinder": 19
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 33,
+   "ear": [
+    27,
+    8,
+    31
+   ],
+   "den": 66,
+   "j": 70,
+   "ear_counts": {
+    "cylinder": 34
+   },
+   "quad_counts": {
+    "no_periodic": 6,
+    "cylinder": 21
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 35,
+   "ear": [
+    29,
+    8,
+    33
+   ],
+   "den": 70,
+   "j": 74,
+   "ear_counts": {
+    "cylinder": 36
+   },
+   "quad_counts": {
+    "no_periodic": 6,
+    "cylinder": 22
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 37,
+   "ear": [
+    31,
+    8,
+    35
+   ],
+   "den": 74,
+   "j": 78,
+   "ear_counts": {
+    "cylinder": 38
+   },
+   "quad_counts": {
+    "no_periodic": 6,
+    "cylinder": 24
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 39,
+   "ear": [
+    33,
+    8,
+    37
+   ],
+   "den": 78,
+   "j": 82,
+   "ear_counts": {
+    "cylinder": 40
+   },
+   "quad_counts": {
+    "no_periodic": 8,
+    "cylinder": 23
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 41,
+   "ear": [
+    35,
+    8,
+    39
+   ],
+   "den": 82,
+   "j": 86,
+   "ear_counts": {
+    "cylinder": 42
+   },
+   "quad_counts": {
+    "no_periodic": 8,
+    "cylinder": 25
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 43,
+   "ear": [
+    37,
+    8,
+    41
+   ],
+   "den": 86,
+   "j": 90,
+   "ear_counts": {
+    "cylinder": 44
+   },
+   "quad_counts": {
+    "no_periodic": 8,
+    "cylinder": 26
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 45,
+   "ear": [
+    39,
+    8,
+    43
+   ],
+   "den": 90,
+   "j": 94,
+   "ear_counts": {
+    "cylinder": 46
+   },
+   "quad_counts": {
+    "no_periodic": 8,
+    "cylinder": 28
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 47,
+   "ear": [
+    41,
+    8,
+    45
+   ],
+   "den": 94,
+   "j": 98,
+   "ear_counts": {
+    "cylinder": 48
+   },
+   "quad_counts": {
+    "no_periodic": 10,
+    "cylinder": 27
+   }
+  },
+  {
+   "m": 1,
+   "a": 1,
+   "N": 49,
+   "ear": [
+    43,
+    8,
+    47
+   ],
+   "den": 98,
+   "j": 102,
+   "ear_counts": {
+    "cylinder": 50
+   },
+   "quad_counts": {
+    "no_periodic": 10,
+    "cylinder": 29
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 29,
+   "ear": [
+    17,
+    16,
+    25
+   ],
+   "den": 58,
+   "j": 74,
+   "ear_counts": {
+    "cylinder": 30
+   },
+   "quad_counts": {
+    "cylinder": 22,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 31,
+   "ear": [
+    19,
+    16,
+    27
+   ],
+   "den": 62,
+   "j": 78,
+   "ear_counts": {
+    "cylinder": 32
+   },
+   "quad_counts": {
+    "cylinder": 23,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 33,
+   "ear": [
+    21,
+    16,
+    29
+   ],
+   "den": 66,
+   "j": 82,
+   "ear_counts": {
+    "cylinder": 34
+   },
+   "quad_counts": {
+    "cylinder": 25,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 35,
+   "ear": [
+    23,
+    16,
+    31
+   ],
+   "den": 70,
+   "j": 86,
+   "ear_counts": {
+    "cylinder": 36
+   },
+   "quad_counts": {
+    "cylinder": 26,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 37,
+   "ear": [
+    25,
+    16,
+    33
+   ],
+   "den": 74,
+   "j": 90,
+   "ear_counts": {
+    "cylinder": 38
+   },
+   "quad_counts": {
+    "cylinder": 28,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 39,
+   "ear": [
+    27,
+    16,
+    35
+   ],
+   "den": 78,
+   "j": 94,
+   "ear_counts": {
+    "cylinder": 40
+   },
+   "quad_counts": {
+    "cylinder": 29,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 41,
+   "ear": [
+    29,
+    16,
+    37
+   ],
+   "den": 82,
+   "j": 98,
+   "ear_counts": {
+    "cylinder": 42
+   },
+   "quad_counts": {
+    "cylinder": 31,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 43,
+   "ear": [
+    31,
+    16,
+    39
+   ],
+   "den": 86,
+   "j": 102,
+   "ear_counts": {
+    "cylinder": 44
+   },
+   "quad_counts": {
+    "cylinder": 32,
+    "no_periodic": 2
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 45,
+   "ear": [
+    33,
+    16,
+    41
+   ],
+   "den": 90,
+   "j": 106,
+   "ear_counts": {
+    "cylinder": 46
+   },
+   "quad_counts": {
+    "cylinder": 32,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 47,
+   "ear": [
+    35,
+    16,
+    43
+   ],
+   "den": 94,
+   "j": 110,
+   "ear_counts": {
+    "cylinder": 48
+   },
+   "quad_counts": {
+    "cylinder": 33,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 49,
+   "ear": [
+    37,
+    16,
+    45
+   ],
+   "den": 98,
+   "j": 114,
+   "ear_counts": {
+    "cylinder": 50
+   },
+   "quad_counts": {
+    "cylinder": 35,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 51,
+   "ear": [
+    39,
+    16,
+    47
+   ],
+   "den": 102,
+   "j": 118,
+   "ear_counts": {
+    "cylinder": 52
+   },
+   "quad_counts": {
+    "cylinder": 36,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 53,
+   "ear": [
+    41,
+    16,
+    49
+   ],
+   "den": 106,
+   "j": 122,
+   "ear_counts": {
+    "cylinder": 54
+   },
+   "quad_counts": {
+    "cylinder": 38,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 55,
+   "ear": [
+    43,
+    16,
+    51
+   ],
+   "den": 110,
+   "j": 126,
+   "ear_counts": {
+    "cylinder": 56
+   },
+   "quad_counts": {
+    "cylinder": 39,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 57,
+   "ear": [
+    45,
+    16,
+    53
+   ],
+   "den": 114,
+   "j": 130,
+   "ear_counts": {
+    "cylinder": 58
+   },
+   "quad_counts": {
+    "cylinder": 41,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 59,
+   "ear": [
+    47,
+    16,
+    55
+   ],
+   "den": 118,
+   "j": 134,
+   "ear_counts": {
+    "cylinder": 60
+   },
+   "quad_counts": {
+    "cylinder": 42,
+    "no_periodic": 4
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 61,
+   "ear": [
+    49,
+    16,
+    57
+   ],
+   "den": 122,
+   "j": 138,
+   "ear_counts": {
+    "cylinder": 62
+   },
+   "quad_counts": {
+    "cylinder": 42,
+    "no_periodic": 6
+   }
+  },
+  {
+   "m": 2,
+   "a": 1,
+   "N": 63,
+   "ear": [
+    51,
+    16,
+    59
+   ],
+   "den": 126,
+   "j": 142,
+   "ear_counts": {
+    "cylinder": 64
+   },
+   "quad_counts": {
+    "cylinder": 43,
+    "no_periodic": 6
+   }
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 29,
+   "ear": [
+    17,
+    16,
+    25
+   ],
+   "den": 58,
+   "j": 66,
+   "ear_counts": {
+    "cylinder": 30
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 31,
+   "ear": [
+    19,
+    16,
+    27
+   ],
+   "den": 62,
+   "j": 70,
+   "ear_counts": {
+    "cylinder": 32
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 33,
+   "ear": [
+    21,
+    16,
+    29
+   ],
+   "den": 66,
+   "j": 74,
+   "ear_counts": {
+    "cylinder": 34
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 35,
+   "ear": [
+    23,
+    16,
+    31
+   ],
+   "den": 70,
+   "j": 78,
+   "ear_counts": {
+    "cylinder": 36
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 37,
+   "ear": [
+    25,
+    16,
+    33
+   ],
+   "den": 74,
+   "j": 82,
+   "ear_counts": {
+    "cylinder": 38
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 39,
+   "ear": [
+    27,
+    16,
+    35
+   ],
+   "den": 78,
+   "j": 86,
+   "ear_counts": {
+    "cylinder": 40
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 41,
+   "ear": [
+    29,
+    16,
+    37
+   ],
+   "den": 82,
+   "j": 90,
+   "ear_counts": {
+    "cylinder": 42
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 43,
+   "ear": [
+    31,
+    16,
+    39
+   ],
+   "den": 86,
+   "j": 94,
+   "ear_counts": {
+    "cylinder": 44
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 45,
+   "ear": [
+    33,
+    16,
+    41
+   ],
+   "den": 90,
+   "j": 98,
+   "ear_counts": {
+    "cylinder": 46
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 47,
+   "ear": [
+    35,
+    16,
+    43
+   ],
+   "den": 94,
+   "j": 102,
+   "ear_counts": {
+    "cylinder": 48
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 1,
+   "a": 2,
+   "N": 49,
+   "ear": [
+    37,
+    16,
+    45
+   ],
+   "den": 98,
+   "j": 106,
+   "ear_counts": {
+    "cylinder": 50
+   },
+   "quad_counts": null
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 43,
+   "ear": [
+    25,
+    24,
+    37
+   ],
+   "den": 86,
+   "j": 114,
+   "ear_counts": {
+    "cylinder": 44
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 32
+   }
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 45,
+   "skip": "reducible"
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 47,
+   "ear": [
+    29,
+    24,
+    41
+   ],
+   "den": 94,
+   "j": 122,
+   "ear_counts": {
+    "cylinder": 48
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 35
+   }
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 49,
+   "ear": [
+    31,
+    24,
+    43
+   ],
+   "den": 98,
+   "j": 126,
+   "ear_counts": {
+    "cylinder": 50
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 37
+   }
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 51,
+   "skip": "reducible"
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 53,
+   "ear": [
+    35,
+    24,
+    47
+   ],
+   "den": 106,
+   "j": 134,
+   "ear_counts": {
+    "cylinder": 54
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 40
+   }
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 55,
+   "ear": [
+    37,
+    24,
+    49
+   ],
+   "den": 110,
+   "j": 138,
+   "ear_counts": {
+    "cylinder": 56
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 41
+   }
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 57,
+   "skip": "reducible"
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 59,
+   "ear": [
+    41,
+    24,
+    53
+   ],
+   "den": 118,
+   "j": 146,
+   "ear_counts": {
+    "cylinder": 60
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 44
+   }
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 61,
+   "ear": [
+    43,
+    24,
+    55
+   ],
+   "den": 122,
+   "j": 150,
+   "ear_counts": {
+    "cylinder": 62
+   },
+   "quad_counts": {
+    "no_periodic": 2,
+    "cylinder": 46
+   }
+  },
+  {
+   "m": 3,
+   "a": 1,
+   "N": 63,
+   "skip": "reducible"
+  }
+ ],
+ "n_ears": 54,
+ "fail": 0
+}

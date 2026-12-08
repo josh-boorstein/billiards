@@ -1,0 +1,1671 @@
+{
+ "9": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 53,
+  "nonCP": 0,
+  "nonCP_mirror_free": 0,
+  "nonCP_rows": [],
+  "secs": 1
+ },
+ "11": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 78,
+  "nonCP": 0,
+  "nonCP_mirror_free": 0,
+  "nonCP_rows": [],
+  "secs": 2
+ },
+ "13": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 106,
+  "nonCP": 0,
+  "nonCP_mirror_free": 0,
+  "nonCP_rows": [],
+  "secs": 4
+ },
+ "15": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 135,
+  "nonCP": 1,
+  "nonCP_mirror_free": 1,
+  "nonCP_rows": [
+   {
+    "key": [
+     9,
+     4,
+     13,
+     13,
+     2,
+     13
+    ],
+    "angles": [
+     11,
+     4,
+     13,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 11
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 8
+ },
+ "17": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 174,
+  "nonCP": 1,
+  "nonCP_mirror_free": 1,
+  "nonCP_rows": [
+   {
+    "key": [
+     11,
+     4,
+     15,
+     15,
+     2,
+     15
+    ],
+    "angles": [
+     13,
+     4,
+     15,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 13
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 12
+ },
+ "19": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 214,
+  "nonCP": 1,
+  "nonCP_mirror_free": 1,
+  "nonCP_rows": [
+   {
+    "key": [
+     13,
+     4,
+     17,
+     17,
+     2,
+     17
+    ],
+    "angles": [
+     15,
+     4,
+     17,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 14
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 7
+ },
+ "21": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 252,
+  "nonCP": 1,
+  "nonCP_mirror_free": 1,
+  "nonCP_rows": [
+   {
+    "key": [
+     15,
+     4,
+     19,
+     19,
+     2,
+     19
+    ],
+    "angles": [
+     17,
+     4,
+     19,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 16
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 15
+ },
+ "23": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 306,
+  "nonCP": 1,
+  "nonCP_mirror_free": 1,
+  "nonCP_rows": [
+   {
+    "key": [
+     17,
+     4,
+     21,
+     21,
+     2,
+     21
+    ],
+    "angles": [
+     19,
+     4,
+     21,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 4,
+     "cylinder": 15
+    },
+    "bad": 4
+   }
+  ],
+  "secs": 27
+ },
+ "25": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 358,
+  "nonCP": 1,
+  "nonCP_mirror_free": 1,
+  "nonCP_rows": [
+   {
+    "key": [
+     19,
+     4,
+     23,
+     23,
+     2,
+     23
+    ],
+    "angles": [
+     21,
+     4,
+     23,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 4,
+     "cylinder": 17
+    },
+    "bad": 4
+   }
+  ],
+  "secs": 42
+ },
+ "27": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 404,
+  "nonCP": 1,
+  "nonCP_mirror_free": 1,
+  "nonCP_rows": [
+   {
+    "key": [
+     21,
+     4,
+     25,
+     25,
+     2,
+     25
+    ],
+    "angles": [
+     23,
+     4,
+     25,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 4,
+     "cylinder": 18
+    },
+    "bad": 4
+   }
+  ],
+  "secs": 60
+ },
+ "29": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 474,
+  "nonCP": 3,
+  "nonCP_mirror_free": 3,
+  "nonCP_rows": [
+   {
+    "key": [
+     23,
+     4,
+     27,
+     27,
+     2,
+     27
+    ],
+    "angles": [
+     25,
+     4,
+     27,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 4,
+     "cylinder": 20
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     17,
+     8,
+     25,
+     27,
+     2,
+     27
+    ],
+    "angles": [
+     22,
+     8,
+     26,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 22,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     17,
+     8,
+     25,
+     25,
+     4,
+     25
+    ],
+    "angles": [
+     21,
+     8,
+     25,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 25,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 83
+ },
+ "31": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 538,
+  "nonCP": 4,
+  "nonCP_mirror_free": 4,
+  "nonCP_rows": [
+   {
+    "key": [
+     25,
+     4,
+     29,
+     29,
+     2,
+     29
+    ],
+    "angles": [
+     27,
+     4,
+     29,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 6,
+     "cylinder": 19
+    },
+    "bad": 6
+   },
+   {
+    "key": [
+     19,
+     8,
+     27,
+     29,
+     2,
+     29
+    ],
+    "angles": [
+     24,
+     8,
+     28,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 23,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     21,
+     8,
+     25,
+     29,
+     2,
+     29
+    ],
+    "angles": [
+     25,
+     8,
+     27,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 21
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     19,
+     8,
+     27,
+     27,
+     4,
+     27
+    ],
+    "angles": [
+     23,
+     8,
+     27,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 27,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 112
+ },
+ "33": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 591,
+  "nonCP": 4,
+  "nonCP_mirror_free": 4,
+  "nonCP_rows": [
+   {
+    "key": [
+     27,
+     4,
+     31,
+     31,
+     2,
+     31
+    ],
+    "angles": [
+     29,
+     4,
+     31,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 6,
+     "cylinder": 21
+    },
+    "bad": 6
+   },
+   {
+    "key": [
+     21,
+     8,
+     29,
+     31,
+     2,
+     31
+    ],
+    "angles": [
+     26,
+     8,
+     30,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 25,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     23,
+     8,
+     27,
+     31,
+     2,
+     31
+    ],
+    "angles": [
+     27,
+     8,
+     29,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 23
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     21,
+     8,
+     29,
+     29,
+     4,
+     29
+    ],
+    "angles": [
+     25,
+     8,
+     29,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 29,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 146
+ },
+ "35": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 678,
+  "nonCP": 4,
+  "nonCP_mirror_free": 4,
+  "nonCP_rows": [
+   {
+    "key": [
+     29,
+     4,
+     33,
+     33,
+     2,
+     33
+    ],
+    "angles": [
+     31,
+     4,
+     33,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 6,
+     "cylinder": 22
+    },
+    "bad": 6
+   },
+   {
+    "key": [
+     23,
+     8,
+     31,
+     33,
+     2,
+     33
+    ],
+    "angles": [
+     28,
+     8,
+     32,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 26,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     25,
+     8,
+     29,
+     33,
+     2,
+     33
+    ],
+    "angles": [
+     29,
+     8,
+     31,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 24
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     23,
+     8,
+     31,
+     31,
+     4,
+     31
+    ],
+    "angles": [
+     27,
+     8,
+     31,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 31,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 188
+ },
+ "37": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 754,
+  "nonCP": 4,
+  "nonCP_mirror_free": 4,
+  "nonCP_rows": [
+   {
+    "key": [
+     31,
+     4,
+     35,
+     35,
+     2,
+     35
+    ],
+    "angles": [
+     33,
+     4,
+     35,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 6,
+     "cylinder": 24
+    },
+    "bad": 6
+   },
+   {
+    "key": [
+     25,
+     8,
+     33,
+     35,
+     2,
+     35
+    ],
+    "angles": [
+     30,
+     8,
+     34,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 28,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     27,
+     8,
+     31,
+     35,
+     2,
+     35
+    ],
+    "angles": [
+     31,
+     8,
+     33,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 26
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     25,
+     8,
+     33,
+     33,
+     4,
+     33
+    ],
+    "angles": [
+     29,
+     8,
+     33,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 32,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 237
+ },
+ "39": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 813,
+  "nonCP": 4,
+  "nonCP_mirror_free": 4,
+  "nonCP_rows": [
+   {
+    "key": [
+     33,
+     4,
+     37,
+     37,
+     2,
+     37
+    ],
+    "angles": [
+     35,
+     4,
+     37,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 8,
+     "cylinder": 23
+    },
+    "bad": 8
+   },
+   {
+    "key": [
+     27,
+     8,
+     35,
+     37,
+     2,
+     37
+    ],
+    "angles": [
+     32,
+     8,
+     36,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 29,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     29,
+     8,
+     33,
+     37,
+     2,
+     37
+    ],
+    "angles": [
+     33,
+     8,
+     35,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 27
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     27,
+     8,
+     35,
+     35,
+     4,
+     35
+    ],
+    "angles": [
+     31,
+     8,
+     35,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 34,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 295
+ },
+ "41": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 918,
+  "nonCP": 4,
+  "nonCP_mirror_free": 4,
+  "nonCP_rows": [
+   {
+    "key": [
+     35,
+     4,
+     39,
+     39,
+     2,
+     39
+    ],
+    "angles": [
+     37,
+     4,
+     39,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 8,
+     "cylinder": 25
+    },
+    "bad": 8
+   },
+   {
+    "key": [
+     29,
+     8,
+     37,
+     39,
+     2,
+     39
+    ],
+    "angles": [
+     34,
+     8,
+     38,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 31,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     31,
+     8,
+     35,
+     39,
+     2,
+     39
+    ],
+    "angles": [
+     35,
+     8,
+     37,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 29
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     29,
+     8,
+     37,
+     37,
+     4,
+     37
+    ],
+    "angles": [
+     33,
+     8,
+     37,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 36,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 364
+ },
+ "43": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 1006,
+  "nonCP": 5,
+  "nonCP_mirror_free": 5,
+  "nonCP_rows": [
+   {
+    "key": [
+     37,
+     4,
+     41,
+     41,
+     2,
+     41
+    ],
+    "angles": [
+     39,
+     4,
+     41,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 8,
+     "cylinder": 26
+    },
+    "bad": 8
+   },
+   {
+    "key": [
+     31,
+     8,
+     39,
+     41,
+     2,
+     41
+    ],
+    "angles": [
+     36,
+     8,
+     40,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 32,
+     "no_periodic": 2
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     33,
+     8,
+     37,
+     41,
+     2,
+     41
+    ],
+    "angles": [
+     37,
+     8,
+     39,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 30
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     25,
+     12,
+     37,
+     41,
+     2,
+     41
+    ],
+    "angles": [
+     33,
+     12,
+     39,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 32
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     31,
+     8,
+     39,
+     39,
+     4,
+     39
+    ],
+    "angles": [
+     35,
+     8,
+     39,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 38,
+     "no_periodic": 2
+    },
+    "bad": 2
+   }
+  ],
+  "secs": 443
+ },
+ "45": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 1070,
+  "nonCP": 5,
+  "nonCP_mirror_free": 5,
+  "nonCP_rows": [
+   {
+    "key": [
+     39,
+     4,
+     43,
+     43,
+     2,
+     43
+    ],
+    "angles": [
+     41,
+     4,
+     43,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 8,
+     "cylinder": 28
+    },
+    "bad": 8
+   },
+   {
+    "key": [
+     33,
+     8,
+     41,
+     43,
+     2,
+     43
+    ],
+    "angles": [
+     38,
+     8,
+     42,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 32,
+     "no_periodic": 4
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     35,
+     8,
+     39,
+     43,
+     2,
+     43
+    ],
+    "angles": [
+     39,
+     8,
+     41,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 32
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     27,
+     12,
+     39,
+     43,
+     2,
+     43
+    ],
+    "angles": [
+     35,
+     12,
+     41,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 34
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     33,
+     8,
+     41,
+     41,
+     4,
+     41
+    ],
+    "angles": [
+     37,
+     8,
+     41,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 37,
+     "no_periodic": 4
+    },
+    "bad": 4
+   }
+  ],
+  "secs": 530
+ },
+ "47": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 1194,
+  "nonCP": 6,
+  "nonCP_mirror_free": 6,
+  "nonCP_rows": [
+   {
+    "key": [
+     41,
+     4,
+     45,
+     45,
+     2,
+     45
+    ],
+    "angles": [
+     43,
+     4,
+     45,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 10,
+     "cylinder": 27
+    },
+    "bad": 10
+   },
+   {
+    "key": [
+     35,
+     8,
+     43,
+     45,
+     2,
+     45
+    ],
+    "angles": [
+     40,
+     8,
+     44,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 33,
+     "no_periodic": 4
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     37,
+     8,
+     41,
+     45,
+     2,
+     45
+    ],
+    "angles": [
+     41,
+     8,
+     43,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 4,
+     "cylinder": 29
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     29,
+     12,
+     41,
+     45,
+     2,
+     45
+    ],
+    "angles": [
+     37,
+     12,
+     43,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 35
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     33,
+     12,
+     37,
+     45,
+     2,
+     45
+    ],
+    "angles": [
+     39,
+     12,
+     41,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 31
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     35,
+     8,
+     43,
+     43,
+     4,
+     43
+    ],
+    "angles": [
+     39,
+     8,
+     43,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 39,
+     "no_periodic": 4
+    },
+    "bad": 4
+   }
+  ],
+  "secs": 635
+ },
+ "49": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 1294,
+  "nonCP": 6,
+  "nonCP_mirror_free": 6,
+  "nonCP_rows": [
+   {
+    "key": [
+     43,
+     4,
+     47,
+     47,
+     2,
+     47
+    ],
+    "angles": [
+     45,
+     4,
+     47,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 10,
+     "cylinder": 29
+    },
+    "bad": 10
+   },
+   {
+    "key": [
+     37,
+     8,
+     45,
+     47,
+     2,
+     47
+    ],
+    "angles": [
+     42,
+     8,
+     46,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 35,
+     "no_periodic": 4
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     39,
+     8,
+     43,
+     47,
+     2,
+     47
+    ],
+    "angles": [
+     43,
+     8,
+     45,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 4,
+     "cylinder": 31
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     31,
+     12,
+     43,
+     47,
+     2,
+     47
+    ],
+    "angles": [
+     39,
+     12,
+     45,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 37
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     35,
+     12,
+     39,
+     47,
+     2,
+     47
+    ],
+    "angles": [
+     41,
+     12,
+     43,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 33
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     37,
+     8,
+     45,
+     45,
+     4,
+     45
+    ],
+    "angles": [
+     41,
+     8,
+     45,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 41,
+     "no_periodic": 4
+    },
+    "bad": 4
+   }
+  ],
+  "secs": 752
+ },
+ "51": {
+  "apexes": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "shapes": 1362,
+  "nonCP": 6,
+  "nonCP_mirror_free": 6,
+  "nonCP_rows": [
+   {
+    "key": [
+     45,
+     4,
+     49,
+     49,
+     2,
+     49
+    ],
+    "angles": [
+     47,
+     4,
+     49,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 10,
+     "cylinder": 30
+    },
+    "bad": 10
+   },
+   {
+    "key": [
+     39,
+     8,
+     47,
+     49,
+     2,
+     49
+    ],
+    "angles": [
+     44,
+     8,
+     48,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 36,
+     "no_periodic": 4
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     41,
+     8,
+     45,
+     49,
+     2,
+     49
+    ],
+    "angles": [
+     45,
+     8,
+     47,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 4,
+     "cylinder": 32
+    },
+    "bad": 4
+   },
+   {
+    "key": [
+     33,
+     12,
+     45,
+     49,
+     2,
+     49
+    ],
+    "angles": [
+     41,
+     12,
+     47,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 38
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     37,
+     12,
+     41,
+     49,
+     2,
+     49
+    ],
+    "angles": [
+     43,
+     12,
+     45,
+     2
+    ],
+    "mirror_free": true,
+    "counts": {
+     "no_periodic": 2,
+     "cylinder": 34
+    },
+    "bad": 2
+   },
+   {
+    "key": [
+     39,
+     8,
+     47,
+     47,
+     4,
+     47
+    ],
+    "angles": [
+     43,
+     8,
+     47,
+     4
+    ],
+    "mirror_free": true,
+    "counts": {
+     "cylinder": 43,
+     "no_periodic": 4
+    },
+    "bad": 4
+   }
+  ],
+  "secs": 883
+ }
+}

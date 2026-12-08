@@ -1,0 +1,5 @@
+5:1,2,3,4 checks {'L_absorbs': True}
+  stage0 kinds {'0,1': 'exit', '1,7': 'exit', '1,9': 'exit', '2,11': 'exit', '2,13': 'exit', '2,15': 'perp', '3,13': 'perp', '3,15': 'perp', '3,17': 'exit', '3,19': 'exit'}
+  families 20 pair stats {'none': 23, 'unique_rational': 32, 'line': 106, 'infinite': 14, 'finite_coincidences': 0}
+  fail []  regular ends {'ends': 8, 'consistent': 8, 'bad': 0}
+  infinite overlaps all reversals: True

@@ -7,16 +7,16 @@ abstract: >-
   theorem; The necklace of a rational right triangle; No arrivals; Non-perpendicular
   periodic orbits in mirror directions of right triangles; Singular perpendicular orbits
   and complete periodicity in rational triangles; Complete periodicity of perpendicular
-  billiards in rational triangles of prime denominator; Perpendicular billiards in rational
-  polygons of odd denominator; Finite perpendicular-beam partitions at irrational angles; Infinitely many perpendicular beams in right triangles at all but countably many irrational angles; and The limit map of perpendicular beams in right triangles: rooms, scales and finite points. A small core library (lib/) and one
+  billiards in rational triangles of prime denominator; Non-periodic perpendicular billiards in
+  rational polygons of every odd denominator N ≥ 15; Finite perpendicular-beam partitions at irrational angles; Infinitely many perpendicular beams in right triangles at all but countably many irrational angles; and The limit map of perpendicular beams in right triangles: rooms, scales and finite points. A small core library (lib/) and one
   directory per paper holding one script per statement; MANIFEST.md maps each script to the
   statement it supports.
 authors:
   - family-names: Boorstein
     given-names: Joshua
     orcid: "https://orcid.org/0009-0007-1291-2321"
-version: "v1.6"
-date-released: "2026-12-03"
+version: "v1.7"
+date-released: "2026-12-08"
 license: MIT
 repository-code: "https://github.com/josh-boorstein/billiards"
 keywords:

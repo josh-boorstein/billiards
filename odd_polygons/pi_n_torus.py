@@ -1,4 +1,4 @@
-"""[Deposit] Theorem 5.4 at m = 1 (Π_N): the per-x certificate on (0, 0.2095]; the Laurent ring. Paper: "Perpendicular billiards in rational polygons of odd denominator". Research name: probes/s935_pi_n_torus.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
+"""[Deposit] helper: exact tracing on Pi_N (used by pi_family). Paper: "Non-periodic perpendicular billiards in rational polygons of every odd denominator N >= 15". Research name: probes/s935_pi_n_torus.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under odd_polygons/) and this paragraph. Run through run_all.py; the usage lines below are the research repo's. Bracketed IDs and section marks (§sNNN) refer to the project's internal ledgers.
 
 s935 keeper (queue `s933-b`): Π_N = (N−4, 4, N−2, 2)/N IS NON-CP FOR EVERY ODD N ≥ 15 — a FORMAL certificate, uniform in N.
 

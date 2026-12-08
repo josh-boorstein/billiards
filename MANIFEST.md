@@ -168,39 +168,34 @@ counting argument of Appendix B. The §8 census bullets other than those named a
 
 ## The odd-denominator polygon paper (`odd_polygons/`)
 
-*Perpendicular billiards in rational polygons of odd denominator.* The scripts are the research keepers, copied (README);
-`run_all.py` runs them in order and checks each record against the paper's figures. §§2–3, Theorem 6.2, Lemmas 6.3–6.7 and
-Theorem 6.8 are proved by hand and have no script.
+*Non-periodic perpendicular billiards in rational polygons of every odd denominator N ≥ 15.* The scripts are the research
+keepers, copied (README); `run_all.py` runs them in order and checks each record against the paper's figures. Rows are those of
+the paper's Table A.3 ("every computation in the text"). Everything else in the paper — §§2–3, Proposition 4.1, Theorem 5.1 and
+its proof, Proposition 4.3, §6 — is proved by hand and has no script; rows 1 and 3 check two of those proofs.
 
 | Statement | Script | Research name |
 |---|---|---|
-| Remark 4.5 — the kite census: `134` kites, `89` with `p = 1`, `44` of the `45` with `p ≥ 3` free, all prongs finite; Example 4.6's four ratios | `s4_5_kite_census.py` (helper `area_test.py`, Lemma 4.1 along words) | `s928_kites.py` (`s928_poly_thmP.py`) |
-| Proposition 4.4 — the rhombus `(3,2,3,2)π/5`: free fraction exactly `φ/5` | `s4_4_rhombus.py` | `s930_rhombus_exact.py` |
-| Example 4.7 — the witnesses `(2,4,5,7)π/9`, `(4,5,9,12)π/15` (130 digits, Monte Carlo cross-check) and the scan of five families | `s4_7_witnesses.py`, `s4_7_scan.py` | `s929_asym_witness.py`, `s929_asym_free.py` |
-| Remark 4.11 — the kite `(41,15,67,15)π/69`: `8` free components, two frontier connections each, `p = 19`; `(5,6,5,2)π/9`: one ι-invariant free component of four cylinders | `s4_11_counts.py` | `s958_free_counts.py` |
-| Example 5.2 — the three non-periodic kites; their parents' classes re-certified from scratch (Appendix B.2) | `s5_2_kites.py`, `noncp_catalogue.py` | `s929_kite_noncp.py`, `s626_noncp_catalogue.py` |
-| Proposition 5.3(b), Table 1 — the fold obstruction on the `28` catalogued triangles; the four octagons | `s5_3_fold.py` | `s933_reflection_tilings.py` |
-| Theorem 5.4, steps (i)–(ii), Appendix B.0 — the template and the identities in `ℚ(i)(z, w)` | `thmC_identities.py` | `s951_series_first_look.py` |
-| Theorem 5.4, step (iii), Appendix B.1 — `252` conditions, `16` formally zero and `2` more at `w = z^{2m}`; `m ≥ 4` in two variables, `m = 2, 3` per `m` (`402`, `570` pairs), controls | `thmC_cert.py` (machinery `thmC_cert_s951.py`) | `s952_s1_edge_cert.py` (`s951_s1_allm_cert.py`) |
-| Theorem 5.4 at `m = 1` — `254` conditions, `236` certified on `(0, 0.2095]`, continued to `π/14` | `pi_n_torus.py`, `thmC_m1.py` | `s935_pi_n_torus.py`, `s952_pi_family.py` |
-| Theorem 5.4 — the identities at real `x`; Lemma 5.5's fold check | `thmC_family.py` | `s952_s1_family.py` |
-| Remark 5.6 — the onset census (`188` rows below the edge, all periodic; control) | `s5_6_onset.py` | `s954_onset_converse.py` |
-| Remark 6.9 — the `78` trapezoid vectors, `32` acyclic; (B), (C) for chains `≤ 6` | `s6_9_census.py` | `s932_transfer_census.py` |
-| Remark 6.9 — (B), (C) for the five acyclic vectors without a `π/N` corner (`3102` wall families for `(3,4,9,10)/13`) | `s6_9_five.py` | `s932_five_acyclic.py` |
-| Remark 6.10 — `a₀ = 1`, `N ≤ 13`: families meet only as reverses; the isosceles controls | `s6_10_walls.py`, `s6_10_isosceles.py` | `s931_twist_walls.py`, `s932_iso_test.py` |
-| Proposition A.1 — the tori of `Π_N`: identities symbolic in `n`; per-`m` certificates `m ≤ 6`; two-variable certificate `m ≥ 7` (`336` conditions) and distinctness | `appA_1_identities.py`, `appA_1_per_m.py`, `appA_1_all_m.py` | `s935_torus_ladder.py`, `s935_ladder_perm_cert.py`, `s937_ladder_allm_cert.py` |
-| Proposition A.2 — the loop relation and its legality | `appA_2_identity.py`, `appA_2_legality.py` | `s938_pin_loop.py`, `s938_pin_legal.py` |
-| Proposition A.3 — the frontier of the tori | `appA_3_frontier.py` | `s941_chain_frontier.py` |
-| Appendix A, measured — for odd `15 ≤ N ≤ 63` the `2(M + 1)` tori are all the minimal components | `appA_chain_law.py` | `s940_pin_frontier.py` |
-| Appendix A, measured — for odd `15 ≤ N ≤ 63` each free component has one boundary cycle, three corners, genus `2M + 2` (Gauss–Bonnet, exact) | `appA_corners.py` | `s945_corner_census.py` |
-| Figures 1–4 (content asserted against exact data first) | `figures.py` | `s956_figures.py` |
+| Row 1, Appendix A.1 — the exact one-variable check of the proof of Theorem 5.1: the two cycles of visits, `126` hit conditions (`16` vanish, `110` positive) | `row01_ear_exact.py` | `s1076_ear_exact.py` |
+| Row 2, Remark 4.2(b) — the rhombus `(3,2,3,2)π/5`, free fraction exactly `φ/5`; the free cylinders of `(2,4,5,7)π/9` and `(4,5,9,12)π/15` at isolated shapes (130 digits, Monte Carlo cross-check) | `row02_rhombus.py`, `row02_witnesses.py` (helper `asym_scan.py`) | `s930_rhombus_exact.py`, `s929_asym_witness.py` (`s929_asym_free.py`) |
+| Row 3, Proposition 4.3, Problem 1 — the parallelogram `(5,2,5,2)π/7`: area test at `69` ratios, exact decomposition at all `555` ratios `p/q ≤ 30` and three irrationals; the rotation's closed forms against them | `row03_para_sweep.py`, `row03_para_rotation.py` | `s1079_para_field.py`, `s1079_para_rotation.py` |
+| Row 4, Remark 5.3 — `54` ears, each completely periodic as a billiard table; `S₁(m; π/N)` at the `43` with `a = 1` not | `row04_ear_cp.py` | `s1078_ear_billiard_cp.py` |
+| Row 5, Problem 2 — the onset census: `188` quadrilaterals `S₁(m; aπ/N)` below the edge, all completely periodic; the first admissible `N > 14ma` (`12` pairs), none | `row05_onset.py` (helpers `s1_family.py`, `pi_family.py`, `series_first_look.py`, `pi_n_torus.py`, `fold_survivors.py`) | `s954_onset_converse.py` |
+| Row 6, Remark 5.6 — the kite `(119,45,45,45)π/127`: cylinders and `4` components with no periodic orbit (its parent's class from the recomputed catalogue) | `row06_kites.py`, `noncp_catalogue.py` | `s929_kite_noncp.py`, `s626_noncp_catalogue.py` |
+| Row 7, Remark 6.9 — the `78` trapezoid angle vectors, `32` acyclic; (H1), (H3) for the five with `a₀ ≥ 2` (`3102` wall families for `(3,4,9,10)/13`) | `row07_census.py`, `row07_five.py` | `s932_transfer_census.py`, `s932_five_acyclic.py` |
+| Row 8, Remark 6.10(a) — `a₀ = 1`, `N ≤ 13`: two wall families meet only when one is the reverse of the other | `row08_walls.py` | `s931_twist_walls.py` |
+| Row 9, Remark 6.10(b) — the isosceles controls `(1,1,N−1,N−1)/N` | `row09_isosceles.py` | `s932_iso_test.py` |
+| Row 10, Problem 3 — `(2,7,8,13)π/15`: free cylinders at the two shapes found by bisecting the change set | `row10_free_scan.py` | `s930_free_scan.py` (run tag `d`) |
+| Row 11, Problem 1 — five trapezoid families with cyclic transfer graphs: the capped fraction falls like `1/L` | `row11_twist_survey.py` (helper `twist_walk.py`) | `s931_twist_survey.py` (`s931_twist_walk.py`) |
+| Row 12, Problem 4 — `S₂(m)`, `m = 2, 3`: components with no periodic orbit exactly for `N ≥ 16m − 1`, odd `N ≤ 51` | `row12_apex_census.py` | `s946_apex_census.py` |
+| Figures (`fig2`, `fig3`, `fig_ear`, `fig_thmA`, `fig_cut`, `fig_omega`, `fig_slots`, `fig_transfer`, `fig_visits`) | `figures.py`, `fig_ear.py`, `fig_schematics.py`, `fig_slots.py`, `fig_transfer.py`, `fig_visits.py` | `s956_figures.py`, `s1076_fig_ear.py`, `s1077_fig_schematics.py`, `s1078_fig_{slots,transfer,visits}.py` |
 
 Engines: `flow_decomp.py`, `flow_poly.py`, `poly_seps.py`, `poly_corners.py`, `poly_exact.py`, `signed_relation.py`,
 `numfield.py` (research `engine/`, same names). Other helpers keep their research names without the `sNNN_` prefix.
 
-⚠ **Scope.** The §4 statements are evaluations along words read off a floating-point walk (Lemma 4.1 at 50–60 digits), and
-the paper labels them measurements; so are Remark 5.6 and the last paragraph of Appendix A. The README lists the measured
-statements that are not scripted here.
+⚠ **Scope.** Rows 2, 3 (area test), 10 and 11 are high-precision or floating-point measurements, as the paper labels them. Not
+scripted here: row 5's analysis of the swapped pairs (the chord run at `182` rows, the six exceptions, the pair above the edge),
+row 12 at `m = 4` and the genus of its components. The scripts of the earlier version (Theorem 5.4's certificates, the tori
+of `Π_N`, the kite census, the fold obstruction) are in releases v1.3–v1.6; that material is not in this version of the paper.
 
 ## The irrational-angle paper (`irrational_beams/`)
 
