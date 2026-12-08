@@ -1,0 +1,11 @@
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+fig2 {'lo': np.float64(0.3059325719313245), 'hi0': np.float64(0.43429913434277867), 'hi1': np.float64(0.4543427514578199), 'J0': np.float64(0.12836656241145417), 'J1': np.float64(0.020043617115041212), 'cos_factor': 1.2052692727585128, 'rot': np.float64(0.13505554119663918), 'shift0': 5.048024303791886, 'shift1': 3.7419190395139563}
+fig3 {'prong_dir_units': -11.0, 'word': [0, 3, 0], 'end': ('perp', 0), 'foot_angle_units': 2.0}
+ALL OK

@@ -153,7 +153,7 @@
   "stage0_vertex": 0,
   "families": 28,
   "W0": 0,
-  "sec": 0.1
+  "sec": 0.2
  },
  {
   "N": 7,
@@ -321,7 +321,7 @@
   "stage0_vertex": 0,
   "families": 230,
   "W0": 0,
-  "sec": 0.3
+  "sec": 0.4
  },
  {
   "N": 9,
@@ -336,7 +336,7 @@
   "stage0_vertex": 0,
   "families": 1760,
   "W0": 0,
-  "sec": 1.0
+  "sec": 1.1
  },
  {
   "N": 9,
@@ -378,7 +378,7 @@
   "stage0_vertex": 0,
   "families": 1760,
   "W0": 0,
-  "sec": 1.0
+  "sec": 1.1
  },
  {
   "N": 9,
@@ -543,7 +543,7 @@
   "stage0_vertex": 0,
   "families": 50,
   "W0": 0,
-  "sec": 0.5
+  "sec": 0.6
  },
  {
   "N": 11,
@@ -555,7 +555,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.6
+  "sec": 0.7
  },
  {
   "N": 11,
@@ -567,7 +567,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.5
+  "sec": 0.6
  },
  {
   "N": 11,
@@ -579,7 +579,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.5
+  "sec": 0.6
  },
  {
   "N": 11,
@@ -630,7 +630,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.6
+  "sec": 0.5
  },
  {
   "N": 11,
@@ -717,7 +717,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.4
+  "sec": 0.5
  },
  {
   "N": 13,
@@ -732,7 +732,7 @@
   "stage0_vertex": 0,
   "families": 18,
   "W0": 0,
-  "sec": 0.6
+  "sec": 0.7
  },
  {
   "N": 13,
@@ -747,7 +747,7 @@
   "stage0_vertex": 0,
   "families": 40,
   "W0": 0,
-  "sec": 0.8
+  "sec": 0.9
  },
  {
   "N": 13,
@@ -762,7 +762,7 @@
   "stage0_vertex": 0,
   "families": 46,
   "W0": 0,
-  "sec": 0.7
+  "sec": 0.9
  },
  {
   "N": 13,
@@ -777,7 +777,7 @@
   "stage0_vertex": 0,
   "families": 66,
   "W0": 0,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 13,
@@ -792,7 +792,7 @@
   "stage0_vertex": 0,
   "families": 58,
   "W0": 0,
-  "sec": 0.6
+  "sec": 0.7
  },
  {
   "N": 13,
@@ -807,7 +807,7 @@
   "stage0_vertex": 0,
   "families": 52,
   "W0": 0,
-  "sec": 0.6
+  "sec": 0.7
  },
  {
   "N": 13,
@@ -873,7 +873,7 @@
   "stage0_vertex": 0,
   "families": 846,
   "W0": 0,
-  "sec": 2.2
+  "sec": 2.3
  },
  {
   "N": 13,
@@ -885,7 +885,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 13,
@@ -900,7 +900,7 @@
   "stage0_vertex": 0,
   "families": 46,
   "W0": 0,
-  "sec": 0.8
+  "sec": 0.9
  },
  {
   "N": 13,
@@ -912,7 +912,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.9
+  "sec": 1.0
  },
  {
   "N": 13,
@@ -924,7 +924,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.9
  },
  {
   "N": 13,
@@ -949,7 +949,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 13,
@@ -961,7 +961,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 13,
@@ -1067,7 +1067,7 @@
   "stage0_vertex": 0,
   "families": 846,
   "W0": 0,
-  "sec": 2.2
+  "sec": 2.3
  },
  {
   "N": 13,
@@ -1079,7 +1079,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 13,
@@ -1154,7 +1154,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 13,
@@ -1166,7 +1166,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.8
+  "sec": 0.7
  },
  {
   "N": 13,
@@ -1310,7 +1310,7 @@
   "stage0_vertex": 0,
   "families": 54,
   "W0": 0,
-  "sec": 0.8
+  "sec": 0.9
  },
  {
   "N": 15,
@@ -1322,7 +1322,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.9
+  "sec": 1.0
  },
  {
   "N": 15,
@@ -1334,7 +1334,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.9
+  "sec": 1.0
  },
  {
   "N": 15,
@@ -1397,7 +1397,7 @@
   "stage0_vertex": 0,
   "families": 62,
   "W0": 0,
-  "sec": 0.7
+  "sec": 0.9
  },
  {
   "N": 15,
@@ -1436,7 +1436,7 @@
   "stage0_vertex": 0,
   "families": 3078,
   "W0": 0,
-  "sec": 3.3
+  "sec": 3.6
  },
  {
   "N": 15,
@@ -1475,7 +1475,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.8
+  "sec": 0.9
  },
  {
   "N": 15,
@@ -1487,7 +1487,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 15,
@@ -1511,7 +1511,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 15,
@@ -1523,7 +1523,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.6
+  "sec": 0.7
  },
  {
   "N": 15,
@@ -1550,7 +1550,7 @@
   "stage0_vertex": 0,
   "families": 70,
   "W0": 0,
-  "sec": 0.6
+  "sec": 0.7
  },
  {
   "N": 15,
@@ -1562,7 +1562,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.8
+  "sec": 0.9
  },
  {
   "N": 15,
@@ -1640,7 +1640,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.8
+  "sec": 0.7
  },
  {
   "N": 15,
@@ -1676,7 +1676,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.5
+  "sec": 0.6
  },
  {
   "N": 15,
@@ -1691,7 +1691,7 @@
   "stage0_vertex": 0,
   "families": 60,
   "W0": 0,
-  "sec": 0.5
+  "sec": 0.6
  },
  {
   "N": 15,
@@ -1703,7 +1703,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.7
+  "sec": 0.8
  },
  {
   "N": 15,
@@ -1739,7 +1739,7 @@
   ],
   "cyclic": true,
   "chain": null,
-  "sec": 0.6
+  "sec": 0.5
  },
  {
   "N": 15,

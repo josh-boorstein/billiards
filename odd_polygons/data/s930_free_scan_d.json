@@ -17,7 +17,7 @@
    "0.042766821540768709301",
    "0.38490139386691838371"
   ],
-  "n_tstar": 600,
+  "n_tstar": 397,
   "flagged": [
    {
     "t": "0.05403543756822323471820220166913449659866",
@@ -68,54 +68,7 @@
    },
    {
     "t": "0.07177697431284040114353309388884145374488",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 0.03831609184156742,
-    "branch_capped": 0,
-    "pairs": [
-     {
-      "from": 0,
-      "to": 0,
-      "loop": true,
-      "len": "2.048736879101208783",
-      "bounces": 7
-     },
-     {
-      "from": 3,
-      "to": 3,
-      "loop": true,
-      "len": "2.048736879101208783",
-      "bounces": 13
-     }
-    ],
-    "equal_len": [
-     [
-      0,
-      1
-     ]
-    ],
-    "slits": [],
-    "sprime": {
-     "3000": 0
-    },
-    "kinds": {
-     "vertex": 4,
-     "perp": 26
-    },
-    "closure": {
-     "tried": 1007,
-     "free": 40,
-     "closed": 40,
-     "late_hit": 0,
-     "periods": {
-      "14": 40
-     }
-    }
-   },
-   {
-    "t": "0.07177697431284040114353309397518341398255",
-    "nprong_changed": 1,
+    "nprong_changed": 2,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 0.03831609184156742,
@@ -162,178 +115,50 @@
    },
    {
     "t": "0.1487496662746803311252537962102621514521",
-    "nprong_changed": 1,
+    "nprong_changed": 2,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 2.7050335896875662e-27,
     "branch_capped": 0
    },
    {
-    "t": "0.1487496662746803311252537962197873415681",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 9.9470213893726e-28,
-    "branch_capped": 0
-   },
-   {
     "t": "0.2527617250676956669425348136130354481729",
-    "nprong_changed": 1,
+    "nprong_changed": 4,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 3.623661365612069e-27,
     "branch_capped": 0
    },
    {
-    "t": "0.2527617250676956669425348137624234254839",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 1.2093836622827831e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.2527617250676956669425348138109738386213",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 6.413857158120561e-28,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.2527617250676956669425348138172467601021",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": -2.788510566098122e-29,
-    "branch_capped": 0
-   },
-   {
     "t": "0.2643134930299620914238371025558262934408",
-    "nprong_changed": 1,
+    "nprong_changed": 4,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 5.328043169866746e-27,
     "branch_capped": 0
    },
    {
-    "t": "0.2643134930299620914238371026754762172859",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 3.9247821935014746e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.2643134930299620914238371031468492312234",
-    "nprong_changed": 2,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 5.982882319875436e-28,
-    "branch_capped": 0
-   },
-   {
     "t": "0.2690906741984986951288984381864956257275",
-    "nprong_changed": 1,
+    "nprong_changed": 3,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 1.3619985165241707e-27,
     "branch_capped": 0
    },
    {
-    "t": "0.2690906741984986951288984382018903903849",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 1.0935530871665204e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.2690906741984986951288984382116871078131",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 4.549330630152346e-28,
-    "branch_capped": 0
-   },
-   {
     "t": "0.283004646223061279028377867635019688648",
-    "nprong_changed": 1,
+    "nprong_changed": 4,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 9.545045326012725e-28,
     "branch_capped": 0
    },
    {
-    "t": "0.2830046462230612790283778676499741039517",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 8.053962852976096e-28,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.283004646223061279028377867671585101948",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 1.9942342697699914e-28,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.283004646223061279028377867694183770182",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 3.2019756974882423e-29,
-    "branch_capped": 0
-   },
-   {
     "t": "0.3382612127177164276525466606263226722656",
-    "nprong_changed": 1,
+    "nprong_changed": 6,
     "n_vertex_prongs": 6,
     "p_near": 3,
     "one_minus_R": 6.0980595214324865e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.3382612127177164276525466610352997344774",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 6,
-    "p_near": 3,
-    "one_minus_R": 2.505437753468088e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.3382612127177164276525466611645040206673",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 6,
-    "p_near": 3,
-    "one_minus_R": 1.158579804312902e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.3382612127177164276525466611884244496697",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 6,
-    "p_near": 3,
-    "one_minus_R": 1.0260143523454132e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.3382612127177164276525466613028450977062",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 6,
-    "p_near": 3,
-    "one_minus_R": 1.4995565722331177e-28,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.3382612127177164276525466613207193578125",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 6,
-    "p_near": 3,
-    "one_minus_R": -1.2239412436160478e-29,
     "branch_capped": 0
    }
   ],
@@ -358,11 +183,11 @@
    }
   ],
   "vertex_prong_hist": {
-   "2": 575,
-   "4": 19,
-   "6": 6
+   "2": 389,
+   "4": 7,
+   "6": 1
   },
-  "elapsed_s": 667
+  "elapsed_s": 524
  },
  {
   "family": "(1, 2, 5, 6)/7 base=[1, 0]",
@@ -382,7 +207,7 @@
    "0.044504186791262880858",
    "0.40053768112136592772"
   ],
-  "n_tstar": 111,
+  "n_tstar": 80,
   "flagged": [],
   "grid_ctrl": [
    {
@@ -405,9 +230,9 @@
    }
   ],
   "vertex_prong_hist": {
-   "2": 111
+   "2": 80
   },
-  "elapsed_s": 742
+  "elapsed_s": 587
  },
  {
   "family": "(3, 4, 5, 6)/9 base=[1, 0]",
@@ -427,78 +252,30 @@
    "0.13472963553338606977",
    "1.2125667198004746279"
   ],
-  "n_tstar": 222,
+  "n_tstar": 147,
   "flagged": [
    {
     "t": "0.1758770483143633536216437107769746577526",
-    "nprong_changed": 1,
+    "nprong_changed": 2,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 6.976274095788129e-27,
     "branch_capped": 0
    },
    {
-    "t": "0.1758770483143633536216437108361017825499",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 4.278833524344055e-27,
-    "branch_capped": 0
-   },
-   {
     "t": "0.7168814171420514431061373479661556866003",
-    "nprong_changed": 1,
+    "nprong_changed": 4,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 2.6336632821312057e-27,
     "branch_capped": 0
    },
    {
-    "t": "0.7168814171420514431061373483476003214109",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 1.1032073653980865e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.7168814171420514431061373483678296346475",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 4.086911157341646e-28,
-    "branch_capped": 0
-   },
-   {
-    "t": "0.716881417142051443106137348477300039835",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 2.6675418078664032e-28,
-    "branch_capped": 0
-   },
-   {
     "t": "1.113340798452838732905825903047848133212",
-    "nprong_changed": 1,
+    "nprong_changed": 3,
     "n_vertex_prongs": 4,
     "p_near": 2,
     "one_minus_R": 1.1644252214357046e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "1.11334079845283873290582590315435364515",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 1.0458839046017851e-27,
-    "branch_capped": 0
-   },
-   {
-    "t": "1.113340798452838732905825903537375866708",
-    "nprong_changed": 1,
-    "n_vertex_prongs": 4,
-    "p_near": 2,
-    "one_minus_R": 4.359439808872987e-28,
     "branch_capped": 0
    }
   ],
@@ -523,9 +300,9 @@
    }
   ],
   "vertex_prong_hist": {
-   "2": 213,
-   "4": 9
+   "2": 144,
+   "4": 3
   },
-  "elapsed_s": 834
+  "elapsed_s": 667
  }
 ]
