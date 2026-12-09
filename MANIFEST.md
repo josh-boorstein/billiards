@@ -214,7 +214,7 @@ up to v1.7.
 
 ### The Theorem A note
 
-*Irrational right triangles with finitely many perpendicular beams* (in preparation). The census and the other numerical statements
+*Irrational right triangles with finitely many perpendicular beams* (Hexagon, hexagon:2612.00961). The census and the other numerical statements
 (§5, Remark 4.5(b), §6) are computations, and no proof uses them.
 
 | Statement | Script | Research name |

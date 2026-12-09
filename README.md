@@ -16,8 +16,8 @@ rational triangles in general and one on rational polygons:
   `lib/` + `polygon/` (Hexagon, hexagon:2611.00304)
 - **Complete periodicity of perpendicular billiards in rational triangles of prime denominator** —
   `lib/` + `triangles/` (Hexagon, hexagon:2611.00726)
-- **Non-periodic perpendicular billiards in rational polygons of every odd denominator N ≥ 15** — `odd_polygons/` (in preparation)
-- **Irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (in preparation)
+- **Non-periodic perpendicular billiards in rational polygons of every odd denominator N ≥ 15** — `odd_polygons/` (Hexagon, hexagon:2612.00852)
+- **Irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (Hexagon, hexagon:2612.00961)
 - **Finite perpendicular-beam partitions in large panels and the finite points of the limit map** — `irrational_beams/` (in preparation)
 - **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (Hexagon, hexagon:2612.00369)
 - **The limit map of perpendicular beams in right triangles: rooms, scales and finite points** — `tg_limit_map/` (in preparation)
