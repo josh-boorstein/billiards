@@ -1,0 +1,214 @@
+[
+ {
+  "x": 0.22726106298736207,
+  "alpha_deg": 20.453495668862587,
+  "minpoly": [
+   1,
+   -4,
+   2,
+   -1
+  ],
+  "n": 4,
+  "CERTIFIED": true,
+  "margin": 0.045733928298656176,
+  "known": "census ext T5+1:R1=R4",
+  "coincidences": [
+   0.511547
+  ],
+  "maxnref": 41
+ },
+ {
+  "x": 0.23224332581486098,
+  "alpha_deg": 20.90189932333749,
+  "minpoly": [
+   1,
+   -3,
+   -2,
+   1
+  ],
+  "n": 6,
+  "CERTIFIED": true,
+  "margin": 0.005876806124757063,
+  "known": "NEW",
+  "coincidences": [
+   0.063788
+  ],
+  "maxnref": 83
+ },
+ {
+  "x": 0.23454272982358967,
+  "alpha_deg": 21.10884568412307,
+  "minpoly": [
+   1,
+   -5,
+   5,
+   1
+  ],
+  "n": 2,
+  "CERTIFIED": true,
+  "margin": 0.09345337185206382,
+  "known": "census K20 T1:R4",
+  "coincidences": [],
+  "maxnref": 17
+ },
+ {
+  "x": 0.29230874834686865,
+  "alpha_deg": 26.307787351218177,
+  "minpoly": [
+   1,
+   -3,
+   -1,
+   1
+  ],
+  "n": 4,
+  "CERTIFIED": true,
+  "margin": 0.05932155489455371,
+  "known": "NEW",
+  "coincidences": [
+   0.525428
+  ],
+  "maxnref": 29
+ },
+ {
+  "x": 0.302221831108464,
+  "alpha_deg": 27.19996479976176,
+  "minpoly": [
+   1,
+   -2,
+   -4,
+   1
+  ],
+  "n": 4,
+  "CERTIFIED": true,
+  "margin": 0.014416732817917763,
+  "known": "NEW",
+  "coincidences": [
+   0.124806
+  ],
+  "maxnref": 35
+ },
+ {
+  "x": 0.3054105586929119,
+  "alpha_deg": 27.48695028236207,
+  "minpoly": [
+   1,
+   -4,
+   3,
+   -1
+  ],
+  "n": 2,
+  "CERTIFIED": true,
+  "margin": 0.116392807969192,
+  "known": "census K20 T1:R3",
+  "coincidences": [],
+  "maxnref": 13
+ },
+ {
+  "x": 0.3650267280813079,
+  "alpha_deg": 32.852405527317714,
+  "minpoly": [
+   2,
+   -6,
+   1
+  ],
+  "n": 6,
+  "CERTIFIED": true,
+  "margin": 0.03137303340311321,
+  "known": "census K20 T1:A5",
+  "coincidences": [
+   0.5
+  ],
+  "maxnref": 31
+ },
+ {
+  "x": 0.3686735496043927,
+  "alpha_deg": 33.18061946439534,
+  "minpoly": [
+   1,
+   -4,
+   3,
+   1
+  ],
+  "n": 8,
+  "CERTIFIED": true,
+  "margin": 0.01713291744274125,
+  "known": "NEW",
+  "coincidences": [
+   0.335126,
+   0.445042
+  ],
+  "maxnref": 51
+ },
+ {
+  "x": 0.4335952450516558,
+  "alpha_deg": 39.02357205464902,
+  "minpoly": [
+   1,
+   -2,
+   -1
+  ],
+  "n": 2,
+  "CERTIFIED": true,
+  "margin": 0.17677669529663687,
+  "known": "census K20 T1:R2",
+  "coincidences": [],
+  "maxnref": 9
+ },
+ {
+  "x": 0.4551649416183476,
+  "alpha_deg": 40.964844745651284,
+  "minpoly": [
+   2,
+   -5,
+   1
+  ],
+  "n": 4,
+  "CERTIFIED": true,
+  "margin": 0.06155281280883033,
+  "known": "NEW",
+  "coincidences": [
+   0.640388
+  ],
+  "maxnref": 23
+ },
+ {
+  "x": 0.5497162363701321,
+  "alpha_deg": 49.47446127331189,
+  "minpoly": [
+   1,
+   -5,
+   5,
+   1
+  ],
+  "n": 8,
+  "CERTIFIED": true,
+  "margin": 0.014740499213264254,
+  "known": "census K20 T1:R4",
+  "coincidences": [
+   0.474572,
+   0.546171,
+   0.688892
+  ],
+  "maxnref": 63
+ },
+ {
+  "x": 0.5894989163733205,
+  "alpha_deg": 53.05490247359885,
+  "minpoly": [
+   1,
+   -4,
+   3,
+   1
+  ],
+  "n": 8,
+  "CERTIFIED": true,
+  "margin": 0.0019424293298950504,
+  "known": "NEW",
+  "coincidences": [
+   0.188374,
+   0.198062,
+   0.445042
+  ],
+  "maxnref": 43
+ }
+]

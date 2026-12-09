@@ -1,4 +1,4 @@
-"""[Deposit] Section 9: the floating-point finiteness retest (test). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s973_coincidence_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 5: the floating-point finiteness retest (test), and the second search of Section 5 (its relation types h_v = 1/2, h_v + h_w = 1, h_v = h_w at K = 20: `python coincidence_census.py 20 2`, run_all.py --sweep; record data/s973_coincidence_census_K20.json, the research name kept). Paper: "Irrational right triangles with finitely many perpendicular beams". Research name: probes/s973_coincidence_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph; since v1.8 its pool uses the forkserver start method (the research script forks). Run through run_all.py.
 
 s973 — which irrational α give a FINITE L1 perpendicular-beam partition? Census over FIRST-LEG VERTEX COINCIDENCES.
 
@@ -29,7 +29,7 @@ import os
 import sys
 import time
 from fractions import Fraction
-from multiprocessing import Pool
+import multiprocessing
 
 import numpy as np
 from scipy.optimize import brentq
@@ -106,7 +106,7 @@ if __name__ == '__main__':
     t0 = time.time()
     C = candidates(K)
     print(f'{len(C)} candidate roots (K = {K}), {time.time() - t0:.0f}s', flush=True)
-    with Pool(NPROC) as P:
+    with multiprocessing.get_context('forkserver').Pool(NPROC) as P:
         rows = P.map(test, C, chunksize=8)
     fin = [r for r in rows if r['finite']]
     json.dump(dict(K=K, n_candidates=len(C), rows=rows), open(OUT, 'w'), indent=0)

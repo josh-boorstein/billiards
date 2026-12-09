@@ -1,6 +1,6 @@
 # Billiards in triangles and polygons — code deposit
 
-Exact-arithmetic code supporting ten papers — three on rational right triangles, three on right
+Exact-arithmetic code supporting eleven papers — three on rational right triangles, four on right
 triangles whose angle is an irrational multiple of `π`, one on the limit map of perpendicular beams in right triangles, two on
 rational triangles in general and one on rational polygons:
 
@@ -17,14 +17,15 @@ rational triangles in general and one on rational polygons:
 - **Complete periodicity of perpendicular billiards in rational triangles of prime denominator** —
   `lib/` + `triangles/` (Hexagon, hexagon:2611.00726)
 - **Non-periodic perpendicular billiards in rational polygons of every odd denominator N ≥ 15** — `odd_polygons/` (in preparation)
-- **Finite perpendicular-beam partitions at irrational angles** — `irrational_beams/` (in preparation)
+- **Irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (in preparation)
+- **Finite perpendicular-beam partitions in large panels and the finite points of the limit map** — `irrational_beams/` (in preparation)
 - **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (Hexagon, hexagon:2612.00369)
 - **The limit map of perpendicular beams in right triangles: rooms, scales and finite points** — `tg_limit_map/` (in preparation)
 
 `MANIFEST.md` maps each script to the statement it supports.
 
-The repository is a small core library (`lib/`) and one directory per paper holding one script
-per statement, each named for what it checks.
+The repository is a small core library (`lib/`) and one directory per paper (the Theorem A note
+and the correspondence paper share `irrational_beams/`) holding one script per statement, each named for what it checks.
 
 ```sh
 python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
@@ -261,53 +262,91 @@ row 5's analysis of the swapped pairs (the chord run, the six exceptions, the pa
 genus of its components. The scripts for the earlier version of the paper (Theorem 5.4's certificates, the tori of `Π_N`, the
 kite census, the fold obstruction) are in releases v1.3–v1.6; that material is not in this version.
 
-## The irrational-angle paper: `irrational_beams/`
+## The irrational-angle papers: `irrational_beams/`
 
 ```sh
-.venv/bin/python irrational_beams/run_all.py           # the census on a 27-point sample, M_eff on a 19-point sample (see below; about 25 minutes)
-.venv/bin/python irrational_beams/run_all.py --full    # all 804 census points and all 59 M_eff points recomputed (about five hours)
-.venv/bin/python irrational_beams/run_all.py --sweep   # the census sweep itself re-run first (about an hour more)
+.venv/bin/python irrational_beams/run_all.py           # samples of the long computations (see below; about 45 minutes)
+.venv/bin/python irrational_beams/run_all.py --full    # every census point, every one-gluing point and every M_eff point recomputed (about nine hours)
+.venv/bin/python irrational_beams/run_all.py --sweep   # the searches re-run first: the census sweep (about an hour), the second search (hours), the unit census (ten minutes)
 ```
 
-This paper's theorems are proved by hand; its computer-assisted steps (Appendix B) are Lemma 4.1 (the irrationality of the roots
-of (F) for `J ≥ 2`: Mann's theorem, an enumeration of `201` patterns, and interval arithmetic at the few small denominators it
-leaves), the certified census of Section 9, Theorem 6.2's hypotheses at the twelve finite points of `T_G` with denominator
-`≤ 24`, and the effective thresholds `M_eff` of Proposition 6.3. Like `triangles/`, **`irrational_beams/` is not a port:** its
-scripts are the research keepers, copied verbatim except for their imports of each other (renamed to the names in `MANIFEST.md`),
-their paths (records to `irrational_beams/data/`, figures to `irrational_beams/figs/`) and a first docstring paragraph naming the
-research file. The directory is self-contained (nothing from `lib/`). Six scripts are new: `census_exact.py`, the driver that
-re-certifies census points (it replaces three small research drivers); `prop_w_m3.py`, a symbolic check of the hand proof of
-Proposition 4.3 at `m = 3`; `lift_twelve.py` and `limit_points.py`, thin checks of the printed figures over the lift keepers'
-output; `effective_M_sample.py`, the default run's sample of the `M_eff` computation. `st_count.py` checks the uniqueness and
-beam-count steps of Theorem A(ST) against the raw recursion. Statement numbers follow the current version of the paper; releases
-up to v1.5 were written for an earlier version, in which the census was Section 5.
+The directory serves two papers. Up to release v1.7 it served one, *Finite perpendicular-beam partitions at irrational angles*;
+that paper is now the **Theorem A note** (*Irrational right triangles with finitely many perpendicular beams*: Theorems A and B,
+the families, the census, open problems) and the **correspondence paper** (*Finite perpendicular-beam partitions in large panels
+and the finite points of the limit map*, in preparation: the lift of finite points of the limit map, the effective thresholds).
+`MANIFEST.md` has one table per paper; releases up to v1.7 cite the numbering of the earlier paper. Both papers' theorems are
+proved by hand. The note's computations are its census (Section 5, Appendix B) and the numerical statements of Remark 4.5(b) and
+Section 6; three scripts *check* steps of its hand proofs (Lemma 4.2, Lemma 4.4 with Theorem A(ST), Proposition 4.6 at `m = 3`)
+and are not part of them. The correspondence paper's computations are Theorem 4.2's hypotheses at the twelve finite points of
+`T_G` with denominator `≤ 24` and the effective thresholds `M_eff` of Proposition 4.3 (its Appendix A).
 
-**The census.** `census_sweep.py` splits the leg at each angle of the grid `x = 2α/π ∈ [0.1, 0.9]`, step `2.5·10⁻⁵`, up to
-`5000` reflections, and solves each nearby pair of an `A`-graze and an `O`-graze for an `A`–`O` coincidence; `census_retest.py`
-keeps the roots at which a floating-point trace finds a finite partition. That stage is floating point and only **proposes**.
-`census_exact.py` then certifies each point with `n(α) ≤ 6` from scratch: the coincidence polynomial `E(σ)` is rebuilt exactly
-from the two words and factored, the factor vanishing at the point is isolated, and every beam is traced exactly in `ℚ(σ)`
-(`exact_partition.py`); a point is certified only if the exact beam intervals tile `(0, 1)` with exactly equal shared ends,
-every sign being decided by an interval enclosure that excludes `0`. The research run's `804` proposed points, with their exact
-fields, are shipped as `irrational_beams/data/census_record.json`. The default run re-certifies the record's five uncertified
-rows (three of them were certified by the research run's retry, which never wrote back to the record — the default run
-recomputes them), its eight rational points and every 60th other point, and reads the rest from the record; `--full`
-re-certifies all `804`. `shapes.py` is the floating-point fan scan behind the paper's description of the shapes; it certifies
-nothing, as the paper says.
+Like `triangles/`, **`irrational_beams/` is not a port:** its scripts are the research keepers, copied verbatim except for their
+imports of each other (renamed to the names in `MANIFEST.md`, the research name without its `sNNN_` prefix), their paths (records
+to `irrational_beams/data/`, figures to `irrational_beams/figs/`) and a first docstring paragraph naming the research file. The
+directory is self-contained (nothing from `lib/`). Nine scripts are new: `census_exact.py`, the driver that re-certifies census
+points (it replaces three small research drivers); `prop_w_m3.py`, a symbolic check of the hand proof of Proposition 4.6 at
+`m = 3`; `second_search.py`, `gluing_check.py` and `unit_certify.py`, thin drivers that check the note's figures over `op_checks.py`,
+`one_gluing.py` and `unit_census.py`'s record; `lift_twelve.py` and `limit_points.py`, thin checks of the correspondence paper's figures over the lift keepers'
+output; `effective_M_sample.py`, the default run's sample of the `M_eff` computation; and `run_all.py`.
+Copied in v1.8 for the note (research names): `census_by_panel.py` (`s1081_census_by_panel.py`), `census_members.py`
+(`s1084_census_members.py`), `examples_table.py` (`s1082_examples_table.py`), `op_checks.py` (`s1084_op_checks.py`),
+`census_ext.py` (`s976_census_ext.py`), `unit_census.py` (`s976_unit_census.py`), `one_gluing.py` (`s1083_one_gluing.py`), `wf_L.py` (`data/scratch/s1056/r13_wf_L.py`),
+`firr_hand.py` (`s1082_firr_hand.py`), `st_unimodal.py` (`s1083_st_unimodal.py`), and the figures `fig1_frame.py`
+(`s1082_fig1_frame.py`), `fig_tiling.py`, `fig_zigzag.py` (`s1081_…`), `fig_eta.py` (`s1084_…`), `fig_staircase.py` (`s1082_…`),
+which draw with `figures.py`'s functions (`s987_beam2_figures.py`). Removed in v1.8, because neither paper uses them any more:
+`firr_J_even.py`, `firr_J_odd.py` (the computer-assisted proof of the former Lemma 4.1, now Lemma 4.2, proved by hand) and
+`st_count.py` (checks of the former proof of Theorem A(ST), replaced by the unimodality proof); they remain in releases up to v1.7.
 
-**The lift.** `lift_check.py` runs the limit calculus of Section 5 in exact rational arithmetic at the twelve finite points of
-`T_G` with denominator `≤ 24` (research family names in its docstring): the cells, their tiling of `(0, 1)`, every constraint at
-both ends of every cell, `γ′(e*)`, and the second-order coefficient `e₂` symbolically (sympy); `lift_twelve.py` checks the
-paper's figures on its record. `limit_census.py 60` is the census of in-range finite points of `T_G` with `q ≤ 60`, and
-`limit_points.py` checks Section 9's counts on it (and on two small exact scans of its own). `effective_M.py` computes
-`M_eff(Σ)` of Proposition 6.3 in rational arithmetic at `59` points, asserts that the constraints it omits are exactly those of
-Appendix C, and runs the control at `50` digits; it takes about half an hour, so the default run recomputes a sample of `19`
+**The census** (note, Section 5). `census_sweep.py` splits the leg at each angle of the grid `x = 2α/π ∈ [0.1, 0.9]`, step
+`2.5·10⁻⁵`, up to `5000` reflections, and solves each nearby pair of an `A`-graze and an `O`-graze for an `A`–`O` coincidence;
+`census_retest.py` keeps the roots at which a floating-point trace finds a finite partition. That stage is floating point and only
+**proposes**. `census_exact.py` then certifies each point with `n(α) ≤ 6` from scratch: the coincidence polynomial `E(σ)` is
+rebuilt exactly from the two words and factored, the factor vanishing at the point is isolated, and every beam is traced exactly in
+`ℚ(σ)` (`exact_partition.py`); a point is certified only if the exact beam intervals tile `(0, 1)` with exactly equal shared ends,
+every sign being decided by an interval enclosure that excludes `0`. The research run's `804` proposed points are shipped as
+`data/census_record.json`, and the exact census record (all `804` re-certified by the v1.4 `--full` run, log
+`data/run_all_full.log`) as `data/census_exact_all.json`. The default run re-certifies the record's five uncertified rows, its
+eight rational points and every 60th other point, checks them against both records, and reads Table 2, the counts of Sections 1
+and 5 (`census_by_panel.py`), the census's members of the families (`census_members.py`) and Table 1's cross-check
+(`examples_table.py`) off `data/census_exact_all.json`; `--full` re-certifies all `804` and rewrites it. `shapes.py` is the
+floating-point fan scan behind the note's description of the shapes; it certifies nothing, as the note says.
+
+**The second search** (note, Section 5). `coincidence_census.py` and `census_ext.py` solve the height relations between images of
+`R` and `A` (vertex index `k ≤ 20`) and trace each root in floating point; `exact_partition.py census` certifies the finite ones
+exactly. Those runs take hours, so the default run reads their records (shipped with their float-finite rows only:
+`data/s973_coincidence_census_K20.json`, `data/s976_census_ext_K20.json`, and the certificates
+`data/s973_coincidence_census_K20_certified_hardened.json`; research names kept, as `coincidence_census.py` writes them) and
+`second_search.py` re-certifies the four points with `G > ½` in panels `3`, `5`, `10` exactly (`op_checks.py` mode B, and the
+panel-5 point that mode reads from the record); `--sweep` re-runs both searches and the certificates first.
+
+**Remark 4.5(b) and the open problems.** `op_checks.py A 12` finds every root of (ST) in the window with `m < j ≤ 12` and traces
+the leg there in floating point (and, as a control, certifies the root at `m = j + 1` exactly). `one_gluing.py` analyses a
+certified partition: the fans with an `A`-graze and an `O`-graze at their ends, and every pair of tied grazes whose heights are not
+identical in `σ`, identity being tested at three random points modulo `2⁶¹ − 1`. Over the whole tested set it takes about four
+and a half hours, so the default run re-analyses `20` census points (the first `20` of the keeper's seeded random order) and the
+two points of the second search added last, compares them with the research records (`data/one_gluing_*_record.*`), and tallies
+the records (`gluing_check.py`); `--full` re-runs `one_gluing.py census` and `one_gluing.py named` (input
+`data/two_legs.json`, the research list of named certified points). `unit_census.py 3 6 2` enumerates the irrational unit roots of the box of Open problem 2 and traces each in floating point; the default run reads its record (`data/s976_unit_census_D3_H6.json`) and certifies its `12` finite points exactly (`unit_certify.py`, against the research certificates); `--sweep` re-runs the census first. `wf_L.py` counts the roots of the shape-`ℓ` gluing equation
+in the window on a 400-point grid at 40 digits and reports `B` there.
+
+**The lift** (correspondence paper). `lift_check.py` runs the limit calculus in exact rational arithmetic at the twelve finite
+points of `T_G` with denominator `≤ 24` (research family names in its docstring): the cells, their tiling of `(0, 1)`, every
+constraint at both ends of every cell, `γ′(e*)`, and the second-order coefficient `e₂` symbolically (sympy); `lift_twelve.py`
+checks the paper's figures on its record. `limit_census.py 60` is the census of in-range finite points of `T_G` with `q ≤ 60`,
+and `limit_points.py` checks Section 7's counts on it (and on two small exact scans of its own). `effective_M.py` computes
+`M_eff(Σ)` of Proposition 4.3 in rational arithmetic at `59` points, asserts that the constraints it omits are exactly those of
+Appendix B, and runs the control at `50` digits; it takes about half an hour, so the default run recomputes a sample of `19`
 points (`effective_M_sample.py`, which compares every row with the research record `data/effective_M_record.json`, and runs the
 omitted-constraint assertion at all `59`) and checks the paper's figures over all `59` on the record; `--full` recomputes all
 `59`. The numerical thresholds `M_eff` is compared with (`lift_threshold.py`) and their second-order prediction
 (`threshold_predict.py`) are 40- and 50-digit checks at finitely many panels, not part of any proof; every run recomputes the
 named families' thresholds and the prediction, and reads the census points' thresholds from the research record
 `data/lift_threshold_census.json` (their selection needs research code not in the deposit).
+
+**Figures.** The note's Figures 1–5 are `figs/fig1.pdf` (`fig1_frame.py`), `fig_tiling.pdf`, `fig_zigzag.pdf`, `fig_eta.pdf`,
+`fig_staircase.pdf`; the correspondence paper's Figure 1 is `figs/fig3.pdf` (`figures.py`).
+
+**Timings** (default run, `nice`, two cores; v1.8 run 43 min 44 s, and `unit_certify.py` 12 s): `st_unimodal.py` 455 s, `census_exact.py sample` 611 s, `op_checks.py A 12` 536 s, `second_search.py` 402 s, `one_gluing.py census 0 20` 146 s, `gluing_check.py` 179 s, `effective_M_sample.py` 49 s, `limit_points.py` 66 s, `wf_L.py` 37 s, `firr_hand.py` 33 s, `lift_check.py` 30 s, `limit_census.py 60` 27 s, `lift_threshold.py` 22 s, `threshold_predict.py` 13 s, every other step under 10 s. `--full` adds `census_exact.py all` (about 3.5 hours on two cores), `one_gluing.py census` and `named` (about four hours and twenty minutes on one core, the research runs' time) and `effective_M.py` (about 40 minutes); `--sweep` adds the census sweep (about an hour), the second search (`coincidence_census.py 20 2`, `census_ext.py 20 2`, `exact_partition.py census`: hours; not timed for v1.8) and `unit_census.py 3 6 2` (620 s on one core in the v1.8 test, which reproduced the record row for row).
 
 ## The beam note: `lib/` and `beam_note/`
 
@@ -365,7 +404,7 @@ mirror_A/     the mirror-direction paper
 polygon/      the polygon note
 triangles/    the prime-denominator paper
 odd_polygons/ the odd-denominator polygon paper
-irrational_beams/ the irrational-angle paper
+irrational_beams/ the Theorem A note and the correspondence paper
 beam_note/    the beam note
 tg_limit_map/ the limit-map paper
 MANIFEST.md   script → paper statement

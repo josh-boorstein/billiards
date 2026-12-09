@@ -1,4 +1,4 @@
-"""[Deposit] Section 9: the floating-point finiteness retest of a fresh sweep slice (run_all.py --sweep). Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: data/scratch/s977/retest.py (the research run's driver, run after each slice), copied verbatim except imports (deposit names), this paragraph and the _setup import."""
+"""[Deposit] Section 5: the floating-point finiteness retest of a fresh sweep slice (run_all.py --sweep). Paper: "Irrational right triangles with finitely many perpendicular beams". Research name: data/scratch/s977/retest.py (the research run's driver, run after each slice), copied verbatim except imports (deposit names), this paragraph and the _setup import."""
 import json, sys
 import _setup  # noqa: F401  (deposit: this directory on the path, cwd = irrational_beams/)
 P_ARG = sys.argv[1]; sys.argv = sys.argv[:1]

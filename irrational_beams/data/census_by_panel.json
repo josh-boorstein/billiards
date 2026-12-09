@@ -1,0 +1,79 @@
+{
+ "record": "data/census_exact_all.json",
+ "coincidences": 804,
+ "certified": 802,
+ "distinct_certified": 801,
+ "distinct_irrational": 794,
+ "rational": [
+  [
+   0.2857142857,
+   6,
+   3
+  ],
+  [
+   0.4,
+   4,
+   2
+  ],
+  [
+   0.5333333333,
+   6,
+   1
+  ],
+  [
+   0.5714285714,
+   6,
+   1
+  ],
+  [
+   0.6666666667,
+   2,
+   1
+  ],
+  [
+   0.8,
+   4,
+   1
+  ],
+  [
+   0.8571428571,
+   6,
+   1
+  ]
+ ],
+ "table": {
+  "n2_m3_lo": 1,
+  "n2_m4_lo": 1,
+  "n2_m7_lo": 1,
+  "n2_m8_lo": 1,
+  "n2_m9_lo": 1,
+  "n4_m1_hi": 39,
+  "n4_m1_lo": 40,
+  "n4_m2_lo": 43,
+  "n4_m3_lo": 17,
+  "n4_m4_lo": 9,
+  "n4_m5_lo": 6,
+  "n4_m6_lo": 12,
+  "n4_m7_lo": 7,
+  "n4_m8_lo": 5,
+  "n4_m9_lo": 6,
+  "n6_m1_hi": 141,
+  "n6_m1_lo": 129,
+  "n6_m2_hi": 37,
+  "n6_m2_lo": 122,
+  "n6_m3_lo": 68,
+  "n6_m4_lo": 28,
+  "n6_m5_lo": 24,
+  "n6_m6_lo": 20,
+  "n6_m7_lo": 14,
+  "n6_m8_lo": 11,
+  "n6_m9_lo": 11
+ },
+ "in_pi4_pi3": 180,
+ "panel1": 349,
+ "G_above_half": 217,
+ "degree_range_irrational": [
+  2,
+  33
+ ]
+}

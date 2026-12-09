@@ -1,7 +1,7 @@
-"""[Deposit] Section 9 (the census table) and Appendix B (its certification). Paper: "Finite perpendicular-beam partitions at
-irrational angles". New for the deposit: it replaces the research run's three small drivers (exact stage at n <= 4, at n = 6, and a
+"""[Deposit] Section 5 (the census) and Appendix B (its certificates). Paper: "Irrational right triangles with finitely many
+perpendicular beams". New for the deposit: it replaces the research run's three small drivers (exact stage at n <= 4, at n = 6, and a
 retry of the root-isolation failures), which looped census_sweep.exact_row over the sweep's output; the certificate itself is
-census_sweep.exact_row -> exact_partition (research keepers, copied).
+census_sweep.exact_row -> exact_partition (research keepers, copied). Its pool uses the forkserver start method (v1.8).
 
 Input: the float-finite census points with at most six beams, either
   data/census_record.json     -- the research run's 804 points (sweep N = 5000, dx = 2.5e-5 on x in [0.1, 0.9]), or
@@ -21,7 +21,7 @@ import glob
 import json
 import sys
 from fractions import Fraction
-from multiprocessing import Pool
+import multiprocessing
 
 import _setup  # noqa: F401  (deposit: this directory on the path, cwd = irrational_beams/)
 import census_sweep as C
@@ -78,7 +78,7 @@ def main():
     idx = pick_sample(rows) if mode == 'sample' else list(range(len(rows)))
     print(f'{len(rows)} census points with n <= 6; re-certifying {len(idx)} ({mode}{", fresh sweep" if sweep else ""})', flush=True)
     res = {}
-    with Pool(2) as P:
+    with multiprocessing.get_context('forkserver').Pool(2) as P:
         for i, o in zip(idx, P.imap(work, [rows[i] for i in idx], chunksize=1)):
             res[i] = o
             r = rows[i]

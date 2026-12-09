@@ -1,0 +1,193 @@
+[
+ {
+  "family": "F",
+  "m": 2,
+  "J": 1,
+  "alpha_over_pi": 0.2167976225,
+  "minpoly": [
+   1,
+   -2,
+   -1
+  ],
+  "degree": 2,
+  "ends": [
+   0.0,
+   1.0
+  ],
+  "in_census": false
+ },
+ {
+  "family": "F",
+  "m": 2,
+  "J": 2,
+  "alpha_over_pi": 0.237582988,
+  "minpoly": [
+   1,
+   -6,
+   9,
+   -2,
+   1
+  ],
+  "degree": 4,
+  "ends": [
+   0.0,
+   0.3361,
+   1.0
+  ],
+  "in_census": true
+ },
+ {
+  "family": "F",
+  "m": 2,
+  "J": 3,
+  "alpha_over_pi": 0.2435889249,
+  "minpoly": [
+   1,
+   -10,
+   35,
+   -50,
+   26,
+   -4,
+   -1
+  ],
+  "degree": 6,
+  "ends": [
+   0.0,
+   0.1676,
+   0.5016,
+   1.0
+  ],
+  "in_census": true
+ },
+ {
+  "family": "F",
+  "m": 3,
+  "J": 2,
+  "alpha_over_pi": 0.161721852,
+  "minpoly": [
+   1,
+   -10,
+   36,
+   -57,
+   39,
+   -9,
+   1
+  ],
+  "degree": 6,
+  "ends": [
+   0.0,
+   0.3343,
+   1.0
+  ],
+  "in_census": true
+ },
+ {
+  "family": "F",
+  "m": 4,
+  "J": 3,
+  "alpha_over_pi": 0.123641547,
+  "minpoly": [
+   1,
+   -22,
+   210,
+   -1140,
+   3875,
+   -8554,
+   12298,
+   -11220,
+   6106,
+   -1756,
+   212,
+   -8,
+   -1
+  ],
+  "degree": 12,
+  "ends": [
+   0.0,
+   0.1668,
+   0.5003,
+   1.0
+  ],
+  "in_census": true
+ },
+ {
+  "family": "ST",
+  "m": 3,
+  "J": 2,
+  "alpha_over_pi": 0.1461543742,
+  "minpoly": [
+   1,
+   -3,
+   -1,
+   1
+  ],
+  "degree": 3,
+  "ends": [
+   0.0,
+   0.5254,
+   1.0
+  ],
+  "in_census": true
+ },
+ {
+  "family": "ST",
+  "m": 5,
+  "J": 3,
+  "alpha_over_pi": 0.0918993023,
+  "minpoly": [
+   1,
+   -7,
+   16,
+   -16,
+   8,
+   -1
+  ],
+  "degree": 5,
+  "ends": [
+   0.0,
+   0.3215,
+   0.6953,
+   1.0
+  ],
+  "in_census": true
+ },
+ {
+  "family": "W",
+  "m": 3,
+  "J": null,
+  "alpha_over_pi": 0.1511109156,
+  "minpoly": [
+   1,
+   -2,
+   -4,
+   1
+  ],
+  "degree": 3,
+  "ends": [
+   0.0,
+   0.1248,
+   1.0
+  ],
+  "in_census": true
+ },
+ {
+  "family": "W",
+  "m": 4,
+  "J": null,
+  "alpha_over_pi": 0.1168443832,
+  "minpoly": [
+   1,
+   -4,
+   2,
+   -1,
+   1
+  ],
+  "degree": 4,
+  "ends": [
+   0.0,
+   0.0587,
+   1.0
+  ],
+  "in_census": true
+ }
+]

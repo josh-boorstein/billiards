@@ -1,4 +1,4 @@
-"""[Deposit] Remark 6.4: the numerical threshold predicted by the second-order terms alone (POST HOC; not part of any proof), at the 49 census points of lift_threshold.py. Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s1012_lift_predict.py, copied verbatim except imports (deposit names), paths (data/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Remark 4.4: the numerical threshold predicted by the second-order terms alone (POST HOC; not part of any proof), at the 49 census points of lift_threshold.py. Paper: "Finite perpendicular-beam partitions in large panels and the finite points of the limit map" (in preparation). Research name: probes/s1012_lift_predict.py, copied verbatim except imports (deposit names), paths (data/ under irrational_beams/) and this paragraph. Run through run_all.py.
 
 s1012 — `s1008-a` half 1b, POST HOC (designed after seeing `probes/s1012_lift_threshold.py census`; not pre-registered):
 the SECOND-ORDER threshold predictor. Every constraint at every cell end, along the gluing curve, has value v(α) = η + cα² + O(α⁴)

@@ -1,5 +1,5 @@
-"""[Deposit] Section 9, second paragraph: the fan decomposition of the certified census angles with at most four beams. Paper:
-"Finite perpendicular-beam partitions at irrational angles". Research name: data/scratch/s979/classify_n4.py (a scratch driver over
+"""[Deposit] Section 5, last paragraph: the fan decomposition of the certified census angles with at most four beams. Paper:
+"Irrational right triangles with finitely many perpendicular beams". Research name: data/scratch/s979/classify_n4.py (a scratch driver over
 fan_trace.fans, the floating-point fan scan in the polygon P), rewritten for the deposit to count DISTINCT certified angles (the
 research driver counted rows, so x = 2/5, found by two coincidences, twice, and it predates the certification of x = 0.1211654606;
 the reconciliation is the research ledger's, and the counts below are the paper's).

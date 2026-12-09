@@ -1,4 +1,4 @@
-"""[Deposit] New (a thin driver over limit_census.py and lift_check.py; no research counterpart). Section 9, "Near finite points
+"""[Deposit] New (a thin driver over limit_census.py and lift_check.py; no research counterpart). Section 7 of the correspondence paper, "Near finite points
 of the limit": the counts the paper prints about finite points of T_G.
 
   (1) q <= 60, in range: reads data/limit_census_Q60.json (written by `python limit_census.py 60`, which keeps only the in-range

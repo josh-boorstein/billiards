@@ -7,3 +7,5 @@ odd_polygons/data/*.pkl
 irrational_beams/data/*_sample.json
 irrational_beams/figs/*.png
 tg_limit_map/figs/*.png
+irrational_beams/data/one_gluing_census.jsonl
+irrational_beams/data/one_gluing_named.jsonl

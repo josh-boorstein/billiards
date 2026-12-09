@@ -1,5 +1,5 @@
-"""[Deposit] Proposition 4.3 at m = 3 (Appendix A, "The inequalities"): a symbolic check of the hand proof. Paper: "Finite
-perpendicular-beam partitions at irrational angles". New for the deposit (the research check is the session's sympy run recorded in
+"""[Deposit] Proposition 4.6 at m = 3 (Appendix A, "The inequalities"): a symbolic check of the hand proof. Paper: "Irrational right
+triangles with finitely many perpendicular beams". New for the deposit (the research check is the session's sympy run recorded in
 the research ledger; it replaced an interval-arithmetic script). It checks the identities the proof uses -- at m = 3,
   B = 2 cot(a) sin(6a) = sigma^3 - 4 sigma^2 + 3 sigma = -2 sigma^2 + 7 sigma - 1  mod  sigma^3 - 2 sigma^2 - 4 sigma + 1,
   4 cos(eps + 2a) = -4 cos(4a) = 4 - 2 (sigma - 2)^2,

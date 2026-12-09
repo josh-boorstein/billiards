@@ -1,4 +1,4 @@
-"""[Deposit] Section 9 and Appendix B: the exact certificate of a finite partition. Paper: "Finite perpendicular-beam partitions at irrational angles". Research name: probes/s973_exact_partition.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 5 and Appendix B, and the exact certificates of Remark 4.5(b), of the second search of Section 5 and of Open problem 1: the exact certificate of a finite partition. Paper: "Irrational right triangles with finitely many perpendicular beams". Research name: probes/s973_exact_partition.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under irrational_beams/) and this paragraph. Run through run_all.py.
 
 s973 — EXACT certificate that a right triangle's L1 perpendicular-beam partition is FINITE, at an algebraic α given by the
 minimal polynomial of σ₁ = 4cos²α (general form of probes/s972_unit_family.py, which certifies one fixed two-word family).

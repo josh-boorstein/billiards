@@ -1,5 +1,5 @@
-"""[Deposit] New (a thin check over lift_check.py's record; no research counterpart). Appendix B, "Theorem 6.2 at small
-denominators", Example 6.6 and the kappa values of Section 9: reads data/lift_check.json (written by lift_check.py, which must
+"""[Deposit] New (a thin check over lift_check.py's record; no research counterpart). Appendix A of the correspondence paper, "Theorem 4.2 at small
+denominators", Example 4.6 and the kappa values of Section 7: reads data/lift_check.json (written by lift_check.py, which must
 run first) and checks each figure the paper prints. The only computation not in lift_check.py's record is gamma'(e*) for the
 designated pairs at 3/16 and 1/16, which lift_check.check leaves unset there (it designates a pair only when each gluing end has
 exactly two tight constraints); it is computed here with lift_check's own limit constraints, by the formula check() uses for
@@ -13,11 +13,11 @@ from fractions import Fraction as Fr
 
 import lift_check as L
 
-# research family name -> G* = e*/2, as named in Appendix B
+# research family name -> G* = e*/2, as named in Appendix A
 TWELVE = {'WF-2': '5/24', 'N3': '3/16', 'Z': '1/16', 'Y': '7/24', 'ST1': '1/4', 'F2': '1/12', 'F3': '1/24',
           'ST2': '3/8', 'ST3': '5/12', 'ST4': '7/16', 'ST5': '9/20', 'ST6': '11/24'}
 DESIGNATED = {'N3': ('dir2', 't10>-1', 10, -24, '73/512'), 'Z': ('dir3', 't14>-1', 14, -40, '23/512')}
-KAPPA = {'WF-2': '-0.0596', 'N3': '-0.218', 'Y': '0.152', 'Z': '0.0428'}      # Section 9, as printed
+KAPPA = {'WF-2': '-0.0596', 'N3': '-0.218', 'Y': '0.152', 'Z': '0.0428'}      # Section 7, as printed
 
 
 def main():
@@ -62,7 +62,7 @@ def main():
             s[third[0]]['order0'] == '0' and s[third[0]]['order1'] == slack_want and s[far[0]]['order1'] == slack_want)
     chk('e_2 nonzero at all twelve: ' + ', '.join(f'{TWELVE[n]}: {so[n]["e2"]}' for n in TWELVE),
         all(so[n]['e2'] not in ('0', 'None') for n in TWELVE))
-    chk(f'Example 6.6: at 3/8 e_2 = {so["ST2"]["e2"]}, kappa = {so["ST2"]["kappa"]:.4f} (paper: 45/128, 0.434...)',
+    chk(f'Example 4.6: at 3/8 e_2 = {so["ST2"]["e2"]}, kappa = {so["ST2"]["kappa"]:.4f} (paper: 45/128, 0.434...)',
         so['ST2']['e2'] == '45/128' and f'{so["ST2"]["kappa"]:.3f}' == '0.434')
     kap = {n: so[n]['kappa'] for n in KAPPA}
 
@@ -70,7 +70,7 @@ def main():
         dec = len(want.split('.')[1])
         sig = f'{x:.{dec}f}'
         return sig == want
-    chk('Section 9: kappa = pi^2 e_2 / 8 at 5/24, 3/16, 7/24, 1/16 = ' + ', '.join(f'{kap[n]:.5f}' for n in KAPPA)
+    chk('Section 7: kappa = pi^2 e_2 / 8 at 5/24, 3/16, 7/24, 1/16 = ' + ', '.join(f'{kap[n]:.5f}' for n in KAPPA)
         + ' (paper: -0.0596, -0.218, 0.152, 0.0428)', all(printed(kap[n], w) for n, w in KAPPA.items()))
     chk('controls (lift_check.CONTROLS: the 0.2322 hybrid, N4, N5): no limit tiling at any e', all(c['n'] == 0 for c in d['controls']))
     print('ALL OK' if all(res) else 'FAILED')

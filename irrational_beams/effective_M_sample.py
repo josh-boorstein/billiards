@@ -1,16 +1,16 @@
-"""[Deposit] New (a thin driver; no research counterpart). Proposition 6.3 / Remark 6.4 on a SAMPLE of the 59 points, for the
+"""[Deposit] New (a thin driver; no research counterpart). Proposition 4.3 / Remark 4.4 of the correspondence paper on a SAMPLE of the 59 points, for the
 default run of run_all.py: it runs effective_M.py's own computation (effective_M.effective, effective_M.numeric_check, the same
 r-grid and the same panels as effective_M.main) at the points named below, and compares every recomputed row with the research
 record data/effective_M_record.json (M_eff, the minimising r, e_2, the binding condition, soundness against M_true, the
 control ratio <= 1). The full computation over all 59 points is `python effective_M.py` (run_all.py --full), which writes
 data/effective_M.json; the default run checks the paper's figures over all 59 points on the record.
 
-The sample: the ten named families (all of the twelve points of Appendix B except 3/16 and 1/16), the five (1/6, 1/4) points of
+The sample: the ten named families (all of the twelve points of Appendix A except 3/16 and 1/16), the five (1/6, 1/4) points of
 smallest denominator, and the class points of smallest denominator at each scale K = -1, 0, 1, 2. It is chosen for runtime (the
 points with large M_eff take minutes each), not at random.
 
 It also runs effective_M.setup at ALL 59 points: that is where effective_M.py asserts that the constraints omitted in (c) are
-exactly those named in Appendix C (one per non-gluing end, the designated pair, its reversal image at the far end) — cheap, so
+exactly those named in Appendix B (one per non-gluing end, the designated pair, its reversal image at the far end) — cheap, so
 it is checked everywhere, not on the sample only.
 
 Usage: python effective_M_sample.py [NAME ...] [--out FILE]   (default: the sample below -> data/effective_M_sample.json)
@@ -43,7 +43,7 @@ def main():
     allpts = E.points()
     for src, name, shape, estar in allpts:                     # the omitted-constraint assertion, at every point
         E.setup(shape, estar)
-    print(f'omitted constraints in (c) exactly those of Appendix C at all {len(allpts)} points (effective_M.setup asserts)', flush=True)
+    print(f'omitted constraints in (c) exactly those of Appendix B at all {len(allpts)} points (effective_M.setup asserts)', flush=True)
     pts = [p for p in allpts if p[1] in sample]
     rows, bad = [], []
     for src, name, shape, estar in pts:
