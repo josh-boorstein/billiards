@@ -1,4 +1,10 @@
-"""[Deposit] Section 9, "Above 1/2": at even denominator the launches of (e - 1, 1) that never close have measure exactly 2/q, at 144 values of G with q <= 80 (every even q <= 40, three p each for 42 <= q <= 80); odd q close (216 values). The research file is the independent audit of the theorem behind Theorem 4's G > 1/2 half: its own exact rotation model, checked against tg_class.walk and limit_census.split_fans. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: data/scratch/s993/audit/audit_above.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Run through run_all.py.
+"""[Deposit] Section 6 of I, the last sentence of the census paragraph: above 1/2, at even denominator, the launches of (e - 1, 1) that never
+close have total length exactly 2/q (Corollary 4.10 of I) -- "the census agrees at all 144 values of G with q <= 80" (every even q
+<= 40, three p each for 42 <= q <= 80); odd q close (216 values). The research file is the independent audit of the theorem behind
+Proposition 4.7 of I (nothing above 1/2): its own exact rotation model, checked against tg_class.walk and limit_census.split_fans.
+Paper I: "The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points". Research name:
+data/scratch/s993/audit/audit_above.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under
+tg_limit_map/) and this paragraph. Run through run_all.py.
 
 s993 audit of [TG-ABOVE-EVEN] (general_triangles.md §s987 (2)). Own code: the rotation/cocycle model is built from the STATED
 intervals only; probes/s983_tg_class.walk and probes/s979_limit_census.split_fans are used as ground truth only.

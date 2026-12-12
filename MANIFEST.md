@@ -288,28 +288,68 @@ floating-point tracer, which proposes the words), `launch_side.py` (`s960_launch
 ⚠ **Scope.** Remark 5.3's 60-digit traces of the leaves across the boundary at the two angles of Proposition A.1 are numerical
 observations in the note and are not in this directory.
 
-## The limit-map paper (`tg_limit_map/`)
+## The limit-map papers (`tg_limit_map/`)
 
-*The limit map of perpendicular beams in right triangles: rooms, scales and finite points.* The paper's proofs use no
-computation; this directory reproduces its measurements (Section 9, the remark after Corollary 5.2) and Figure 1. The scripts are
-the research keepers, copied (README), except the four marked *new*; `run_all.py` runs them in order and checks each record
-against the paper's figures.
+Three papers share this directory (and its census and engines): **I** *The limit map of perpendicular beams in right triangles I:
+the integer atlas and the finite points*, **II** *… II: rooms and the Aaronson–Keane walk*, **III** *… III: one continued-fraction
+rule for the staying finite points on the bottom strip of every scale* (all in preparation). Until v1.8 the directory served the one
+paper they were split from (*… rooms, scales and finite points*); releases ≤ v1.8 cite its numbering. The papers' proofs use no
+computation; this directory draws their figures and reproduces their measurements. Statement numbers are those of the current
+versions. The scripts are the research keepers, copied (README), except the two marked *new*; `run_all.py` runs them in order,
+grouped by paper, and checks each record against the paper's figures.
+
+### I: the integer atlas and the finite points
 
 | Statement | Script | Research name |
 |---|---|---|
-| Section 9, the census — `q ≤ 128`: `154` finite points of `T_G` (`87` in `[1/4, 1/2)` (`86` in the open interval and `1/4`), `29` of them not in range; `67` below `1/4`; none above `1/2`); highest level `7`; all `4 \| q` | `finite_atlas.py 128` | `s1021_finite_atlas.py` |
-| Section 9, the census — the gaps alternate, the total kink is an odd multiple of `q/2` (Theorems 5.1, 5.4 checked at the `154`); `𝒦 = 1` at `99`, `𝒦 ∈ {1, 3, 5, 7, 9, 11, 13, 17, 19, 33}`; kinked cells `1` at `134`, `2` at `18`, `3` at `2` | `gap_alternation.py` | `s1049_gap_alternation.py` |
-| Remark after Corollary 5.2 — `η = 1/(qA_*)` exact at `\|G − G*\| = η` at all `154`, failing at `2η` at `98` (within a factor `16`); Corollary 7.6's cell count checked on the class | `count_eta.py` (helper `class_k1.py`) | `s1055_count_eta.py` (`s1052_class_k1.py`) |
-| Section 9, not in range — `q ≤ 60`: `15/52`, `19/56`, `19/52`, `13/32`, `19/44`; none of the `140` points of their predicted towers has the predicted cells within the step caps (the mismatch is cap-independent at `106` of them) | `towers_overstep.py` (*new*, a thin driver) over `selfsim_towers.py` (whole run `--full`) | `s980_selfsim_towers.py` (stage T2) |
-| Section 9, above `1/2` — at even `q` the launches of `(e − 1, 1)` that never close have measure exactly `2/q` (`144` values of `G`, `q ≤ 80`) | `above_half.py` (helper `tg_class.py`) | `data/scratch/s993/audit/audit_above.py` (the audit of the `G > 1/2` theorem), `s983_tg_class.py` |
-| Section 9, beyond the bottom strips — the upper strips of `K = 1, 2, 3`: `21`, `12`, `8` finite points staying at the scale, `q ≤ 500` | `upper_census.py` (helpers `upper_lib.py`, `ak_lib.py`) | `data/scratch/s1004/audit_b/t2_census.py` (`lib_b.py`, `audit/lib.py`): the independent audit's census T2 |
-| Section 9, beyond the bottom strips — one room up: `11`, `5`, `2` finite points for `K = 0, 1, 2` (`q ≤ 300, 400, 500`) against `25`, `13`, `8` class points; the recurring expansions `[c_K; 4, 3]` (`13/136`, `13/292`, `13/500`), `[c_K; 2, 7]`, `[c_K; 2, 1, 1, 2]`, `[c_K; 1, 2, 1, 3]`; `[11; 2, 5]`, `[19; 2, 3]` finite, `[5; 2, 5]`, `[5; 2, 3]`, `[11; 2, 3]`, `[19; 2, 7]` not | `strip_census.py`, `recurring_tails.py` (*new*, a thin driver; helper `inrange_levels.py`) | `data/scratch/s1006/census.py`, `s1006_inrange_levels.py` |
-| Figure 1 | `fig_scales.py` | `s1007_fig_scales.py` |
+| Section 6, the census — rationals with even `q ≤ 128`, split exactly, cap `max(200, 12q)`: `154` finite points of `T_G`, `87` in `[1/4, 1/2)` (`29` not in range), `67` below `1/4`, none above `1/2`; highest level `7`; all `4 \| q`, the leg opens on both sides | `finite_atlas.py 128` | `s1021_finite_atlas.py` |
+| Section 6, the census is complete (Lemma 6.1) — of the `435` rationals with `4 \| q ≤ 128` below `1/2`, the `281` that do not tile are certified non-finite by a position-shift return, within `1768` steps at two or more (an even number of) lattice intervals each | `census_nonfinite.py` | `s1093_census_nonfinite.py` |
+| Section 6 — the gaps alternate, the total kink is an odd multiple of `q/2` (Theorems 5.1, 5.4 at the `154`); `χ = 1` at `99`, `χ ∈ {1, 3, 5, 7, 9, 11, 13, 17, 19, 33}`; kinked cells `1` at `134`, `2` at `18`, `3` at `2` | `gap_alternation.py` | `s1049_gap_alternation.py` |
+| Remark 5.3 — `η = 1/(qA_*)` exact at `\|G − G*\| = η` at all `154`; first failure at `2η` at `98`, `4η` at `44`, `8η` at `8`, `16η` at `4` | `count_eta.py` (helper `class_k1.py`; also III, Corollary 3.7's count) | `s1055_count_eta.py` (`s1052_class_k1.py`) |
+| Section 6 and Corollary 4.10 — above `1/2`, at even `q`, the launches of `(e − 1, 1)` that never close have length exactly `2/q` at all `144` values of `G` with `q ≤ 80` | `above_half.py` (helper `tg_class.py`) | `data/scratch/s993/audit/audit_above.py` (the audit of the `G > 1/2` theorem), `s983_tg_class.py` |
+| Remark 5.5 (and Section 1) — `7/40` is a finite point: the four cells `(0, 7/10)`, `(7/10, 4/5)`, `(4/5, 9/10)`, `(9/10, 1)`, closing hits `2, 18, 22, 26`, their step words, and the table of constraint lines tight at their ends; kinks `20`, `40`, `χ = 3` | `cert_740.py` | `s1092_cert_740.py` |
+| Figure 1 (`fig_atlas.pdf`) — the atlas near `7/40`, exactly | `fig_atlas.py` (engine `tg_atlas.py`) | `s1091_figsA_atlas.py` (`engine/tg_atlas.py`) |
+| Figure 2 (`fig_fp.pdf`) — the leg near `7/40`, `η = 1/2960`, the tight lines and their slopes | `fig_fp.py` | `s1091_figsA_fp.py` |
+| Figure 3 (`fig_above.pdf`) — the walk of Lemma 4.9 at `G = 9/16` | `fig_above.py` | `s1091_figsA_above.py` |
+
+### II: rooms and the Aaronson–Keane walk
+
+| Statement | Script | Research name |
+|---|---|---|
+| Figure 1 (`fig_rooms.pdf`) — the level against the step for one launch in each cell at `G = 3/68`, `s_K = 9/17` | `fig_rooms.py` | `s1091_figsA_rooms.py` |
+| Figure 2 (`fig_room.pdf`) — one room: Lemma 3.1 at `G′ = 2/13`, `Ψ_{1/4}(11/12) = 7/12`; the arc removal, `θ′ = 1/2` | `fig_room.py` | `s1094_fig_room.py` |
+| Figure 3 (`fig_pairs.pdf`) — Lemma 3.3 at `G = 3/68`, `j = 2`, `G_j = 15/68` | `fig_pairs.py` | `s1101_fig_pairs.py` |
+| Figure 4 (`fig_blocks.pdf`) — the normal form of Theorem 4.2 at `3/68` (`B = 27/68`, `I_0 = (25/68, 27/68)`) and `7/108` (the walk of `s = 897/1009`: blocks `1, 0, 1`), against `T_G` at `1008` launches each | `fig_blocks.py` (helper `window_engine.py`, `tail_induced.py`) | `s1091_figsA_blocks.py` (`s1037_window_engine.py`, `s1035_tail_induced.py`) |
+| Section 4, after Theorem 4.2 — climbs to level `K + 3` occur: at `G = 1/33` (middle strip of scale `2`), at `G = 1020/22931` (bottom strip of scale `1`); none at `3/68` | `climbs.py` | `data/scratch/s1094/r11_climb.py` |
+
+### III: one continued-fraction rule for the staying finite points on the bottom strip of every scale
+
+| Statement | Script | Research name |
+|---|---|---|
+| Table 1 — the `154` finite points with `q ≤ 128` by region: class points `57 + 7 + 2 + 1 = 67`, corners `7`, the door `38`, upper strips `10 + 1 + 1 + 1 = 13`, not in range `29`; `74` covered; none on a bottom strip off the rule (and the reconciliation with I, Section 6: `87` and `67`) | `census_coverage.py` | `s1075_census_coverage.py` |
+| Section 5, beyond the bottom strips — one room up: `11`, `5`, `2` finite points for `K = 0, 1, 2` (`q ≤ 300, 400, 500`, step cap `3q + 40`) against `25`, `13`, `8` class points | `strip_census.py`, `recurring_tails.py` (*new*, a thin driver; helper `inrange_levels.py`) | `data/scratch/s1006/census.py`, `s1006_inrange_levels.py` |
+| Section 5 and Problem 1 — finiteness one room up depends on the scale: `ξ = c_K + θ_0`, `K = 0, …, 5`, finite for `[0; 4, 3]` at `K ≤ 3` (`13/136`, `13/292`, `13/500`, `13/760`), `[0; 2, 1, 1, 2]` at `K ≤ 4`, `[0; 1, 2, 1, 3]` at `K ≤ 2`, `[0; 2, 7]` at `K = 0, 1, 3`, `[0; 2, 5]` at `K = 1, 4`, `[0; 2, 3]` at `K = 2`; every other scale certified non-finite (I, Lemma 6.1) | `oneroom.py 200000` | `data/scratch/s1093/oneroom.py` |
+| Section 5, not in range, and Problem 2 — `q ≤ 60`: `15/52`, `19/56`, `19/52`, `13/32`, `19/44`; none of the `140` points of their predicted towers has the predicted cells within the step caps, cap-independent at `106` | `towers_overstep.py` (*new*, a thin driver) over `selfsim_towers.py` (whole run `--full`) | `s980_selfsim_towers.py` (stage T2) |
+| Section 5 — the upper strips of `K = 1, 2, 3`: `21`, `12`, `8` finite points staying at the scale, `q ≤ 500` | `upper_census.py` (helpers `upper_lib.py`, `ak_lib.py`) | `data/scratch/s1004/audit_b/t2_census.py` (`lib_b.py`, `audit/lib.py`): the independent audit's census T2 |
+| *Check* of Corollary 3.7 and the remark after it — at every class point with `q ≤ 600` (`621`) the listed cells (positions, lengths, closing times) are the exact leg's, the count `K + (3 + a_1 + a_3 + … + a_n)/2`, the closing times increasing to the gluing cell and all `< q − 2(K+1)(K+2)` | `classcells_list.py 600 --all` | `s1100_classcells_list.py` |
+| *Check* of Proposition 3.3 — the corners fall freely, `J ≤ 10`; random `G`; controls | `corner_freefall.py` | `s1055_corner_freefall.py` |
+| Figure 1 (`fig0.pdf`) — Theorem 1 on the parameter line, with the census points outside the theorems | `fig_scales_census.py` (helper `fig_scales.py`) | `s1091_figsB_scales.py` (`s1007_fig_scales.py`) |
+| Figure 2 (`fig_window.pdf`) — the window test down Ralston's chain at `θ_0 = 5/17`, `7/23` (`G = 17/44`, `23/60`) | `fig_window.py` | `s1089_tg1_figs.py` |
+| Figure 3 (`fig_uaxis.pdf`) — the phase axis at `17/384`, `17/316`, `17/248` | `fig_uaxis.py` | `s1091_figsB_uaxis.py` |
+| Figure 4 (`fig_classpoint.pdf`) — the cells near `5/52`, `η = 1/2392`, the gluing cell's tight slopes `2, 28` and `18, 44`, kink `26` | `fig_classpoint.py` | `s1091_figsB_classpoint.py` |
+| Figure 5 (`fig4.pdf`) — the self-similarity at `45/116`: hits `98, 62, 26, 6, 2`, the copy of `5/12` (`10, 6, 2`) | `fig_selfsim.py` | `s987_beam2_figures.py` (its `fig4`) |
+| Figure 6 (`fig5.pdf`) — the leg coloured by the closing hit, from the stored floating-point zooms (`data/s993_zoom_{c4,c3}.npz`, shipped) | `fig_zoom.py` (helper `tg_picture.py`) | `s1091_figsB_zoom.py` (`s993_tg_picture.py`) |
+| Figure 7 (`fig_block.pdf`) — one block of the renormalization, `ϑ = 13/29` | `fig_block.py` | `s1091_figsB_block.py` |
 
 Helpers: `limit_census.py` (`s979_limit_census.py`, the exact splitting `split_fans` of the leg at a rational `G`) and
-`lift_check.py` (`s979_lift.py`), the same files as in `irrational_beams/`.
+`lift_check.py` (`s979_lift.py`), the same files as in `irrational_beams/`; `finite_atlas.py` is also the library (`cells_at`,
+`tight_lines`) of most of the figure scripts.
 
-⚠ **Scope.** Every statement here is a measurement and the paper labels it so: finitely many `G`, exact arithmetic at each,
-with a cap on the number of steps (a point whose leg is still open at the cap counts as not finite; the census scripts report
-how many verdicts the cap decided). The census of Section 9 tests even `q` only (odd `q` is never finite, Lemma 4.3). Three of
-the research sources are scratch scripts (an audit's census and two scratch drivers), copied as they ran.
+⚠ **Scope.** Every measurement here is labelled so in its paper: finitely many `G`, exact arithmetic at each, with a cap on the
+number of steps (a point whose leg is still open at the cap counts as not finite; the census scripts report how many verdicts the cap
+decided). I's census tests even `q` only (odd `q` is never finite, I, Lemma 4.3), and is complete for `q ≤ 128` by its non-finiteness
+certificates; III's one-room-up counts are lower bounds. III's Figure 6 is floating point at generic `G` (the stored data, with an
+exact spot check). Five of the research sources are scratch scripts (an audit's two, three scratch drivers), copied as they ran.
+Not scripted: none of the three papers prints a computed statement without a script here; the proof checks named in the papers'
+source comments for III's Appendix A (`data/scratch/s1088/block_check.py`, `chain_check.py`) and II's ledger checks are not part of
+the deposit, and no paper cites them.

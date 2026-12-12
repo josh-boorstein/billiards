@@ -1,4 +1,10 @@
-"""[Deposit] Section 9, "Beyond the bottom strips": the upper strips of the scales K = 1, 2, 3 carry 21, 12 and 8 finite points staying at the scale (every level <= K + 2) with q <= 500. The research file is the independent audit's census (T2, audits/s1004b_audit_panels.md), which reproduced the ledger's scratch census: an exact T_G walk from the centre of every s-atom of size 1/q, with no normal form; a capped atom is re-run and cross-checked with the room normal form. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: data/scratch/s1004/audit_b/t2_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Run through run_all.py (python upper_census.py K 500, K = 1, 2, 3).
+"""[Deposit] Section 5 of III, "Beyond the bottom strips": the upper strips of the scales K = 1, 2, 3 carry 21, 12 and 8 finite points staying
+at the scale (every level <= K + 2) with q <= 500. The research file is the independent audit's census (T2,
+audits/s1004b_audit_panels.md), which reproduced the ledger's scratch census: an exact T_G walk from the centre of every s-atom of
+size 1/q, with no normal form; a capped atom is re-run and cross-checked with the room normal form. Paper III: "The limit map of
+perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the bottom strip of every
+scale". Research name: data/scratch/s1004/audit_b/t2_census.py, copied verbatim except imports (deposit names), paths (data/ and
+figs/ under tg_limit_map/) and this paragraph. Run through run_all.py (python upper_census.py K 500, K = 1, 2, 3).
 
 T2: EXACT T_G in-range census, NO normal form. G finite iff every s-atom centre (size 1/q, all of s in (0,1), ladder included)
 folds before reaching level K+3. Witness of 'not finite' = an atom that climbs (a cap is re-run at 20x and cross-checked with own NF).

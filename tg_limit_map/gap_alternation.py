@@ -1,4 +1,9 @@
-"""[Deposit] Section 9, the census continued, and Theorems 5.1 (gap alternation) and 5.4 (the total kink) checked at its 154 points: levels mu >= 0 on every cell, every line's slope, the first graze at every junction, the gap slopes equal to the kinks, the alternation, K = (sum of kinks)/(q/2) odd, the Farey-neighbour lattice count; the per-point K and the number of kinked cells. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s1049_gap_alternation.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Reads data/finite_atlas_Q128.json (finite_atlas.py's output). Run through run_all.py.
+"""[Deposit] Section 6 of I, the census continued, and Theorems 5.1 (gap alternation) and 5.4 (the total kink) of I checked at its 154 points:
+levels mu >= 0 on every cell, every line's slope, the first graze at every junction, the gap slopes equal to the kinks, the
+alternation, chi = (sum of kinks)/(q/2) odd (written K in the code), the Farey-neighbour lattice count; the per-point chi and the
+number of kinked cells. Paper I: "The limit map of perpendicular beams in right triangles I: the integer atlas and the finite
+points". Research name: probes/s1049_gap_alternation.py, copied verbatim except imports (deposit names), paths (data/ and figs/
+under tg_limit_map/) and this paragraph. Reads data/finite_atlas_Q128.json (finite_atlas.py's output). Run through run_all.py.
 
 s1049 — `s1021-a`: THE GAP ALTERNATION AT FINITE POINTS OF T_G, verified against its proof (§s1049).
 

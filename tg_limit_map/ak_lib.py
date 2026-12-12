@@ -1,4 +1,7 @@
-"""[Deposit] Helper of upper_lib.py: an earlier auditor's independent code (direct Aaronson-Keane simulation, continued fractions, coprime enumeration). Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: data/scratch/s1004/audit/lib.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph.
+"""[Deposit] Helper of upper_lib.py: an earlier auditor's independent code (direct Aaronson-Keane simulation, continued fractions, coprime
+enumeration). Paper III: "The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying
+finite points on the bottom strip of every scale". Research name: data/scratch/s1004/audit/lib.py, copied verbatim except imports
+(deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph.
 
 s1004 audit — independent exact helpers (no import of the keeper's phi_cells/nf_walk/ak_cells for the tested objects).
 

@@ -1,7 +1,7 @@
 # Billiards in triangles and polygons — code deposit
 
-Exact-arithmetic code supporting eleven papers — three on rational right triangles, four on right
-triangles whose angle is an irrational multiple of `π`, one on the limit map of perpendicular beams in right triangles, two on
+Exact-arithmetic code supporting thirteen papers — three on rational right triangles, four on right
+triangles whose angle is an irrational multiple of `π`, three on the limit map of perpendicular beams in right triangles, two on
 rational triangles in general and one on rational polygons:
 
 - **The orphan theorem: degenerate perpendicular orbits in rational right triangles** —
@@ -20,12 +20,16 @@ rational triangles in general and one on rational polygons:
 - **Irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (Hexagon, hexagon:2612.00961)
 - **Finite perpendicular-beam partitions in large panels and the finite points of the limit map** — `irrational_beams/` (in preparation)
 - **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (Hexagon, hexagon:2612.00369)
-- **The limit map of perpendicular beams in right triangles: rooms, scales and finite points** — `tg_limit_map/` (in preparation)
+- **The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points** — `tg_limit_map/` (in preparation)
+- **The limit map of perpendicular beams in right triangles II: rooms and the Aaronson–Keane walk** — `tg_limit_map/` (in preparation)
+- **The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the
+  bottom strip of every scale** — `tg_limit_map/` (in preparation)
 
 `MANIFEST.md` maps each script to the statement it supports.
 
 The repository is a small core library (`lib/`) and one directory per paper (the Theorem A note
-and the correspondence paper share `irrational_beams/`) holding one script per statement, each named for what it checks.
+and the correspondence paper share `irrational_beams/`, the three limit-map papers `tg_limit_map/`) holding one script per
+statement, each named for what it checks.
 
 ```sh
 python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt
@@ -373,25 +377,42 @@ and re-checks what it prints (the exact chain, the fan pairing, the decimals, an
 50 digits, certifies the perpendicular period-7338 cylinder found across its lower end and checks that the two boundary lines
 coincide exactly. `data/certificates_c944.txt` gives the two cylinders' strips, direction and words as text.
 
-## The limit-map paper: `tg_limit_map/`
+## The limit-map papers: `tg_limit_map/`
 
 ```sh
-.venv/bin/python tg_limit_map/run_all.py           # every measurement of Section 9 and Figure 1 (about twelve minutes)
-.venv/bin/python tg_limit_map/run_all.py --full    # also the whole tower census of the research run (about fifteen minutes more)
+.venv/bin/python tg_limit_map/run_all.py           # every figure and measurement of papers I, II, III (about fifteen minutes)
+.venv/bin/python tg_limit_map/run_all.py --full    # also the whole tower census behind III, Section 5 (about fifteen minutes more)
 ```
 
-The paper's proofs use no computation; this directory reproduces what it reports as measured — Section 9 (the census of finite
-points of `T_G` with `q ≤ 128`, the points not in range and their towers, the measure `2/q` above `1/2`, the upper strips and the
-finite points one room up) and the remark after Corollary 5.2 — and draws Figure 1. Like `irrational_beams/`,
-**`tg_limit_map/` is not a port:** its scripts are the research keepers, copied verbatim except for their imports (renamed to the
-names in `MANIFEST.md`), their paths (records to `tg_limit_map/data/`, the figure to `tg_limit_map/figs/`) and a first docstring
-paragraph naming the research file. Three of them are scratch scripts of the research project, copied as they ran: the census
-of the upper strips is an independent audit's (`upper_census.py`), and so is the check of the measure `2/q` (`above_half.py`);
-the census of the bottom and middle strips is a scratch driver (`strip_census.py`).
-Two scripts are new thin drivers: `towers_overstep.py` runs the tower stage of `selfsim_towers.py` over the five seeds that are
-not in range (the whole research run, every `G ∈ (1/4, 1/2)` with `q ≤ 200`, is `--full`), and `recurring_tails.py` checks the
-expansions that recur from one scale to the next. Every verdict is exact arithmetic at a finite step cap; where the cap decides
-a verdict the script says how often. `limit_census.py` and `lift_check.py` are the same files as in `irrational_beams/`.
+One directory for three papers, which share the census and the engines: **I** *The limit map of perpendicular beams in right
+triangles I: the integer atlas and the finite points*, **II** *… II: rooms and the Aaronson–Keane walk* and **III** *… III: one
+continued-fraction rule for the staying finite points on the bottom strip of every scale* (until v1.8 this directory served the one
+paper they were split from, *The limit map of perpendicular beams in right triangles: rooms, scales and finite points*). The papers'
+proofs use no computation; this directory draws all fourteen of their figures (each computed exactly, except III's Figure 6, which
+is drawn from stored floating-point data, as its caption says) and reproduces everything they report as measured or checked:
+
+- **I** — the census of Section 6 (the `154` finite points of `T_G` with `q ≤ 128`, by region, levels, kinks; the `281` other
+  candidates certified non-finite by Lemma 6.1, so the census is complete), Remark 5.3 (`η` within a factor `16`), Remark 5.5 (the
+  certificate of `7/40`), the measure `2/q` above `1/2`, Figures 1–3;
+- **II** — Figures 1–4 and the climbs to level `K + 3` after Theorem 4.2;
+- **III** — Table 1 (the census by region), Section 5 (the points not in range and their towers, the upper strips, the finite points
+  one room up and their dependence on the scale), checks of Corollary 3.7 (the cells of every class point with `q ≤ 600`, and the
+  bound on their closing hits) and of Proposition 3.3 (the corners), Figures 1–7.
+
+`run_all.py` groups its checks by paper, and each check line names the paper and the statement number it reproduces (statement
+numbers of the current versions; releases ≤ v1.8 cite the single earlier paper's). Like `irrational_beams/`, **`tg_limit_map/` is
+not a port:** its scripts are the research keepers, copied verbatim except for their imports (renamed to the names in
+`MANIFEST.md`), their paths (records to `tg_limit_map/data/`, figures to `tg_limit_map/figs/`, under the file names of the papers'
+sources; no copy into a paper's source tree) and a first docstring paragraph naming the paper, the statement and the research file.
+Five of them are scratch scripts of the research project, copied as they ran: the census of the upper strips is an independent
+audit's (`upper_census.py`), and so is the check of the measure `2/q` (`above_half.py`); the census of the bottom and middle
+strips (`strip_census.py`), the climbs (`climbs.py`) and the one-room-up table (`oneroom.py`) are scratch drivers. Two scripts are
+thin drivers written for the deposit: `towers_overstep.py` runs the tower stage of `selfsim_towers.py` over the five seeds that are
+not in range (the whole research run, every `G ∈ (1/4, 1/2)` with `q ≤ 200`, is `--full`), and `recurring_tails.py` reads the
+one-room-up counts off the strip census. Every verdict is exact arithmetic at a finite step cap; where the cap decides a verdict
+the script says how often. The one shipped input is `data/s993_zoom_{c4,c3}.npz`, the floating-point closing hits per pixel of
+III's Figure 6 (research names kept; `tg_picture.py`'s `zoom_run` wrote them, and is not run here). `limit_census.py` and
+`lift_check.py` are the same files as in `irrational_beams/`.
 
 ## Layout
 
@@ -406,7 +427,7 @@ triangles/    the prime-denominator paper
 odd_polygons/ the odd-denominator polygon paper
 irrational_beams/ the Theorem A note and the correspondence paper
 beam_note/    the beam note
-tg_limit_map/ the limit-map paper
+tg_limit_map/ the three limit-map papers (I, II, III)
 MANIFEST.md   script → paper statement
 ```
 

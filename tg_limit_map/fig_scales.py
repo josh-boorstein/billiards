@@ -1,4 +1,8 @@
-"""[Deposit] Figure 1 (Theorem 2 on the axis xi = 1/(2G)). Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s1007_fig_scales.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. The figure is written to figs/fig0.{pdf,png} (the paper's file name fig0.pdf) instead of being copied into the paper's source tree. A figure; it asserts no claim beyond the tick count it prints. Run through run_all.py.
+"""[Deposit] Library of fig_scales_census.py (class_thetas, frac_tex, DEN): the earlier drawing of Theorem 1 of III on the axis xi = 1/(2G)
+(Figure 1 of III is now fig_scales_census.py's). Paper III: "The limit map of perpendicular beams in right triangles III: one
+continued-fraction rule for the staying finite points on the bottom strip of every scale". Research name:
+probes/s1007_fig_scales.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this
+paragraph. Its main block would write figs/fig_scales_s1007.{pdf,png} (renamed from fig0, which is Figure 1's file); not run.
 
 s1007 — §1 figure of paper 2 (tex/beam2): the map of Theorem B on the axis xi = 1/(2G). A FIGURE, no claim.
 
@@ -108,11 +112,9 @@ def main():
             for j in range(2, 9):
                 ax.plot(x(1 + Fr(1, 2 * j - 1)), y0 + H + 0.09, 'o', ms=3.2, mfc='white', mec=ORANGE, mew=0.9,
                         clip_on=False)
-            ax.text(x(1 + Fr(1, 3)) + 0.012, y0 + H + 0.09, 'ST', color=INK, va='center', ha='left', fontsize=8.5)
         # F corner at the right end (xi = J(J+1), J = K + 2)
         J = K + 2
         ax.plot(1.0, y0 + H + 0.09, 'v', ms=4.2, color=ORANGE, clip_on=False)
-        ax.text(1.012, y0 + H + 0.09, r'F$_{%d}$' % J, va='center', ha='left', fontsize=8.5)
         # row label and xi labels
         ax.text(-0.015, y0 + H / 2, r'$K = %d$' % K, ha='right', va='center')
         if K == -1:
@@ -144,9 +146,9 @@ def main():
     ax.set_ylim(yl - 0.08, (len(Ks) - 1) * (H + GAP) + H + 0.45)
     ax.axis('off')
     for ext in ('pdf', 'png'):
-        fig.savefig('figs/fig0.' + ext, dpi=200, bbox_inches='tight')
+        fig.savefig('figs/fig_scales_s1007.' + ext, dpi=200, bbox_inches='tight')
     print('ticks:', len(th), ' by n:', {n: sum(1 for v in th.values() if v == n) for n in (1, 3, 5)})
-    print('wrote figs/fig0.{pdf,png}')
+    print('wrote figs/fig_scales_s1007.{pdf,png}')
 
 
 def frac_tex(f):

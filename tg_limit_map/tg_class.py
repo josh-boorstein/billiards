@@ -1,4 +1,7 @@
-"""[Deposit] Helper: walk(e, s, cap), the leg walk of the limit calculus, imported by above_half.py as ground truth. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s983_tg_class.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Only walk is used here.
+"""[Deposit] Helper: walk(e, s, cap), the leg walk of the limit calculus, imported by above_half.py as ground truth (and by fig_selfsim.py's
+unused fig3). Paper I: "The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points".
+Research name: probes/s983_tg_class.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under
+tg_limit_map/) and this paragraph. Only walk is used here.
 
 s983 — queue s980-b: the STAYING finite points of T_G (= the α → 0 limit calculus, Theorem K) in (¼, ½) are exactly the CF class
 σ = 4(½ − G) = [0; c₁, c₂, …, c_{2n}] with c₂, c₄, …, c_{2n−2} ≡ 0 and c_{2n} ≡ 1 (mod 4), with c₁ + c₃ + … + c_{2n−1} + 1 cells; and a

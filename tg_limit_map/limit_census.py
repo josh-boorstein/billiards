@@ -1,4 +1,8 @@
-"""[Deposit] Helper: split_fans and merge, the exact splitting of the leg of T_G at a rational G (the limit calculus, which is T_G: Lemma 2.5 of the paper), imported by tg_class.py, strip_census.py, towers_overstep.py and recurring_tails.py. The same file as irrational_beams/limit_census.py. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s979_limit_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph.
+"""[Deposit] Helper: split_fans and merge, the exact splitting of the leg of T_G at a rational G (the limit calculus, which is T_G: Lemma 2.5
+of I), imported by tg_class.py, strip_census.py, selfsim_towers.py, towers_overstep.py and recurring_tails.py. The same file as
+irrational_beams/limit_census.py. Paper I: "The limit map of perpendicular beams in right triangles I: the integer atlas and the
+finite points". Research name: probes/s979_limit_census.py, copied verbatim except imports (deposit names), paths (data/ and figs/
+under tg_limit_map/) and this paragraph.
 
 s979 — a CENSUS OF FINITE POINTS OF THE α → 0 LIMIT CALCULUS (the T_G picture of §s979 (4)) at rational e = 2G, by EXACT interval
 splitting, and Theorem L's hypotheses at each point found (queue s973-d: *which G\\*, beyond q = 24?*; s979-a: which lift).

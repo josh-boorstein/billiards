@@ -1,4 +1,11 @@
-"""[Deposit] Section 9, the census: every rational G with even denominator q <= 128 (odd q is never finite, Lemma 4.3), the leg partition at G split exactly (cap 12q), the finite points, their cells, levels, junction lines and the in-range test (every step delta <= 0). Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s1021_finite_atlas.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Its comparison (P2) with the research census data/s979_limit_census_Q60.json is skipped here (that file is irrational_beams/data/limit_census_Q60.json; it is not used by this paper). Run through run_all.py (python finite_atlas.py 128).
+"""[Deposit] Section 6 of I, the census: every rational G with even denominator q <= 128 (odd q is never finite, Lemma 4.3 of I), the leg
+partition at G split exactly (cap max(200, 12q)), the finite points, their cells, levels, junction lines and the in-range test
+(every step delta <= 0); its record is read by Table 1 and Figure 1 of III and by most checks of I. Paper I: "The limit map of
+perpendicular beams in right triangles I: the integer atlas and the finite points". Research name: probes/s1021_finite_atlas.py,
+copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Its comparison
+(P2) with the research census data/s979_limit_census_Q60.json is skipped here (that file is
+irrational_beams/data/limit_census_Q60.json). Also a library (cells_at, tight_lines). Run through run_all.py (python
+finite_atlas.py 128).
 
 s1021 — `s1013-d`: FINITE POINTS OF T_G AS ATLAS GEOMETRY. At a finite point G* the leg partition is the section of
 finitely many atlas polygons (engine/tg_atlas.py) by the vertical line e = e* = 2G*; this probe reads off, at every

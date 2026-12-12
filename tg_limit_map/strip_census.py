@@ -1,4 +1,10 @@
-"""[Deposit] Section 9, "Beyond the bottom strips": the census of every finite point of T_G on the bottom and middle strips of the scales K = 0, 1, 2 (q <= 300, 400, 500), all levels; per point the maximal level, any step delta > 0, membership of the class (eq:rule). The finite points one room up are those with a level above K + 2. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: data/scratch/s1006/census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Run through run_all.py (python strip_census.py 0:300 1:400 2:500).
+"""[Deposit] Section 5 of III, "Beyond the bottom strips": the exact search of every finite point of T_G on the bottom and middle strips of the
+scales K = 0, 1, 2 (q <= 300, 400, 500; every launch interval followed in rational arithmetic, step cap 3q + 40), all levels; per
+point the maximal level, any step delta > 0, membership of the class (1.1). The finite points one room up are those with a level
+above K + 2; its record also feeds Figure 1 of III. Paper III: "The limit map of perpendicular beams in right triangles III: one
+continued-fraction rule for the staying finite points on the bottom strip of every scale". Research name:
+data/scratch/s1006/census.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this
+paragraph. Run through run_all.py (python strip_census.py 0:300 1:400 2:500).
 
 All-level census of T_G finite points on the BOTTOM and MIDDLE strips of scales K (s1006, step (2)).
 finite := s979 split_fans(2G, cap=3q+40) leaves no open measure (all levels, any delta). Per finite point: max level

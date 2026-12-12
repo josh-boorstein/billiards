@@ -1,22 +1,22 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below, together with the paper it supports."
 type: software
-title: "Billiards in triangles: code deposit for eleven papers"
+title: "Billiards in triangles: code deposit for thirteen papers"
 abstract: >-
-  Exact-arithmetic code supporting eleven papers on billiards in triangles and polygons: The orphan
+  Exact-arithmetic code supporting thirteen papers on billiards in triangles and polygons: The orphan
   theorem; The necklace of a rational right triangle; No arrivals; Non-perpendicular
   periodic orbits in mirror directions of right triangles; Singular perpendicular orbits
   and complete periodicity in rational triangles; Complete periodicity of perpendicular
   billiards in rational triangles of prime denominator; Non-periodic perpendicular billiards in
-  rational polygons of every odd denominator N ≥ 15; Irrational right triangles with finitely many perpendicular beams; Finite perpendicular-beam partitions in large panels and the finite points of the limit map; Infinitely many perpendicular beams in right triangles at all but countably many irrational angles; and The limit map of perpendicular beams in right triangles: rooms, scales and finite points. A small core library (lib/) and one
-  directory per paper (two papers share irrational_beams/) holding one script per statement; MANIFEST.md maps each script to the
+  rational polygons of every odd denominator N ≥ 15; Irrational right triangles with finitely many perpendicular beams; Finite perpendicular-beam partitions in large panels and the finite points of the limit map; Infinitely many perpendicular beams in right triangles at all but countably many irrational angles; and the three papers The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points; II: rooms and the Aaronson-Keane walk; III: one continued-fraction rule for the staying finite points on the bottom strip of every scale. A small core library (lib/) and one
+  directory per paper (two papers share irrational_beams/, three share tg_limit_map/) holding one script per statement; MANIFEST.md maps each script to the
   statement it supports.
 authors:
   - family-names: Boorstein
     given-names: Joshua
     orcid: "https://orcid.org/0009-0007-1291-2321"
-version: "v1.8"
-date-released: "2026-12-09"
+version: "v1.9"
+date-released: "2026-12-12"
 license: MIT
 repository-code: "https://github.com/josh-boorstein/billiards"
 keywords:

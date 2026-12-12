@@ -1,4 +1,9 @@
-"""[Deposit] Helper: generated(K, qmax), the points of the class (eq:rule) at scale K, imported by count_eta.py. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s1052_class_k1.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Only generated is used here.
+"""[Deposit] Helper: generated(K, qmax), the points of the class (1.1) of III at scale K (digits a_1 <= 15, a_i <= 12, n <= 5), imported by
+count_eta.py and classcells_list.py. Paper III: "The limit map of perpendicular beams in right triangles III: one
+continued-fraction rule for the staying finite points on the bottom strip of every scale". Research name:
+probes/s1052_class_k1.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this
+paragraph. Only generated is used here; its main block (the research check of Corollary 3.6 of III) reads a research record not in
+the deposit (data/s1005_strip_lift.json) and is not run.
 
 s1052 — S5 of the T_G I theorem economy: at a class point the leg has ONE kinked cell, the gluing cell, kink q/2 ([CLASS-K1]).
 

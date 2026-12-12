@@ -1,4 +1,7 @@
-"""[Deposit] Helper: the limit calculus in exact rational arithmetic (expand, limit_fan, check), imported lazily by limit_census.py. The same file as irrational_beams/lift_check.py (output path aside). Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s979_lift.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph.
+"""[Deposit] Helper: the limit calculus in exact rational arithmetic (expand, limit_fan, check), imported lazily by limit_census.py. The same
+file as irrational_beams/lift_check.py (output path aside). Paper I: "The limit map of perpendicular beams in right triangles I:
+the integer atlas and the finite points". Research name: probes/s979_lift.py, copied verbatim except imports (deposit names),
+paths (data/ and figs/ under tg_limit_map/) and this paragraph.
 
 s979 — the LIMIT fan calculus (α → 0 at fixed e := ε/α = 2G) in EXACT rational arithmetic, and the hypotheses of the LIFT THEOREM
 (§s979 (4)): a fan-stack shape whose α → 0 limit tiles (0, 1) NON-DEGENERATELY at e* (every fan end bound by exactly one constraint,

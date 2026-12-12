@@ -1,4 +1,7 @@
-"""[Deposit] Helper of upper_census.py: the exact T_G walks (vectorised over atoms), the room normal form, the panel bounds. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: data/scratch/s1004/audit_b/lib_b.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph.
+"""[Deposit] Helper of upper_census.py: the exact T_G walks (vectorised over atoms), the room normal form, the panel bounds. Paper III: "The
+limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the bottom
+strip of every scale". Research name: data/scratch/s1004/audit_b/lib_b.py, copied verbatim except imports (deposit names), paths
+(data/ and figs/ under tg_limit_map/) and this paragraph.
 
 s1004b audit — independent exact helpers for §s1004b ([NF-K], [W-CF]_K, [INRANGE-4Q]).
 

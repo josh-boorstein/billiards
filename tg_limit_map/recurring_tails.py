@@ -1,9 +1,9 @@
-"""[Deposit] New (a thin driver over strip_census.py's record and its instruments; no research counterpart). Section 9, "Beyond
-the bottom strips", last sentences: the finite points one room up (in range, cells reaching level K + 3 or K + 4) number 11, 5, 2
-for K = 0, 1, 2 at q <= 300, 400, 500, against 25, 13, 8 points of the class (eq:rule); some expansions xi = 1/(2G) recur from
-one scale to the next -- [c_K; 4, 3] at K = 0, 1, 2 (G = 13/136, 13/292, 13/500), [c_K; 2, 7], [c_K; 2, 1, 1, 2],
-[c_K; 1, 2, 1, 3] at K = 0, 1 -- but not all do: [11; 2, 5] and [19; 2, 3] are finite, [5; 2, 5], [5; 2, 3], [11; 2, 3] and
-[19; 2, 7] are not. (c_K = K^2 + 5K + 5.)
+"""[Deposit] New (a thin driver over strip_census.py's record and its instruments; no research counterpart). Section 5 of III, "Beyond
+the bottom strips": the finite points one room up (in range, cells reaching level K + 3 or K + 4) number 11, 5, 2 for
+K = 0, 1, 2 at q <= 300, 400, 500, against 25, 13, 8 points of the class (1.1); and, at the cap 10q + 100, ten points of the
+scale-dependence sentence that follows ([c_K; 4, 3] at K = 0, 1, 2 (G = 13/136, 13/292, 13/500), [c_K; 2, 7],
+[c_K; 2, 1, 1, 2], [c_K; 1, 2, 1, 3] at K = 0, 1 finite; [11; 2, 5] and [19; 2, 3] finite, [5; 2, 5], [5; 2, 3], [11; 2, 3]
+and [19; 2, 7] not) -- the whole table K = 0..5, with certificates, is oneroom.py. (c_K = K^2 + 5K + 5.) Paper III: "The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the bottom strip of every scale".
 
 The counts are read from data/strip_census.json (strip_census.py, which must run first). The ten expansions are each re-tested
 directly with strip_census's own instruments (limit_census.split_fans for finiteness, inrange_levels.orbit at each cell's

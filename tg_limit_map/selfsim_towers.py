@@ -1,4 +1,10 @@
-"""[Deposit] Section 9, "Not in range": the renormalization of Theorem 3 applied to the finite points of T_G in (1/4, 1/2) (towers, two levels deep from every finite seed with q <= 60). Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s980_selfsim_towers.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Imported by towers_overstep.py (partition, predict, same), which runs its towers over the five seeds that are not in range; the whole run (every G in (1/4, 1/2), q <= 200) is run_all.py --full (python selfsim_towers.py 200 2000, the research run's parameters).
+"""[Deposit] Section 5 of III, "Not in range": the renormalization of Proposition 4.1 of III (the copy (S)) applied to the finite points of T_G
+in (1/4, 1/2) (towers, two levels deep from every finite seed with q <= 60). Paper III: "The limit map of perpendicular beams in
+right triangles III: one continued-fraction rule for the staying finite points on the bottom strip of every scale". Research name:
+probes/s980_selfsim_towers.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and
+this paragraph. Imported by towers_overstep.py (partition, predict, same), which runs its towers over the five seeds that are not
+in range; the whole run (every G in (1/4, 1/2), q <= 200) is run_all.py --full (python selfsim_towers.py 200 2000, the research
+run's parameters).
 
 s980 — queue s979-h: does [CF-SELFSIM]'s σ-renormalization carry finite points of the α → 0 limit calculus (the T_G picture of
 §s979 (4)–(5)) to finite points, so that the limit census's finite points form TOWERS?

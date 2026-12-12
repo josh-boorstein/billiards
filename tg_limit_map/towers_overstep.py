@@ -1,11 +1,12 @@
-"""[Deposit] New (a thin driver over selfsim_towers.py; no research counterpart). Section 9, "Not in range": with denominator at
+"""[Deposit] New (a thin driver over selfsim_towers.py; no research counterpart). Section 5 of III, "Not in range": with denominator at
 most 60 there are five finite points of T_G in (1/4, 1/2) that are not in range (15/52, 19/56, 19/52, 13/32, 19/44), and none of
-the 140 points of their predicted towers has the predicted cells.
+the 140 points of their predicted towers has the predicted cells within the step caps (at 106 the mismatch does not depend on
+the caps); Problem 2 of III repeats the 140. Paper III: "The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the bottom strip of every scale".
 
 It runs selfsim_towers.main's tower stage (T2) over these five seeds only, with the same parameters as the research record
 (cap 2000 for the seeds, 4 x 2000 = 8000 for the tower points; c1 = 1..4, c2 = 4, 8, 12 at depth 1, then c1 <= 2, c2 <= 8 from
 the depth-1 points with c1 <= 2, c2 <= 8: 12 + 16 = 28 points per seed), and compares each tower point's partition with
-selfsim_towers.predict (Theorem 3's cells). selfsim_towers scores a point as "has the predicted cells" only if its partition is
+selfsim_towers.predict (the cells of III's copy (S)). selfsim_towers scores a point as "has the predicted cells" only if its partition is
 finite at the cap AND equal to the prediction. At a point whose partition is still open at the cap that verdict is not decided by
 the comparison, so this driver also asks whether the MISMATCH is decided anyway: some closed cell found that is not predicted, or
 some predicted cell closing within the cap that is not found (a closed piece of split_fans is an exact cell of the leg) -- counted

@@ -1,4 +1,8 @@
-"""[Deposit] Helper: orbit(G, s, cap), the exact T_G orbit of a launch with its maximal level, imported by strip_census.py and recurring_tails.py. Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s1006_inrange_levels.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Only orbit is used here; its main block reads a research census not in the deposit.
+"""[Deposit] Helper: orbit(G, s, cap), the exact T_G orbit of a launch with its maximal level, imported by strip_census.py and
+recurring_tails.py. Paper III: "The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the
+staying finite points on the bottom strip of every scale". Research name: probes/s1006_inrange_levels.py, copied verbatim except
+imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Only orbit is used here; its main block
+reads a research census not in the deposit.
 
 s1006 — keeper: the two meanings of IN RANGE for T_G's finite points are DIFFERENT objects when K >= 0.
 general_triangles.md §s1004b (2)↓s1006 ⊕ rulings.md [NCYL-758].

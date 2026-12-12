@@ -1,4 +1,11 @@
-"""[Deposit] The remark after Corollary 5.2: on the 154 finite points with q <= 128 the bound eta = 1/(q A_*) of Corollary 5.2(iii) holds at |G - G*| = eta (and eta/2) at all of them, exactly, and the doubling scan finds the identity failing at 2 eta at 98 of them, and at most 16 eta at every one; also Corollary 7.6's cell count on the class, checked against the exact cells (K = -1..3, q <= 300). Paper: "The limit map of perpendicular beams in right triangles: rooms, scales and finite points". Research name: probes/s1055_count_eta.py, copied verbatim except imports (deposit names), paths (data/ and figs/ under tg_limit_map/) and this paragraph. Reads data/finite_atlas_Q128.json (finite_atlas.py's output). Run through run_all.py.
+"""[Deposit] Remark 5.3 of I: on the 154 finite points with q <= 128 the bound eta = 1/(q A_*) of Corollary 5.2(iii) holds at |G - G*| = eta
+(and eta/2) at all of them, exactly, and the doubling scan finds the identity failing at 2 eta at 98 of them, 4 eta at 44, 8 eta
+at 8, 16 eta at 4; also (A) the cell count of Corollary 3.7 of III on the class, checked against the exact cells (K = -1..3, q <=
+300). Paper I: "The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points". Paper III:
+"The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the
+bottom strip of every scale". Research name: probes/s1055_count_eta.py, copied verbatim except imports (deposit names), paths
+(data/ and figs/ under tg_limit_map/) and this paragraph. Reads data/finite_atlas_Q128.json (finite_atlas.py's output). Run
+through run_all.py.
 
 s1055 (queue s1054-d) — exact checks of T_G I `cor:classcount` and the explicit eta of `cor:geom`(iii) / `thm:kodd`.
 
