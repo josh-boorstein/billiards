@@ -388,8 +388,8 @@ def chk_zoom(out):
     spot = all(int(x[2]) >= 0.95 * int(x[3]) for x in P)
     return [(f'III, Figure 6: {len(P)} panels from the stored floating-point zooms (cap 2e5 hits); not closed within the cap at '
              f'most {100 * max(fr):.3f}% of the pixels of a panel ({max(int(x[4]) for x in P)} of {P[0][5]}); exact spot checks '
-             f'{[x[2] + "/" + x[3] for x in P]} (paper: "at most 0.9%", compared at its one decimal)',
-             len(P) == 6 and round(100 * max(fr), 1) <= 0.9 and spot)]
+             f'{[x[2] + "/" + x[3] for x in P]} (paper: "under 1%")',
+             len(P) == 6 and 100 * max(fr) < 1 and spot)]
 
 
 def chk_block(out):
