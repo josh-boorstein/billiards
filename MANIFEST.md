@@ -255,7 +255,8 @@ of Open problem 4.
 *Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams* (title since
 v1.10; the working title was *Finite perpendicular-beam partitions in large panels and the finite points of the limit map*). Its
 theorems are proved by hand; the computations (Appendix A, *Computations*) are not part of the proofs. Its Appendix A cites this
-directory at release v1.6, whose manifest uses the earlier paper's numbering (see above).
+directory at release v1.10 (doi:10.5281/zenodo.25165753); drafts before v1.10 cited v1.6, whose manifest uses the earlier
+paper's numbering (see above).
 
 | Statement | Script | Research name |
 |---|---|---|
