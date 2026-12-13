@@ -203,14 +203,16 @@ Up to release v1.7 this directory served one paper, *Finite perpendicular-beam p
 two, which share the directory: the **Theorem A note** and the **correspondence paper** (in preparation); one table per paper below.
 The scripts are the research keepers, copied (README), except the ones marked *new*; `run_all.py` runs them in order and checks each
 record against the papers' figures. Both papers' theorems are proved by hand; the scripts marked *check* verify steps of hand proofs
-and are not part of them. Statement numbers are those of the versions current at v1.8. Releases v1.6 and v1.7 cite the earlier
-paper's numbering (releases up to v1.5 an earlier version still, in which the census was §5): its Lemma 4.1, Proposition 4.3 and
-the census §9 are the note's Lemma 4.2, Proposition 4.6 and §5; its Theorem 6.2, Proposition 6.3, Remark 6.4, Example 6.6, §9 *Near
-finite points of the limit*, Appendices B (*Effective thresholds*) and C and Figure 2 are the correspondence paper's Theorem 4.2,
-Proposition 4.3, Remark 4.4, Example 4.6, §7, Appendices A and B and Figure 1. **Removed in v1.8**, because neither paper uses them:
-`firr_J_even.py`, `firr_J_odd.py` (the computer-assisted proof of the former Lemma 4.1; Lemma 4.2 is now proved by hand) and
-`st_count.py` (checks of the former proof of Theorem A(ST), replaced by the unimodality proof of Lemma 4.4); they remain in releases
-up to v1.7.
+and are not part of them. Statement numbers are those of the versions current at v1.10 (the Theorem A note's are unchanged since
+v1.8). Releases v1.6 and v1.7 cite the earlier paper's numbering (releases up to v1.5 an earlier version still, in which the census
+was §5): its Lemma 4.1, Proposition 4.3 and the census §9 are the note's Lemma 4.2, Proposition 4.6 and §5; its Theorem 6.2,
+Proposition 6.3, Remark 6.4, Example 6.6, §9 *Near finite points of the limit*, Appendices B (*Effective thresholds*) and C and
+Figure 2 are the correspondence paper's Theorem 4.4, Proposition 4.5, Remark 4.6, Example 4.9, §7, Appendices A and B and Figure 4
+(v1.8 and v1.9 cite them as Theorem 4.2, Proposition 4.3, Remark 4.4, Example 4.6 and Figure 1, under the working title *Finite
+perpendicular-beam partitions in large panels and the finite points of the limit map*). **Removed in v1.8**, because neither paper
+uses them: `firr_J_even.py`, `firr_J_odd.py` (the computer-assisted proof of the former Lemma 4.1; Lemma 4.2 is now proved by hand)
+and `st_count.py` (checks of the former proof of Theorem A(ST), replaced by the unimodality proof of Lemma 4.4); they remain in
+releases up to v1.7. **Removed in v1.10:** nothing (every script is in the import closure of the scripts `run_all.py` runs).
 
 ### The Theorem A note
 
@@ -250,26 +252,44 @@ of Open problem 4.
 
 ### The correspondence paper (in preparation)
 
-*Finite perpendicular-beam partitions in large panels and the finite points of the limit map.* Two of its steps are finite
-computations (Appendix A); its Appendix A cites this directory at release v1.6, whose manifest uses the earlier paper's numbering
-(see above).
+*Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams* (title since
+v1.10; the working title was *Finite perpendicular-beam partitions in large panels and the finite points of the limit map*). Its
+theorems are proved by hand; the computations (Appendix A, *Computations*) are not part of the proofs. Its Appendix A cites this
+directory at release v1.6, whose manifest uses the earlier paper's numbering (see above).
 
 | Statement | Script | Research name |
 |---|---|---|
-| Theorem 4.2 at small denominators (Appendix A) — at the twelve finite points of `T_G` with denominator `≤ 24` (`5/24`, `3/16`, `1/16`, `7/24`, (F) `J = 1, 2, 3`, (ST) `j = 2, …, 6`) the limit calculus in exact rational arithmetic: the cells tile `(0, 1)`, every constraint at both ends of every cell ((H1)–(H3), strict (H5)), `γ′(e*)` ((H4)); at `3/16`, `1/16` three tight constraints at each end of the gluing cell, the designated pair (`O`-graze, `A`-graze at hit `10`, resp. `14`; `γ′(e*) = −24`, `−40`), the third constraint slack at order `α²` (`73/512`, `23/512`); `e₂` symbolic and nonzero at all twelve; Example 4.6 (`e₂ = 45/128` at `3/8`); the `κ` of §7 (`−0.0596`, `−0.218`, `0.152`, `0.0428`); controls (no limit tiling at any `e`) | `lift_check.py`, `lift_twelve.py` (*new*, the checks against the printed figures, and `γ′` at `3/16`, `1/16`) | `s979_lift.py` |
-| §7, near finite points of the limit — `q ≤ 60`: `37` in-range finite points of `T_G`, `30` non-degenerate (`28` strict ⊕ `3/16`, `1/16` through (H5)), the other `7` all below `1/4` (three with two doubly tight cells, two with four tight constraints at each end of one cell); the five not in range in `(1/4, 1/2)`; the upper strip of scale `1`, `q ≤ 240`: nine finite points staying at the scale, five non-degenerate with `κ ≠ 0` | `limit_census.py 60`, `limit_points.py` (*new*, a thin driver) | `s979_limit_census.py`; the upper-strip list from `data/scratch/s1004/step2/lift_strips.py` (room normal form; decided here by the exact splitting) |
-| Proposition 4.3, Remark 4.4 (Appendix A, *Effective thresholds*; Appendix B, the proof) — `M_eff` at the `59` non-degenerate points (ten of the twelve, `25` points of `(1/6, 1/4)`, `24` class points at `K = −1, …, 2`): the cleared constraints as exact combinations of `1`, `W_x`, `C_x`; (a)–(c) in rational arithmetic, `r ∈ {1/2, …, 1/64}` capped at `min(e*, 2 − e*)/2`; the assertion that the constraints omitted in (c) are exactly those named; the control (remainder bounds against the exact values at `50` digits in the panels `M_eff, M_eff + 4, …, M_eff + 40` and `m = 1000`; none exceeded); `M_eff / threshold` from `1.65` to `7.53`; `M_eff = 5` at `3/8` | `effective_M.py` (`--full`; record `data/effective_M_record.json`), `effective_M_sample.py` (*new*, the default run's sample of `19`) | `s1012_effective_M.py` |
-| Remark 4.4, the numerical threshold (not part of any proof) — the least panel from which the partition at the true gluing root is finite with fans `Σ` (families: every `m ≤ 400` and `600`, …, `10⁴`; census: `m ≤ 150` and `300`, `1000`, `3000`); on the class it is `1 − min δ` at all `24`; the second-order prediction within one panel at the `49` census points (`47` exact) | `lift_threshold.py` (families), `threshold_predict.py`; the census points' thresholds from the research record `data/lift_threshold_census.json` | `s1012_lift_threshold.py`, `s1012_lift_predict.py` |
-| Figure 1 (Example 4.6; `fig3.pdf`) | `figures.py` | `s987_beam2_figures.py` (its Figure 3) |
+| Theorem 4.4 at small denominators (Appendix A); the sentence after Remark 4.8 — at the twelve finite points of `T_G` with denominator `≤ 24` (`5/24`, `3/16`, `1/16`, `7/24`, (F) `J = 1, 2, 3`, (ST) `j = 2, …, 6`) the limit calculus in exact rational arithmetic: the cells tile `(0, 1)`, every constraint at both ends of every cell ((H1)–(H3), strict (H5)), `γ′(e*)` ((H4)); at `3/16`, `1/16` three tight constraints at each end of the gluing cell, the designated pair (`O`-graze, `A`-graze at hit `10`, resp. `14`; `γ′(e*) = −24`, `−40`), the third constraint slack at order `α²` (`73/512`, `23/512`); `e₂` symbolic and nonzero at all twelve; Example 4.9 (`e₂ = 45/128` at `3/8`, `κ = 0.434…`); the `κ` of §7 (`−0.0596`, `−0.218`, `0.152`, `0.0428`); controls (no limit tiling at any `e`) | `lift_check.py`, `lift_twelve.py` (*new*, the checks against the printed figures, and `γ′` at `3/16`, `1/16`) | `s979_lift.py` |
+| §7, near finite points of the limit — `q ≤ 60`: `37` in-range finite points of `T_G`, the five not in range in `(1/4, 1/2)`; of the in-range degenerate ones three with two doubly tight cells, two with four tight constraints at each end of one cell; the upper strip of scale `1`, `q ≤ 240`: nine finite points staying at the scale, five non-degenerate with `κ ≠ 0` | `limit_census.py 60`, `limit_points.py` (*new*, a thin driver) | `s979_limit_census.py`; the upper-strip list from `data/scratch/s1004/step2/lift_strips.py` (room normal form; decided here by the exact splitting) |
+| Table 2 and §7 — the `42` finite points with `q ≤ 60` (`37` in range ⊕ `5` with steps `m + 1`): `ℓ_max`, status (`L`, `L5`, `L⁺`, `F`, `G`, `D⁺`), `e₂` to four significant figures, the result proving non-degeneracy (`4.10`, `5.3`, `5.2`); `34` non-degenerate, `26` of them by Corollaries 4.10, 5.3 and Theorem 5.2 (`5 + 14 + 7`), the other eight (`1/16`, `3/16`, `5/24`, `13/60` and the four with steps `m + 1`) by exact computation; eight degenerate, all below `1/4` except `13/32`; the generated table is compared with the printed one row for row | `table_q60.py` → `data/tab_q60.tex` | `s1105_table_q60.py` |
+| §7 — `e₂` exactly at the `28` strict non-degenerate in-range points with `q ≤ 60` (nonzero at `27`; `29/60` = (ST) `j = 15`, where Corollary 5.3 gives it); with Appendix A's `3/16`, `1/16` and the four `L⁺` points, "no finite point with `e₂ = 0` is known … at these `34` points"; control: the ten values with `q ≤ 24` equal `lift_check.py`'s | `e2_census.py` | `s1103_e2_census.py` |
+| §7 — the five points with steps `m + 1`: `15/52`, `19/56`, `19/52`, `19/44` non-degenerate with `e₂ ≠ 0` and finite with their fans at the gluing root (floating point, `m = 24`), `13/32` degenerate; control `3/40` | `overstep_lift.py` | `s1104_overstep_lift.py` |
+| §7 — at `13/32` an `A`-graze and two `O`-grazes tight at each end of the gluing cell; with the (H3) pair the third constraint's `α²`-coefficient is `−19769/10240`, so (H5) fails; control: `3/16`, `1/16` (Appendix A's `73/512`, `23/512`, doubled in the cleared form of an `A`-graze) | `h5_check.py`, `limcalc.py` | audit code `data/scratch/s1104/audit/h5_check.py`, `limcalc.py` |
+| §6, the sets `F_L` for `L ≤ 20` (and the abstract's `L ≤ 17`) — the exact atlas of `T_G` scanned at every vertex abscissa: `F_2, …, F_20` as printed; the corners enter at `L = 2J`, the (ST) limits at `L = 4j − 2`; every point of `F_20` except `5/28` (cells with `2`, `14`, `18` hits) non-degenerate with `e₂ ≠ 0`; steps of size `m + 1` at `13/64`, `19/56`, `27/76`; controls: every known point with `≤ 20` hits found with its hit count, none above `1/2`, `4 ∣ q` | `FL_list.py 20` (over `tg_atlas.py`) | `s1105_FL_list.py`; `engine/tg_atlas.py` |
+| Remark 7.1 and Figure 3(b), the gap at `5/28` — first-order gap `6705/5488 α²`, least at `(e − e*)/α² = −29325/76832`; the exact gap at the best angle for `m ≤ 40` decreasing to the first-order limit; the limit itinerary next to the middle cell never closes (period `4` from hit `13`) | `gap_5_28.py` | `s1104_gap_5_28.py` |
+| §7, *On the class* — at the `307` points of the class with `q ≤ 1200`, `0 ≤ K ≤ 5`, every step of the proof of Theorem 5.2 (`19` checks), `e₂` in closed form (equal to the symbolic one at `q ≤ 110`), negative at `13`, all on the row `ξ = [5; 1, a, 2]`; the kink by exact second differences; controls (c1)–(c3); at `K = −1` the `190` class points with `q ≤ 300` (second differences, `e₂ ≠ 0`); §5's `e₂ = 45/128` at `ϑ* = 1/2` and `−12473/279936` at `ϑ* = 17/18` | `strip_lift.py` (`--full`; the default run checks its record `data/strip_lift.json`; input `data/lift_strips.json`, over `panels.py`, `below_sixth.py`, `two_room.py`), `strip_lift_km1.py` | `s1005_strip_lift.py` (input `data/scratch/s1004/step2/lift_strips.json`; helpers `s1004b_panels.py`, `s1004_below_sixth.py`, `s990_two_room.py`); `data/scratch/s1007/km1_lift.py` |
+| Proposition 4.5, Remark 4.6 (Appendix A, *Effective thresholds*; Appendix B, the proof) — `M_eff` at the `59` non-degenerate points (ten of the twelve, `25` points of `(1/6, 1/4)`, `24` class points at `K = −1, …, 2`): the cleared constraints as exact combinations of `1`, `W_x`, `C_x`; (a)–(d) in rational arithmetic (condition (d), the hits before the last non-perpendicular, since v1.10; it changes no `M_eff`), `r ∈ {1/2, …, 1/64}` capped at `min(e*, 2 − e*)/2`; the assertion that the constraints omitted in (c) are exactly those named; the control (remainder bounds against the exact values at `50` digits in the panels `M_eff, M_eff + 4, …, M_eff + 40` and `m = 1000`; none exceeded); `M_eff / threshold` from `1.65` to `7.53`; `M_eff = 5` at `3/8` | `effective_M.py` (`--full`; record `data/effective_M_record.json`), `effective_M_sample.py` (*new*, the default run's sample of `19`) | `s1012_effective_M.py` |
+| Remark 4.6, the numerical threshold (not part of any proof) — the least panel from which the partition at the true gluing root is finite with fans `Σ` (families: every `m ≤ 400` and `600`, …, `10⁴`; census: `m ≤ 150` and `300`, `1000`, `3000`); on the class it is `1 − min δ` at all `24` (also §8, Open problem 1); the second-order prediction within one panel at the `49` census points (`47` exact) | `lift_threshold.py` (families), `threshold_predict.py`; the census points' thresholds from the research record `data/lift_threshold_census.json` | `s1012_lift_threshold.py`, `s1012_lift_predict.py` |
+| Figure 1 (the polygon `P`; `fig_P.pdf` in the paper, the Theorem A note's `fig1.pdf`) | `fig1_frame.py` | `s1082_fig1_frame.py` |
+| Figure 2 (the dictionary on one trajectory; `fig_dictionary.pdf`) — steps `m, m − 1, m − 2, m − 2, m − 1, m`, closing at hit `6` | `fig_dictionary.py` | `s1103_fig_dictionary.py` |
+| Figure 3 (`fig_kink.pdf`) — (a) six cells at `e* = 9/46`, the gluing cell from `9/23`; (b) `5/28` at `m = 12`, least gap `≈ 0.023` (control against `gap_5_28.py`) | `fig_kink.py` | `s1112_fig_kink.py` |
+| Figure 4 (Example 4.9; `fig3.pdf`) | `figures.py` | `s987_beam2_figures.py` (its Figure 3) |
+| Figure 5 (the four-beam family; `fig_fourbeam.pdf`) — lower-fan width `≈ 0.81/m²`, `(G(m) − 1/4)m² ≈ 0.43` | `fig_fourbeam.py` | `s1105_fig_fourbeam.py` |
+| Figure 6 (the parameter line; `fig_paramline.pdf`) — the class with `q ≤ 120`, the `37` in-range points, `30` non-degenerate | `fig_paramline.py` | `s1103_fig_paramline.py` |
 
-Helper: `lift_shapes.py` (`s990_lift_check.py`, the cells of `T_G` at a rational `G`).
+Helpers: `lift_shapes.py` (`s990_lift_check.py`, the cells of `T_G` at a rational `G`), `fancalc.py` (`s979_fancalc.py`, the fan
+interval of a step list at an angle), `tg_atlas.py` (`engine/tg_atlas.py`, the exact atlas; also in `tg_limit_map/`), `panels.py`,
+`below_sixth.py`, `two_room.py` (`s1004b_panels.py`, `s1004_below_sixth.py`, `s990_two_room.py`: the room normal form `nf_walk`
+that `strip_lift.py` uses), `limcalc.py` (the audit's own limit calculus, for `h5_check.py`), and `fan_trace.py` (the floating-point
+fan scan, shared with the note).
 
-⚠ **Scope.** The numerical threshold of Remark 4.4 is a 40-digit check at finitely many panels, not part of any proof; the
+⚠ **Scope.** The numerical threshold of Remark 4.6 is a 40-digit check at finitely many panels, not part of any proof; the
 census-mode thresholds (`49` points) are shipped as the research record and not recomputed here (`lift_threshold.py census` needs
-research inputs not in the deposit). Not scripted here: the panels in which the four census families of §7 and the points `7/32`,
-`3/40`, `5/28`, … were traced in floating point, and the measured `(G − G*)m²` values §7 and Example 4.6 compare `κ` with; §5's
-numerical remarks after Theorem 5.2 (`e₂` at `17/18`, `N₂` for `j ≤ 60`, the `307` points with `q ≤ 1200`, the second
-differences; research `s1005_strip_lift.py`); Open problem 2's `250` fans.
+research inputs not in the deposit). `overstep_lift.py`'s panel traces are floating point. Not scripted here: the panels in which
+the four census families of §7 and the points `7/32`, `3/40` and the five `G` points were traced in floating point (the `F` / `G`
+columns of Table 2 are the research verdicts, [NCYL-752], [NCYL-779]), and the measured `(G − G*)m²` values §7 compares `κ` with;
+Open problem 2's `250` fans. The `%` comments' checks of Lemmas 2.2 and 3.5 (random words; `probes/s1113_perp_retrace.py`) print no
+figure in the paper and are not in the deposit.
 
 ## The beam note (`beam_note/`)
 

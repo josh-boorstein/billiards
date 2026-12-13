@@ -1,4 +1,4 @@
-"""[Deposit] Proposition 4.3 and Remark 4.4 (Appendix A, Effective thresholds; Appendix B, the proof): M_eff at the 59 non-degenerate points, (a)-(c) in rational arithmetic, the omitted-constraint assertion, and the control (the remainder bounds against the exact values at 50 digits in panels M_eff, M_eff + 4, ..., M_eff + 40 and m = 1000). Paper: "Finite perpendicular-beam partitions in large panels and the finite points of the limit map" (in preparation). Research name: probes/s1012_effective_M.py, copied verbatim except imports (deposit names), paths (data/ under irrational_beams/) and this paragraph. The point list and the numerical thresholds M_true are read from data/lift_threshold.json and data/lift_threshold_census.json (lift_threshold.py's records). Run through run_all.py: all 59 points with --full; the default run does a sample through effective_M_sample.py, which calls the functions below.
+"""[Deposit] Proposition 4.5 and Remark 4.6 (Appendix A, Effective thresholds; Appendix B, the proof): M_eff at the 59 non-degenerate points, (a)-(d) in rational arithmetic (condition (d), the hits before the last non-perpendicular, added in v1.10 from the research keeper's s1113 revision), the omitted-constraint assertion, and the control (the remainder bounds against the exact values at 50 digits in panels M_eff, M_eff + 4, ..., M_eff + 40 and m = 1000). Paper: "Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams" (in preparation). Research name: probes/s1012_effective_M.py, copied verbatim except imports (deposit names), paths (data/ under irrational_beams/) and this paragraph. The point list and the numerical thresholds M_true are read from data/lift_threshold.json and data/lift_threshold_census.json (lift_threshold.py's records). Run through run_all.py: all 59 points with --full; the default run does a sample through effective_M_sample.py, which calls the functions below.
 
 s1012 — queue `s1008-a`, half 2: an EFFECTIVE Theorem L. For a non-degenerate point with shapes `Σ`, an explicit `M_eff(Σ)` such
 that the lift is finite with fans `Σ` at every panel `m ≥ M_eff`, from rigorous α⁴ remainder bounds; compared with `M_true`
@@ -184,6 +184,16 @@ def effective(shape, estar, r, mmin, Mcap=10 ** 6):
         for c in f.values():
             X = max(X, expand(c.b(), estar, r, Fr(1))['X'])
 
+    # s1113 (beamcorr audit item 3): condition (d) h|k1| < |x(e*)| at every hit before the last (x(e*) != 0 by lem:noperp)
+    inter = []
+    for t in shape:
+        k1 = k2 = 0; st = L.expand(t)
+        for i, (g_, d_) in enumerate(st, 1):
+            k1, k2 = -k1 + g_, -k2 - 2 * g_ * d_
+            if i < len(st):
+                assert k1 * estar + k2 != 0, 'lem:noperp violated'
+                if k1: inter.append((abs(k1), abs(k1 * estar + k2)))
+
     def ok_at(m):
         a = PIBAR / (2 * m + estar - r)
         if a > Fr(3, 2) / X: return False, 'cos'
@@ -192,6 +202,7 @@ def effective(shape, estar, r, mmin, Mcap=10 ** 6):
         G1 = abs(gg['v1']) + gg['L1'] * r
         rho = u * (G1 + u * gg['B']) / abs(gp)
         if rho > r: return False, 'rho'
+        if any(rho * a1 >= ax for a1, ax in inter): return False, 'd'
         E4 = (gg['L1'] * (G1 + u * gg['B']) / abs(gp) + gg['B']) / abs(gp)
         worst = None
         for fi, side, lab, v, tight0 in checks:

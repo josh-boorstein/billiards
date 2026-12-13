@@ -1,4 +1,4 @@
-"""[Deposit] New (a thin driver; no research counterpart). Proposition 4.3 / Remark 4.4 of the correspondence paper on a SAMPLE of the 59 points, for the
+"""[Deposit] New (a thin driver; no research counterpart). Proposition 4.5 / Remark 4.6 of the correspondence paper on a SAMPLE of the 59 points, for the
 default run of run_all.py: it runs effective_M.py's own computation (effective_M.effective, effective_M.numeric_check, the same
 r-grid and the same panels as effective_M.main) at the points named below, and compares every recomputed row with the research
 record data/effective_M_record.json (M_eff, the minimising r, e_2, the binding condition, soundness against M_true, the

@@ -1,4 +1,4 @@
-"""[Deposit] Figure 1 (fig1.pdf): the polygon P, with the one-hit frame (R_3, t, n_3, psi) marked at the first hit. Paper: "Irrational right
+"""[Deposit] Figure 1 (fig1.pdf): the polygon P, with the one-hit frame (R_3, t, n_3, psi) marked at the first hit. The same file is Figure 1 of the correspondence paper (fig_P.pdf there; since v1.10). Paper: "Irrational right
 triangles with finitely many perpendicular beams". Research name: probes/s1082_fig1_frame.py, copied verbatim except imports
 (figures.py is the research s987_beam2_figures.py), the output path (figs/fig1.pdf; no copy into the paper's source tree) and this
 paragraph. Run through run_all.py.

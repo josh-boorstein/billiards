@@ -18,7 +18,7 @@ rational triangles in general and one on rational polygons:
   `lib/` + `triangles/` (Hexagon, hexagon:2611.00726)
 - **Non-periodic perpendicular billiards in rational polygons of every odd denominator N ≥ 15** — `odd_polygons/` (Hexagon, hexagon:2612.00852)
 - **Irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (Hexagon, hexagon:2612.00961)
-- **Finite perpendicular-beam partitions in large panels and the finite points of the limit map** — `irrational_beams/` (in preparation)
+- **Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (in preparation)
 - **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (Hexagon, hexagon:2612.00369)
 - **The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points** — `tg_limit_map/` (in preparation)
 - **The limit map of perpendicular beams in right triangles II: rooms and the Aaronson–Keane walk** — `tg_limit_map/` (in preparation)
@@ -269,20 +269,23 @@ kite census, the fold obstruction) are in releases v1.3–v1.6; that material is
 ## The irrational-angle papers: `irrational_beams/`
 
 ```sh
-.venv/bin/python irrational_beams/run_all.py           # samples of the long computations (see below; about 45 minutes)
-.venv/bin/python irrational_beams/run_all.py --full    # every census point, every one-gluing point and every M_eff point recomputed (about nine hours)
+.venv/bin/python irrational_beams/run_all.py           # samples of the long computations (see below; about 50 minutes)
+.venv/bin/python irrational_beams/run_all.py --full    # every census point, every one-gluing point and every M_eff point recomputed, and strip_lift.py 1200 (about nine hours)
 .venv/bin/python irrational_beams/run_all.py --sweep   # the searches re-run first: the census sweep (about an hour), the second search (hours), the unit census (ten minutes)
 ```
 
 The directory serves two papers. Up to release v1.7 it served one, *Finite perpendicular-beam partitions at irrational angles*;
 that paper is now the **Theorem A note** (*Irrational right triangles with finitely many perpendicular beams*: Theorems A and B,
-the families, the census, open problems) and the **correspondence paper** (*Finite perpendicular-beam partitions in large panels
-and the finite points of the limit map*, in preparation: the lift of finite points of the limit map, the effective thresholds).
+the families, the census, open problems) and the **correspondence paper** (*Non-degenerate finite points of a limit map lift to
+irrational right triangles with finitely many perpendicular beams*, in preparation; working title up to v1.9 *Finite
+perpendicular-beam partitions in large panels and the finite points of the limit map*: the lift of finite points of the limit map,
+the effective thresholds, the converse, and what was measured near finite points).
 `MANIFEST.md` has one table per paper; releases up to v1.7 cite the numbering of the earlier paper. Both papers' theorems are
 proved by hand. The note's computations are its census (Section 5, Appendix B) and the numerical statements of Remark 4.5(b) and
 Section 6; three scripts *check* steps of its hand proofs (Lemma 4.2, Lemma 4.4 with Theorem A(ST), Proposition 4.6 at `m = 3`)
-and are not part of them. The correspondence paper's computations are Theorem 4.2's hypotheses at the twelve finite points of
-`T_G` with denominator `≤ 24` and the effective thresholds `M_eff` of Proposition 4.3 (its Appendix A).
+and are not part of them. The correspondence paper's computations (its Appendix A, *Computations*; none is part of a proof) are
+Theorem 4.4's hypotheses at the twelve finite points of `T_G` with denominator `≤ 24`, the effective thresholds `M_eff` of
+Proposition 4.5, the sets `F_L` of Section 6, Table 2 and the other exact computations of Section 7, and its Figures 1–6.
 
 Like `triangles/`, **`irrational_beams/` is not a port:** its scripts are the research keepers, copied verbatim except for their
 imports of each other (renamed to the names in `MANIFEST.md`, the research name without its `sNNN_` prefix), their paths (records
@@ -300,6 +303,14 @@ Copied in v1.8 for the note (research names): `census_by_panel.py` (`s1081_censu
 which draw with `figures.py`'s functions (`s987_beam2_figures.py`). Removed in v1.8, because neither paper uses them any more:
 `firr_J_even.py`, `firr_J_odd.py` (the computer-assisted proof of the former Lemma 4.1, now Lemma 4.2, proved by hand) and
 `st_count.py` (checks of the former proof of Theorem A(ST), replaced by the unimodality proof); they remain in releases up to v1.7.
+Copied in v1.10 for the correspondence paper (research names): `e2_census.py` (`s1103_e2_census.py`), `overstep_lift.py`
+(`s1104_overstep_lift.py`), `gap_5_28.py` (`s1104_gap_5_28.py`), `table_q60.py` (`s1105_table_q60.py`), `FL_list.py`
+(`s1105_FL_list.py`), `strip_lift.py` (`s1005_strip_lift.py`) and the scratch driver `strip_lift_km1.py`
+(`data/scratch/s1007/km1_lift.py`), `h5_check.py` and `limcalc.py` (audit code `data/scratch/s1104/audit/`), the figures
+`fig_dictionary.py`, `fig_paramline.py` (`s1103_…`), `fig_fourbeam.py` (`s1105_…`), `fig_kink.py` (`s1112_fig_kink.py`), and the
+helpers `fancalc.py` (`s979_fancalc.py`), `tg_atlas.py` (`engine/tg_atlas.py`), `panels.py`, `below_sixth.py`, `two_room.py`
+(`s1004b_panels.py`, `s1004_below_sixth.py`, `s990_two_room.py`). `effective_M.py` gained condition (d) of Proposition 4.5 (the
+research keeper's revision); it changes no `M_eff`. Nothing was removed in v1.10.
 
 **The census** (note, Section 5). `census_sweep.py` splits the leg at each angle of the grid `x = 2α/π ∈ [0.1, 0.9]`, step
 `2.5·10⁻⁵`, up to `5000` reflections, and solves each nearby pair of an `A`-graze and an `O`-graze for an `A`–`O` coincidence;
@@ -345,12 +356,23 @@ omitted-constraint assertion at all `59`) and checks the paper's figures over al
 `59`. The numerical thresholds `M_eff` is compared with (`lift_threshold.py`) and their second-order prediction
 (`threshold_predict.py`) are 40- and 50-digit checks at finitely many panels, not part of any proof; every run recomputes the
 named families' thresholds and the prediction, and reads the census points' thresholds from the research record
-`data/lift_threshold_census.json` (their selection needs research code not in the deposit).
+`data/lift_threshold_census.json` (their selection needs research code not in the deposit). `e2_census.py` computes `e₂` exactly at the strict non-degenerate in-range points with
+`q ≤ 60`; `overstep_lift.py` decides the five finite points whose cells take steps of size `m + 1` (Theorem 4.4's check, `e₂`, and
+floating-point traces at the gluing root in four panels); `h5_check.py` computes the `α²`-coefficient of a third tight constraint at
+a gluing end (the `−19769/10240` at `13/32`); `table_q60.py` builds Table 2 from these records and `run_all.py` compares it with the
+printed table row for row. `FL_list.py 20` builds the exact atlas of `T_G` with every itinerary closing within `20` hits
+(`tg_atlas.py`) and reads off the sets `F_L` of Section 6. `gap_5_28.py` computes the first-order mismatch at `5/28` and the exact
+gap for `m ≤ 40` (Remark 7.1). `strip_lift.py 1200` checks every step of the proof of Theorem 5.2 at the `307` class points with
+`q ≤ 1200`, `0 ≤ K ≤ 5`, and computes `e₂` in closed form (Section 7, *On the class*); it takes about six minutes, so it runs with
+`--full` and the default run checks its record `data/strip_lift.json`; `strip_lift_km1.py` does the same at `K = −1` (`190` points,
+`q ≤ 300`), in every run.
 
 **Figures.** The note's Figures 1–5 are `figs/fig1.pdf` (`fig1_frame.py`), `fig_tiling.pdf`, `fig_zigzag.pdf`, `fig_eta.pdf`,
-`fig_staircase.pdf`; the correspondence paper's Figure 1 is `figs/fig3.pdf` (`figures.py`).
+`fig_staircase.pdf`. The correspondence paper's Figures 1–6 are `figs/fig1.pdf` (the note's Figure 1; `fig_P.pdf` in the paper),
+`fig_dictionary.pdf` (`fig_dictionary.py`), `fig_kink.pdf` (`fig_kink.py`), `fig3.pdf` (`figures.py`), `fig_fourbeam.pdf`
+(`fig_fourbeam.py`) and `fig_paramline.pdf` (`fig_paramline.py`); Table 2 is `data/tab_q60.tex` (`table_q60.py`).
 
-**Timings** (default run, `nice`, two cores; v1.8 run 43 min 44 s, and `unit_certify.py` 12 s): `st_unimodal.py` 455 s, `census_exact.py sample` 611 s, `op_checks.py A 12` 536 s, `second_search.py` 402 s, `one_gluing.py census 0 20` 146 s, `gluing_check.py` 179 s, `effective_M_sample.py` 49 s, `limit_points.py` 66 s, `wf_L.py` 37 s, `firr_hand.py` 33 s, `lift_check.py` 30 s, `limit_census.py 60` 27 s, `lift_threshold.py` 22 s, `threshold_predict.py` 13 s, every other step under 10 s. `--full` adds `census_exact.py all` (about 3.5 hours on two cores), `one_gluing.py census` and `named` (about four hours and twenty minutes on one core, the research runs' time) and `effective_M.py` (about 40 minutes); `--sweep` adds the census sweep (about an hour), the second search (`coincidence_census.py 20 2`, `census_ext.py 20 2`, `exact_partition.py census`: hours; not timed for v1.8) and `unit_census.py 3 6 2` (620 s on one core in the v1.8 test, which reproduced the record row for row).
+**Timings** (default run, `nice`, two cores; v1.8 run 43 min 44 s, and `unit_certify.py` 12 s; the steps added in v1.10, each run through `run_all.py`'s loop on its own, about 7.5 minutes together): `st_unimodal.py` 455 s, `census_exact.py sample` 611 s, `op_checks.py A 12` 536 s, `second_search.py` 402 s, `one_gluing.py census 0 20` 146 s, `gluing_check.py` 179 s, `e2_census.py` 150 s, `overstep_lift.py` 106 s, `strip_lift_km1.py` 71 s, `limit_points.py` 69 s, `gap_5_28.py` 54 s, `effective_M_sample.py` 49 s, `FL_list.py 20` 38 s, `wf_L.py` 37 s, `firr_hand.py` 33 s, `lift_check.py` 30 s, `limit_census.py 60` 27 s, `lift_threshold.py` 21 s, `threshold_predict.py` 13 s, every other step under 10 s. `--full` adds `census_exact.py all` (about 3.5 hours on two cores), `one_gluing.py census` and `named` (about four hours and twenty minutes on one core, the research runs' time), `effective_M.py` (about 40 minutes) and `strip_lift.py 1200` (356 s on one core in the v1.10 test, which reproduced the research record row for row); `--sweep` adds the census sweep (about an hour), the second search (`coincidence_census.py 20 2`, `census_ext.py 20 2`, `exact_partition.py census`: hours; not timed for v1.8) and `unit_census.py 3 6 2` (620 s on one core in the v1.8 test, which reproduced the record row for row).
 
 ## The beam note: `lib/` and `beam_note/`
 

@@ -5,24 +5,27 @@ print; exit nonzero if anything fails. The directory serves two papers:
       Appendix B; the counts of Section 1), Table 1, Remark 4.5(b), the second search of Section 5, the computations of Open problems
       1, 2 and 4 (Section 6) and Figures 1-5; and *checks* of steps of its hand proofs (Lemma 4.2, Lemma 4.4 with Theorem A(ST),
       Proposition 4.6 at m = 3), which are not part of those proofs;
-  the correspondence paper (in preparation), "Finite perpendicular-beam partitions in large panels and the finite points of the
-      limit map": Theorem 4.2 at small denominators and Example 4.6 (Appendix A), the counts of Section 7, the effective thresholds of
-      Proposition 4.3 and Remark 4.4 (Appendices A and B), and Figure 1.
+  the correspondence paper (in preparation), "Non-degenerate finite points of a limit map lift to irrational right triangles with
+      finitely many perpendicular beams": Theorem 4.4 at small denominators and Example 4.9 (Appendix A), the sets F_L of Section 6,
+      Table 2 and the counts and exact computations of Section 7 (e_2 census, the five points with steps m + 1, (H5) at 13/32,
+      Remark 7.1, the class), the effective thresholds of Proposition 4.5 and Remark 4.6 (Appendices A and B), and Figures 2-6
+      (Figure 1 is the note's Figure 1).
 
-  python run_all.py            (about 45 minutes on two cores) the census re-certified on a sample (the record's 5 uncertified points,
+  python run_all.py            (about 50 minutes on two cores) the census re-certified on a sample (the record's 5 uncertified points,
                                the 8 rational ones, every 60th other point) and its figures read from data/census_exact_all.json (the
                                exact census record, written by the --full run); one gluing re-analysed at a sample of 20 census
                                points and at the two s976 points, its tally read from the research records; the unit census read
-                               from its research record and its 12 finite points certified; M_eff on a sample of 19
+                               from its research record and its 12 finite points certified; M_eff on a sample of 19; the class
+                               check of Section 7 (strip_lift.py 1200) read from its research record data/strip_lift_record.json
   python run_all.py --full     every one of the 804 census points re-certified from scratch, one gluing at every census point and
-                               every named point, and M_eff at all 59 points (about nine hours: the census about 3.5 h on two cores, one
-                               gluing about 4.5 h on one, M_eff about 40 min)
+                               every named point, M_eff at all 59 points and strip_lift.py 1200 (about nine hours: the census about
+                               3.5 h on two cores, one gluing about 4.5 h on one, M_eff about 40 min, strip_lift about 6 min)
   python run_all.py --sweep    also re-run both searches first: the census sweep (x in [0.1, 0.9], dx = 2.5e-5, N = 5000; about an hour
                                more), whose points are then certified instead of the record's, and the second search of Section 5
                                (the coincidence censuses at K = 20 and the hardened certificates of their finite points; hours more),
                                and the unit census of Open problem 2 (unit_census.py 3 6 2), whose 12 finite points are then certified
 
-Everything else runs in full in every mode. The census points' numerical thresholds (Remark 4.4) are read from the research record
+Everything else runs in full in every mode. The census points' numerical thresholds (Remark 4.6) are read from the research record
 data/lift_threshold_census.json (their selection needs research code not in the deposit).
 The scripts are the research keepers, copied (see README.md and MANIFEST.md); each writes its record to data/ and its figure to figs/.
 """
@@ -201,7 +204,7 @@ def chk_effective(name):
         e2 = [r['e2_matches_s979'] for r in R if r['src'] == 'fam']
         m38 = sorted({r['M_eff'] for r in R if r['name'] in ('ST2', '3/8')})
         cls = [r for r in R if r['src'].startswith('K')]
-        return [(f'Remark 4.4 ({name}): M_eff at {len(R)} non-degenerate points -- {src["fam"]} named families (ten of the twelve of '
+        return [(f'Remark 4.6 ({name}): M_eff at {len(R)} non-degenerate points -- {src["fam"]} named families (ten of the twelve of '
                  f'Appendix A), {src["s990"]} points of (1/6, 1/4), {nK} class points at K = -1..2 (paper: 59 = 10 + 25 + 24)',
                  len(R) == 59 and src['fam'] == 10 and src['s990'] == 25 and nK == 24
                  and sorted(k for k in src if k.startswith('K')) == ['K-1', 'K0', 'K1', 'K2']),
@@ -222,7 +225,7 @@ def chk_thresholds(rec_fam, rec_cen):
         Ff = [r for r in F if 'M_true' in r]
         st2 = next(r for r in Ff if r['name'] == 'ST2')
         cen_panels = all(r['m_first'] <= 150 for r in C)
-        return [(f'Remark 4.4, numerical thresholds ({rec_fam}, {rec_cen}): {len(Ff)} families (panels m <= 400 and 600, 1000, 3000, '
+        return [(f'Remark 4.6, numerical thresholds ({rec_fam}, {rec_cen}): {len(Ff)} families (panels m <= 400 and 600, 1000, 3000, '
                  f'10000), {len(C)} census points (m <= 150 and 300, 1000, 3000); control ST2 = Theorem A(ST) j = 2: threshold {st2["M_true"]} '
                  f'(proved: 3); control: e moved off the gluing root fails at every point, at the panels where it is tested (m = 50, 400, 3000; census m = 40, 1000)',
                  len(Ff) == 10 and len(C) == 49 and st2['M_true'] == 3 and cen_panels
@@ -234,10 +237,262 @@ def chk_predict(name):
     def f(out):
         R = load(name)
         d = [r['M_pred'] - r['M_true'] for r in R]
-        return [(f'Remark 4.4, second-order prediction ({name}): at the {len(R)} census points M_pred = threshold at {d.count(0)}, off by '
+        return [(f'Remark 4.6, second-order prediction ({name}): at the {len(R)} census points M_pred = threshold at {d.count(0)}, off by '
                  f'one at {sum(1 for x in d if abs(x) == 1)}, worse at {sum(1 for x in d if abs(x) > 1)} (paper: to within one panel)',
                  len(R) == 49 and all(abs(x) <= 1 for x in d))]
     return f
+
+
+# ------------------------------------------------------------------- the correspondence paper, v1.10 additions (Sections 6, 7, Figures 2-6)
+Fr = Fraction
+
+
+def _e2_exact():
+    """exact e_2 by G* from the records: e2_census.json (strict non-degenerate q <= 60), lift_check.json (the twelve q <= 24, among
+    them 3/16 and 1/16 through (H5)), overstep_lift.json (steps m + 1); 29/60 = (ST) j = 15 by Corollary 5.3's closed form."""
+    E = {r['G']: Fr(r['e2']) for r in load('e2_census.json')['rows'] if r.get('e2') not in (None, 'None')}
+    lc = load('lift_check.json')
+    est = {f['name']: Fr(f['estar']) / 2 for f in lc['families'] if f.get('estar')}
+    for r in lc['second_order']:
+        E.setdefault(str(est[r['name']]), Fr(r['e2']))
+    for r in load('overstep_lift.json')['points']:
+        if r.get('e2'):
+            E[r['G']] = Fr(r['e2'])
+    j = 15
+    E.setdefault('29/60', Fr((4 * j * j - 1) * (2 * j * j + 1), 48 * j ** 3))
+    return E
+
+
+def chk_e2census(out):
+    d = load('e2_census.json')
+    so = {Fr(f['estar']) / 2: f['name'] for f in load('lift_check.json')['families'] if f.get('estar')}
+    lc = {r['name']: r['e2'] for r in load('lift_check.json')['second_order']}
+    rows = [r for r in d['rows'] if 'e2' in r or 'error' in r]
+    err = [r['G'] for r in rows if 'error' in r]
+    small = [(r['G'], r['e2'], lc[so[Fr(r['G'])]]) for r in rows if 'e2' in r and Fr(r['G']) in so]
+    return [(f'Section 7: e_2 exactly at the {len(rows)} in-range points with q <= 60 that pass the strict check: nonzero at '
+             f'{d["e2_nonzero"]}; no solution at {err} (29/60 = (ST) j = 15, where Corollary 5.3 gives e_2 = {_e2_exact()["29/60"]} != 0); with 3/16, '
+             '1/16 (Appendix A) and the four L+ points: no non-degenerate point with e_2 = 0 (paper: "at these 34 points")',
+             len(rows) == 28 and d['e2_nonzero'] == 27 and err == ['29/60']),
+            (f'control: at the {len(small)} of them with q <= 24, e_2 equal to lift_check.py\'s second_order: '
+             f'{sum(a == c for _, a, c in small)}/{len(small)}', len(small) == 10 and all(a == c for _, a, c in small))]
+
+
+def chk_overstep(out):
+    d = load('overstep_lift.json')
+    P = {r['G']: r for r in d['points']}
+    four = ['15/52', '19/56', '19/52', '19/44']
+    ok4 = all(P[g]['max_delta'] == 1 and P[g]['check']['ok'] and Fr(P[g]['e2']) != 0 and P[g]['panels'][-1].get('fans_are_shapes')
+              for g in four)
+    return [(f'Section 7, the five points with steps of size m + 1: {four} non-degenerate (Theorem 4.4\'s check), e_2 = '
+             f'{[P[g]["e2"] for g in four]}, the partition at the gluing root finite with these fans at m = 24 (floating point); 13/32 '
+             f'fails the check (degenerate ends {P["13/32"]["degenerate"]}) and its own fans are not the partition in any of m = 6, 10, 16, 24; '
+             'control 3/40 at m = 16 (paper: "of which four lift", Table 2 L+ ⊕ D+)',
+             ok4 and not P['13/32']['check']['ok'] and not any(p.get('fans_are_shapes') for p in P['13/32']['panels'])
+             and d['control']['panels'][2].get('fans_are_shapes'))]
+
+
+def chk_h5(out):
+    blocks = {}
+    for line in out.split('\n'):
+        if line.startswith('====='):
+            cur = line.split()[1]; blocks[cur] = []
+        elif line.strip().startswith('pair'):
+            blocks[cur].append(line.strip())
+    def find(G, A, O):
+        return next((l for l in blocks.get(G, []) if l.startswith(f'pair {A} {O} ')), '')
+    l13 = find('13/32', 'A t30>-1', 'O p9')
+    l3, l1 = find('3/16', 'A t10>-1', 'O p1'), find('1/16', 'A t14>-1', 'O p2')
+    return [(f'Section 7: at 13/32 the gluing end 1/8 has an A-graze and two O-grazes tight (A t30, O p9, O p22); with the (H3) pair '
+             f'(t30, p9): {l13.split("|")[0].strip()}, third constraint O p22 alpha^2-coefficient -19769/10240 < 0, so (H5) fails (paper: -19769/10240)',
+             "gamma' 80" in l13 and "'O p22': ('0', '-19769/10240')" in l13),
+            ("control (Appendix A, same instrument): 3/16 pair (t10, p1) gamma' 24, third constraint A t4 at 73/256 = 2 * 73/512 in the "
+             "cleared form (an A-graze is cleared by 2 cos psi); 1/16 pair (t14, p2) gamma' 40, A t4 at 23/256 = 2 * 23/512 (paper: 73/512, 23/512)",
+             "gamma' 24" in l3 and "'A t4>-1': ('0', '73/256')" in l3 and "gamma' 40" in l1 and "'A t4>-1': ('0', '23/256')" in l1)]
+
+
+TABLE_Q60 = {'1/60': (10, 'L', '0.0112', '4.10'), '7/24': (14, 'L', '0.1234', '5.2'), '1/40': (8, 'L', '0.01688', '4.10'),
+             '13/44': (34, 'L', '0.1346', '5.2'), '1/24': (6, 'L', '0.02836', '4.10'), '19/56': (16, 'L+', '0.004907', ''),
+             '1/16': (14, 'L5', '0.03467', ''), '19/52': (30, 'L+', '-0.08387', ''), '3/40': (38, 'F', '---', ''),
+             '3/8': (6, 'L', '0.3516', '5.3'), '1/12': (4, 'L', '0.05787', '4.10'), '17/44': (26, 'L', '0.327', '5.2'),
+             '3/32': (18, 'L', '0.07077', '5.2'), '13/32': (34, 'D+', '---', ''), '5/52': (38, 'L', '0.07892', '5.2'),
+             '5/12': (10, 'L', '0.5131', '5.3'), '9/52': (34, 'G', '---', ''), '19/44': (30, 'L+', '0.2073', ''),
+             '7/40': (26, 'G', '---', ''), '7/16': (14, 'L', '0.6768', '5.3'), '5/28': (18, 'G', '---', ''),
+             '9/20': (18, 'L', '0.8415', '5.3'), '3/16': (10, 'L5', '-0.1768', ''), '11/24': (22, 'L', '1.007', '5.3'),
+             '5/24': (6, 'L', '-0.04832', ''), '13/28': (26, 'L', '1.173', '5.3'), '11/52': (74, 'G', '---', ''),
+             '15/32': (30, 'L', '1.339', '5.3'), '13/60': (16, 'L', '0.01082', ''), '17/36': (34, 'L', '1.505', '5.3'),
+             '7/32': (26, 'F', '---', ''), '19/40': (38, 'L', '1.671', '5.3'), '9/40': (62, 'G', '---', ''),
+             '21/44': (42, 'L', '1.837', '5.3'), '1/4': (2, 'L', '0.1875', '4.10'), '23/48': (46, 'L', '2.003', '5.3'),
+             '15/56': (30, 'L', '0.002665', '5.2'), '25/52': (50, 'L', '2.17', '5.3'), '11/40': (22, 'L', '0.05481', '5.2'),
+             '27/56': (54, 'L', '2.336', '5.3'), '15/52': (30, 'L+', '0.09605', ''), '29/60': (58, 'L', '2.503', '5.3')}   # Table 2, as printed
+
+
+def chk_table(out):
+    import re
+    got = {}
+    for line in open(os.path.join(D, 'tab_q60.tex')):
+        if not line.startswith('$\\frac'):
+            continue
+        c = [x.strip() for x in line.strip().rstrip('\\').split('&')]
+        for i in (0, 5):
+            if c[i]:
+                g = re.match(r'\$\\frac\{(\d+)\}\{(\d+)\}\$', c[i])
+                got[f'{g[1]}/{g[2]}'] = (int(c[i + 1]), c[i + 2].replace('$^+$', '+'), c[i + 3].strip('$'), c[i + 4])
+    st = Counter(v[1] for v in got.values())
+    cen = {r['G']: r for r in load('limit_census_Q60.json')}
+    over = {r['G']: r for r in load('overstep_lift.json')['points']}
+    hits = {g: max(r['hits']) for g, r in cen.items()} | {g: max(r['hits']) for g, r in over.items()}
+    E = _e2_exact()
+    e2bad = [g for g, v in got.items() if v[1].startswith('L') and f'{float(E[g]):.4g}' != v[2]]
+    nd = [g for g, v in got.items() if v[1].startswith('L')]
+    by = Counter(v[3] for g, v in got.items() if v[1].startswith('L'))
+    other = sorted((g for g in nd if not got[g][3]), key=Fr)
+    deg = sorted((g for g, v in got.items() if not v[1].startswith('L')), key=Fr)
+    return [(f'Table 2: the generated data/tab_q60.tex equals the printed table, row for row ({len(got)} rows): {got == TABLE_Q60}',
+             got == TABLE_Q60),
+            (f'Table 2 from the records: {len(cen)} in range (limit_census.py) + {len(over)} with steps m + 1 (overstep_lift.py) = '
+             f'{len(got)}; ell_max equal to the records\' largest hit counts at {sum(hits[g] == got[g][0] for g in got)}/{len(got)}; e_2 '
+             f'(4 significant figures) equal to the exact values of e2_census.py / lift_check.py / overstep_lift.py at all non-degenerate '
+             f'rows, mismatches {e2bad}', len(cen) == 37 and len(over) == 5 and len(got) == 42 and set(got) == set(hits)
+             and all(hits[g] == got[g][0] for g in got) and not e2bad),
+            (f'Section 7: status counts {dict(st)}; {len(nd)} non-degenerate, of them {by["4.10"]} corners, {by["5.3"]} (ST) points, '
+             f'{by["5.2"]} other class points = {by["4.10"] + by["5.3"] + by["5.2"]} proved; the other {len(other)}: {other}; {len(deg)} '
+             f'degenerate, all below 1/4 except {[g for g in deg if Fr(g) >= Fr(1, 4)]} (paper: 42 = 37 + 5; 34; 26 = 5 + 14 + 7; 1/16, '
+             '3/16, 5/24, 13/60 and the four with steps m + 1; eight degenerate, all below 1/4 except 13/32)',
+             st == Counter({'L': 28, 'L5': 2, 'L+': 4, 'F': 2, 'G': 5, 'D+': 1}) and len(nd) == 34
+             and (by['4.10'], by['5.3'], by['5.2']) == (5, 14, 7)
+             and other == sorted(['1/16', '3/16', '5/24', '13/60', '15/52', '19/56', '19/52', '19/44'], key=Fr)
+             and len(deg) == 8 and [g for g in deg if Fr(g) >= Fr(1, 4)] == ['13/32'])]
+
+
+FL_PRINTED = {2: ['1/4'], 4: ['1/12'], 6: ['1/24', '5/24', '3/8'], 8: ['1/40'], 10: ['1/60', '5/64', '3/16', '5/12'],
+              12: ['1/84', '13/64'], 14: ['1/112', '1/16', '17/72', '7/24', '7/16'], 16: ['1/144', '5/128', '13/60', '19/56'],
+              18: ['1/180', '3/32', '5/28', '27/76', '9/20'], 20: ['1/220', '25/108']}      # Section 6: F_L = F_{L-2} plus these
+
+
+def chk_FL(out):
+    d = load('FL_list.json')
+    FL = {int(L): set(v) for L, v in d['FL'].items()}
+    want, acc = {}, set()
+    for L in range(1, 21):
+        acc |= set(FL_PRINTED.get(L, [])); want[L] = set(acc)
+    rows = {r['G']: r for r in d['rows']}
+    E = _e2_exact()
+    for g, r in rows.items():
+        if r.get('e2') not in (None, 'None'):
+            E.setdefault(g, Fr(r['e2']))
+    deg = sorted(g for g, r in rows.items() if r['class'] == 'degenerate')
+    nd_bad = [g for g in rows if g not in deg and not (g in E and E[g] != 0)]
+    cen = {r['G'] for r in load('limit_census_Q60.json')}
+    over = {r['G']: r for r in load('overstep_lift.json')['points']}
+    md = {g: (over[g]['max_delta'] if g in over else (0 if g in cen else r.get('max_delta'))) for g, r in rows.items()}
+    plus = sorted((g for g, v in md.items() if v == 1), key=Fr)
+    corners = all(rows[str(Fr(1, 2 * J * (J + 1)))]['maxhits'] == 2 * J for J in range(1, 11))
+    st = all(rows[str(Fr(1, 2) - Fr(1, 4 * j))]['maxhits'] == 4 * j - 2 for j in range(2, 6))
+    return [(f'Section 6: F_L for L <= 20 from the exact atlas (tg_atlas, {d["n_closed"]} closed cells, {d["n_vertex_e"]} vertex '
+             f'abscissae; every cell has an even number of hits: {d["all_ell_even"]}): equal to the printed lists at every L: '
+             f'{all(FL[L] == want[L] for L in range(1, 21))}; |F_20| = {len(FL[20])}',
+             all(FL[L] == want[L] for L in range(1, 21)) and d['all_ell_even']),
+            (f'controls: every in-range q <= 60 point and over-step point with at most 20 hits found with its hit count, none above 1/2, '
+             f'4 | q throughout: {d["controls"]}', not any(d['controls'].values())),
+            (f'the corners 1/(2J(J+1)) enter at L = 2J (J <= 10): {corners}; the (ST) limits 1/2 - 1/(4j) at L = 4j - 2 (j <= 5): {st}',
+             corners and st),
+            (f'every point of F_20 except {deg} (cells with {rows["5/28"]["hits"]} hits) non-degenerate with e_2 != 0 (exceptions {nd_bad}); '
+             f'steps of size m + 1 at {plus}; so A_L = F_L for L <= 17 and the gap first at L = 18; F_8 = {sorted(FL[8], key=Fr)}, all six '
+             'non-degenerate (paper: all but 5/28 (2, 14, 18 hits); 13/64, 19/56, 27/76; L <= 17; the four-beam family at a point of F_8)',
+             deg == ['5/28'] and sorted(rows['5/28']['hits']) == [2, 14, 18] and not nd_bad and plus == ['13/64', '19/56', '27/76']
+             and len(FL[8]) == 6 and '1/4' in FL[8] and all(g not in deg for g in FL[8]))]
+
+
+def chk_gap(out):
+    d = load('gap_5_28.json')
+    A = d['A']
+    rows = A['rows']
+    lim = A['m2gap_limit_float']
+    last = rows[-1]
+    return [(f'Remark 7.1: at 5/28 the first-order gap {A["first_order_gap"]} alpha^2, least at (e - e*)/alpha^2 = {A["e2"]} (paper: '
+             '6705/5488, -29325/76832)', A['first_order_gap'] == '6705/5488' and A['e2'] == '-29325/76832'),
+            (f'the exact gap at the best angle, m = {rows[0]["m"]}..{last["m"]} ({len(rows)} panels): m^2 * gap from {rows[0]["m2gap"]:.3f} '
+             f'to {last["m2gap"]:.3f}, decreasing to the first-order limit 6705 pi^2/21952 = {lim:.4f} (paper: computed for m <= 40, agrees)',
+             last['m'] == 40 and all(a['m2gap'] > b['m2gap'] > lim for a, b in zip(rows, rows[1:])) and abs(last['m2gap'] - lim) / lim < 0.03),
+            (f'the beams next to the middle cell: the limit itinerary from hit 13 (step {d["C"]["step13"]}) never closes (closes_at '
+             f'{d["C"]["closes_at"]}; period {d["Cprime"]["period"]} from hit {d["Cprime"]["from_hit"]}, translation {d["Cprime"]["translation"]}) '
+             '(paper: "a limit itinerary that never closes")', d['C']['closes_at'] is None and d['Cprime']['period'] == 4)]
+
+
+def chk_strip(name, n_want):
+    KEYS = ['nf_finite', 'chain_ok', 'pb_match', 'inv', 'finite', 'L_ok', 'glue_is_lowest_climb', 'pair_ok', 'gprime_ok', 'in_range',
+            'word_ok', 'ell_ok', 'bounds_ok', 'tight_iff_X1', 'e2_nonzero', 'cong_2q', 'cong_q', 'q_ndiv', 'P_ok']
+
+    def f(out):
+        d = load(name)
+        R = d['rows']
+        tot = {k: sum(1 for r in R if r.get(k) is True) for k in KEYS}
+        neg = [r for r in R if r.get('e2') and Fr(r['e2']) < 0]
+        row = all(r['cf'][0] == 5 and len(r['cf']) == 4 and r['cf'][1] == 1 and r['cf'][3] == 2 for r in neg)
+        sy = [r for r in R if 'e2_sympy_ok' in r]
+        return [(f'Section 7, on the class ({name}): {len(R)} points with q <= {d["Qmax"]}, K = {sorted({r["K"] for r in R})}; all 19 '
+                 f'checks of the proof of Theorem 5.2 at every point: {all(v == len(R) for v in tot.values())}; kink by exact second '
+                 f'differences (P) at {tot["P_ok"]}/{len(R)}; e_2 closed form = sympy second_order at {sum(r["e2_sympy_ok"] for r in sy)}/{len(sy)} (q <= 110)',
+                 len(R) == n_want and all(v == len(R) for v in tot.values()) and all(r['e2_sympy_ok'] for r in sy)),
+                (f'e_2 negative at {len(neg)}, all on the row xi = [5; 1, a, 2], a = {sorted(r["cf"][2] for r in neg)} (paper: 307 points, '
+                 'q <= 1200, 0 <= K <= 5; negative at 13, all on [5; 1, a, 2] with a large)', len(neg) == 13 and row),
+                (f'controls: (c1) upper-strip points of scale 1 pass Theorem 4.4\'s check at {sum(x["L_ok"] for x in d["control_c1"])}/'
+                 f'{len(d["control_c1"])}; (c2) the congruence without the prefix term at {sum(1 for r in R if r.get("ctrl_noprefix"))}/{len(R)}; '
+                 f'(c3) the reduced wrap count at {sum(1 for r in R if r.get("ell_reduced_ctrl"))}/{len(R)}',
+                 0 < sum(x['L_ok'] for x in d['control_c1']) < len(d['control_c1'])
+                 and not any(r.get('ctrl_noprefix') or r.get('ell_reduced_ctrl') for r in R))]
+    return f
+
+
+def chk_km1(out):
+    R = load('strip_lift_km1.json')
+    e2 = {r['G']: r.get('e2') for r in R}
+    keys = ['nf_finite', 'chain_ok', 'finite', 'L_ok', 'glue_is_lowest_climb', 'gprime_ok', 'in_range', 'word_ok', 'ell_ok', 'e2_nonzero', 'P_ok']
+    return [(f'Section 7, on the class at K = -1 (strip_lift_km1.json): {len(R)} points with q <= 300; kink by exact second differences '
+             f'(P) at {sum(1 for r in R if r.get("P_ok"))}/{len(R)}, e_2 != 0 at {sum(1 for r in R if r.get("e2_nonzero"))}/{len(R)}; '
+             f'together with the 307 of K = 0..5: {len(R) + 307} points (paper: "several hundred points of the class with -1 <= K <= 5"); '
+             f'q_ndiv at {sum(1 for r in R if r.get("q_ndiv"))}/{len(R)} and pair_ok (the K >= 0 form of the pair) at '
+             f'{sum(1 for r in R if r.get("pair_ok"))}/{len(R)}, as in the research record',
+             len(R) == 190 and all(all(r.get(k) for k in keys) for r in R)),
+            (f'Section 5: e_2 = {e2.get("3/8")} at theta* = 1/2 (G* = 3/8) and {e2.get("19/72")} at theta* = 17/18 = [0; 1, 17] (G* = 19/72) '
+             '(paper: 45/128, -12473/279936)', e2.get('3/8') == '45/128' and e2.get('19/72') == '-12473/279936')]
+
+
+def _last_dict(out):
+    import ast
+    line = [l for l in out.split('\n') if l.startswith('{') or l.startswith('[(')][-1]
+    return ast.literal_eval(line.replace('np.float64(', '(')) if 'np.float64' in line else ast.literal_eval(line)
+
+
+def chk_fig_dictionary(out):
+    d = _last_dict(out)
+    return [(f'Figure 2: Theorem A(ST) j = 2 at m = 4, launch s = 0.3: step offsets {d["delta"]} (steps m, m-1, m-2, m-2, m-1, m), '
+             f'closing at hit {len(d["delta"])}; levels {d["mus"]} (paper: steps m, m - 1, m - 2, m - 2, m - 1, m; hit 6 perpendicular; fold at step 5)',
+             d['delta'] == [0, -1, -2, -2, -1, 0])]
+
+
+def chk_fig_kink(out):
+    d = _last_dict(out)
+    return [(f'Figure 3: (a) at e* = 9/46 {d["cells_at_estar"]} cells, lower ends {d["cell_lows"]} (the second at 9/23 = 0.391); (b) 5/28, '
+             f'm = 12: least gap {d["min_gap_m12"]:.4f} (gap_5_28.py at its best angle: {d["s1104_min_gap_m12"]:.4f}) (paper: six cells, '
+             'the gluing cell from 9/23; least gap about 0.023)',
+             d['cells_at_estar'] == 6 and d['cell_lows'][1] == round(9 / 23, 3) and round(d['min_gap_m12'], 3) == 0.023)]
+
+
+def chk_fig_fourbeam(out):
+    rows = _last_dict(out)
+    big = [r for r in rows if r[0] >= 10]
+    return [(f'Figure 5: (m, alpha/pi, G, lower-fan width b, b m^2, (G - 1/4) m^2) = {rows}; for m >= 10 b m^2 within 0.01 of 0.81 and '
+             '(G - 1/4) m^2 = 0.43 to two decimals (paper: width about 0.81/m^2; (G(m) - 1/4) m^2 about 0.43)',
+             all(abs(r[4] - 0.81) < 0.01 and round(r[5], 2) == 0.43 for r in big))]
+
+
+def chk_fig_paramline(out):
+    d = _last_dict(out)
+    return [(f'Figure 6: {d["class_points"]} class points with q <= 120 (all on bottom strips, asserted), the {d["census"]} in-range census '
+             f'points, {d["lifts"]} of them non-degenerate (fig_paramline.py asserts 30 + 2 F + 5 G)',
+             d['census'] == 37 and d['lifts'] == 30)]
 
 
 def chk_lines(out):
@@ -287,14 +542,29 @@ def steps(full, sweep):
          ('lift_twelve.py', [], 'ALL OK', chk_lines),
          ('limit_census.py', ['60'], 'data/limit_census_Q60.json', None),
          ('limit_points.py', [], 'ALL OK', chk_lines),
-         ('lift_threshold.py', [], 'CONTROL ST2 (paper A: every m >= 3): PASS',
-          chk_thresholds('lift_threshold.json', 'lift_threshold_census.json')),
-         ('threshold_predict.py', [], 'match', chk_predict('threshold_predict.json'))]
+         ('e2_census.py', [], "'strict_nondeg': 28", chk_e2census),
+         ('overstep_lift.py', [], 'wrote data/overstep_lift.json', chk_overstep),
+         ('h5_check.py', [], '===== 13/32', chk_h5),
+         ('table_q60.py', [], 'tab_q60.tex', chk_table),
+         ('FL_list.py', ['20'], "'LMAX': 20", chk_FL),
+         ('gap_5_28.py', [], 'wrote data/gap_5_28.json', chk_gap)]
+    if full:
+        C.append(('strip_lift.py', ['1200'], 'wrote data/strip_lift.json', chk_strip('strip_lift.json', 307)))
+    else:
+        C.append(('data/strip_lift_record.json (the research record of strip_lift.py 1200; --full recomputes it)', None, None, chk_strip('strip_lift_record.json', 307)))
+    C += [('strip_lift_km1.py', [], 'secs', chk_km1),
+          ('lift_threshold.py', [], 'CONTROL ST2 (paper A: every m >= 3): PASS',
+           chk_thresholds('lift_threshold.json', 'lift_threshold_census.json')),
+          ('threshold_predict.py', [], 'match', chk_predict('threshold_predict.json'))]
     if full:
         C.append(('effective_M.py', [], 'sound 59 / 59 ; bound respected 59 / 59 ; e2 matches 10 of 10', chk_effective('effective_M.json')))
     else:
         C.append(('effective_M_sample.py', [], 'ALL OK', chk_effective('effective_M_record.json')))
-    C.append(('figures.py', [], 'ALL OK', None))
+    C += [('figures.py', [], 'ALL OK', None),
+          ('fig_dictionary.py', [], "'max_dev'", chk_fig_dictionary),
+          ('fig_kink.py', [], "'cells_at_estar'", chk_fig_kink),
+          ('fig_fourbeam.py', [], '[(3,', chk_fig_fourbeam),
+          ('fig_paramline.py', [], "'out': 'figs/fig_paramline.pdf'", chk_fig_paramline)]
     return N + C
 
 
@@ -307,6 +577,13 @@ def main():
             print(f'##### {st[0][2:]}', flush=True)
             continue
         script, args, verdict, post = st[:4]
+        if args is None:                                  # a record-only check: no script is run
+            print(f'=== {script}', flush=True)
+            for label, c in post(''):
+                print(f'  [{"ok" if c else "FAIL"}] {label}', flush=True)
+                if not c:
+                    bad.append(label)
+            continue
         env = dict(os.environ, **st[4]) if len(st) > 4 else None
         name = ' '.join([script] + args)
         print(f'=== {name}', flush=True)
