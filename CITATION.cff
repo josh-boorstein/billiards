@@ -8,7 +8,7 @@ abstract: >-
   periodic orbits in mirror directions of right triangles; Singular perpendicular orbits
   and complete periodicity in rational triangles; Complete periodicity of perpendicular
   billiards in rational triangles of prime denominator; Non-periodic perpendicular billiards in
-  rational polygons of every odd denominator N ≥ 15; Irrational right triangles with finitely many perpendicular beams; Finite perpendicular-beam partitions in large panels and the finite points of the limit map; Infinitely many perpendicular beams in right triangles at all but countably many irrational angles; and the three papers The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points; II: rooms and the Aaronson-Keane walk; III: one continued-fraction rule for the staying finite points on the bottom strip of every scale. A small core library (lib/) and one
+  rational polygons of every odd denominator N ≥ 15; Irrational right triangles with finitely many perpendicular beams; Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams; Infinitely many perpendicular beams in right triangles at all but countably many irrational angles; and the three papers The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points; II: rooms and the Aaronson-Keane walk; III: one continued-fraction rule for the staying finite points on the bottom strip of every scale. A small core library (lib/) and one
   directory per paper (two papers share irrational_beams/, three share tg_limit_map/) holding one script per statement; MANIFEST.md maps each script to the
   statement it supports.
 authors:
