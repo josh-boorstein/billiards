@@ -200,9 +200,10 @@ of `Π_N`, the kite census, the fold obstruction) are in releases v1.3–v1.6; t
 ## The irrational-angle papers (`irrational_beams/`)
 
 Up to release v1.7 this directory served one paper, *Finite perpendicular-beam partitions at irrational angles*. That paper is now
-two, which share the directory: the **Theorem A note** and the **correspondence paper** (in preparation); one table per paper below.
+two, which share the directory: the **Theorem A note** and the **correspondence paper** (hexagon:2612.01796); since v1.11 a third paper
+of the series, the **gluing note** (in preparation), shares it too, with its own runner `run_glue.py`. One table per paper below.
 The scripts are the research keepers, copied (README), except the ones marked *new*; `run_all.py` runs them in order and checks each
-record against the papers' figures. Both papers' theorems are proved by hand; the scripts marked *check* verify steps of hand proofs
+record against the papers' figures. The Theorem A note's and the correspondence paper's theorems are proved by hand (the gluing note's: all but one symbolic simplification, Corollary 5.2); the scripts marked *check* verify steps of hand proofs
 and are not part of them. Statement numbers are those of the versions current at v1.10 (the Theorem A note's are unchanged since
 v1.8). Releases v1.6 and v1.7 cite the earlier paper's numbering (releases up to v1.5 an earlier version still, in which the census
 was §5): its Lemma 4.1, Proposition 4.3 and the census §9 are the note's Lemma 4.2, Proposition 4.6 and §5; its Theorem 6.2,
@@ -213,6 +214,7 @@ perpendicular-beam partitions in large panels and the finite points of the limit
 uses them: `firr_J_even.py`, `firr_J_odd.py` (the computer-assisted proof of the former Lemma 4.1; Lemma 4.2 is now proved by hand)
 and `st_count.py` (checks of the former proof of Theorem A(ST), replaced by the unimodality proof of Lemma 4.4); they remain in
 releases up to v1.7. **Removed in v1.10:** nothing (every script is in the import closure of the scripts `run_all.py` runs).
+**Removed in v1.11:** nothing (every script is in the import closure of the scripts `run_all.py` and `run_glue.py` run).
 
 ### The Theorem A note
 
@@ -250,7 +252,7 @@ counts sign changes on a grid. Not scripted here: Remark 4.3's numerics (`Ψ` ta
 for even `J` a zero less than `9%` above `π/(2m(J + 1))`) — no research keeper checks them; and the formal limit `B → 3/(ℓ + 1)`
 of Open problem 4.
 
-### The correspondence paper (in preparation)
+### The correspondence paper (hexagon:2612.01796)
 
 *Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams* (title since
 v1.10; the working title was *Finite perpendicular-beam partitions in large panels and the finite points of the limit map*). Its
@@ -291,6 +293,40 @@ the four census families of §7 and the points `7/32`, `3/40` and the five `G` p
 columns of Table 2 are the research verdicts, [NCYL-752], [NCYL-779]), and the measured `(G − G*)m²` values §7 compares `κ` with;
 Open problem 2's `250` fans. The `%` comments' checks of Lemmas 2.2 and 3.5 (random words; `probes/s1113_perp_retrace.py`) print no
 figure in the paper and are not in the deposit.
+
+### The gluing note (in preparation)
+
+*Irrational right triangles with finitely many perpendicular beams: the angle equations of a continued-fraction class are matrix products* (since v1.11). Its theorems are proved by hand;
+the computations (Appendix A, *Computations*) are not part of the proofs, except the symbolic simplification in the proof of
+Corollary 5.2, which `glue_oneblock.py` reproduces. `run_glue.py` (*new*) runs the scripts below in order and checks every printed
+figure, each control of Appendix A firing; `run_all.py` does not run them. Exact (Fractions, sympy) unless marked floating point.
+Statement numbers are those of the note's version current at v1.11.
+
+| Statement | Script | Research name |
+|---|---|---|
+| Lemma 3.3 against a direct simulation of the limit calculus (`169` launches at `7` values of `G`); Lemmas 3.1, 3.4, 3.5 on `400` starts each at two rational `z` (Lemma 3.4: random rational `θ ∈ (0, 1/3)`, both sides of `1/4`, `257` non-rung and `143` rung; the counters print `800`, `514` = `2 × 257`, `800` (start, `z`) pairs); Propositions 3.6 and 3.7 symbolically; controls: the flip with `I₋` in place of `I₊`, the Ralston step without the term `κ′` | `glue_proof.py` | `s1107_glue_proof.py` |
+| Theorem 1, the word (1.5) against the alternating sum of the cells' pairs at every class point of scale `−1` with `Q ≤ 60` (`139` points), exactly at three rational `z`; control: the word without the shift `Z^m`; the roots of (1.6) against the zeros of the gluing gap `γ` at `α = 0.02`, `0.05` (floating point; max difference `3.1·10⁻¹¹`) | `glue_product.py 60` (over `gluing_profile.py`) | `s1106_gluing_product.py` (helper `s1106_gluing_profile.py`) |
+| Theorem 4.2 at every class point of scales `0, 1, 2` with digit sum `≤ 15` (`357` points): the closed form against the direct alternating sum, every `k₁` and the number of cells; `Φ_K` symbolically; the per-cell formula at random launches; controls: without `Φ_K`, without `s_A`; the gluing roots in floating point | `glue_k.py 15` | `s1107_glue_k.py` |
+| Remark 2.4 (the corners `J ≤ 7`: `V_J` in closed form, the identity with Theorem A(F) at random `(α, m)`, 40 digits) and Example 3.9 (the (ST) identity symbolically for every `j`, `m`; at random `(α, m)`, `j ≤ 8`); also the research census of the `154` finite points with `q ≤ 128` (not printed in the note; the run reports it) | `glue_census.py` (input `data/finite_atlas_Q128.json`, over `finite_atlas.py`) | `s1110_glue_census.py` (input `data/s1021_finite_atlas_Q128.json`) |
+| Corollary 5.1 against the itinerary-sum `e₂` of the correspondence paper at every class point of scale `−1` with `Q ≤ 40` (`79`) and of scales `0, 1` with digit sum `≤ 13` (`124`); control: `Λ(x)` replaced by `x³/3`; Remark 3.8 symbolically, with its control | `glue_e2.py` | `s1115_glue_e2.py` |
+| Corollary 5.2 symbolically in `c` and `m₁` (the symbolic simplification of its proof), against the itinerary sum at `16` points; the sign criterion at every `c ≤ 40`, `m₁ < 4c³ + 50`; `f(13) = 702`, `f(17) = −24946`; control: `BX*` frozen at `z = 1`; Remark 6.3 on every word with `n ≤ 2`, `c_{2i−1} ≤ 3`, `m_i ≤ 2` | `glue_oneblock.py` | `s1116_glue_oneblock.py` |
+| Example 1.1 (`V = fZf(0) = (−2z(z + 2), z² + 4z + 1)` at `5/6`, `e → 7/12`) and the sentence after Corollary 5.1 (`Σ v_kl k = V₁(1) = 6`, `e₂ = 1279/10368` at `5/6`; the row `1/j` returns `(4j² − 1)(2j² + 1)/(48j³)`, `j ≤ 8`) | `run_glue.py` (*new*; recomputed in the runner from `glue_product.py`, `glue_e2.py`, `e2_digit_poly.py`) | — |
+| Remark 6.1 (the group): `B⁻¹Z` parabolic, the Möbius actions and fixed points of `B` and `Z`, exact; the triangle `(0, p, 1)` with angles `(α, α, 0)` (floating point); control: a rotation about the wrong centre is not parabolic | `glue_bz_geometry.py` | `s1107_bz_geometry.py` |
+| Figure 1 (`fig_tiling.pdf` in the note; `figs/glue_tiling.pdf`) — Lemma 2.3 at `ϑ* = 1/4`, `G* = 7/16`, at `e*` and `e* + 0.004`; asserted: the ends meet at `e*`, the drawn gap is `\|T\|` from the word | `glue_fig_tiling.py` | `s1115_fig_tiling.py` |
+| Figure 2 (TikZ, no code) | — | — |
+| Figure 3 (`fig_copy.pdf` in the note; `figs/glue_copy.pdf`) — `ϑ* = 13/16`, the rung and the copy of the leg of `ϑ″ = 1/3` under `s = ζs″`, `ζ = 3/16`, pairs times `BZ`; control: without `Z^{m₁}` | `glue_fig_copy.py` | `s1116_fig_block.py` |
+
+Helpers (new in v1.11): `e2_digit_poly.py` (`s1106_e2_digit_poly.py`: `G_of`, and `e2_at`, the itinerary-sum `e₂` over
+`strip_lift.e2_closed`), `gluing_profile.py` (`s1106_gluing_profile.py`: the gluing cell's word and the gap `γ`), `tower_lift.py`
+(`s984_tower_lift.py`: `in_class`, `from_cf`), `selfsim_towers.py` (`s980_selfsim_towers.py`: `cf`) and `finite_atlas.py`
+(`s1021_finite_atlas.py`: `cells_at`) — the last two are also in `tg_limit_map/`, copied because a script cannot import across
+directories. Shared with the correspondence paper: `lift_check.py`, `lift_shapes.py`, `limit_census.py`, `strip_lift.py`,
+`panels.py`, `below_sixth.py`, `two_room.py` (unchanged).
+
+⚠ **Scope.** The floating-point root comparisons (Theorem 1, Theorem 4.2) agree to `3.1·10⁻¹¹`, resp. `9.5·10⁻¹⁴`,
+within the note's "within `4·10⁻¹¹`", which the check enforces. `glue_census.py`'s parts (A), (C), (D) (door rows, the
+room-1 closed forms, the over-step points) are research checks the note does not print; the run reports them and checks only
+part (A)'s class-point count.
 
 ## The beam note (`beam_note/`)
 

@@ -1,6 +1,6 @@
 # Billiards in triangles and polygons — code deposit
 
-Exact-arithmetic code supporting thirteen papers — three on rational right triangles, four on right
+Exact-arithmetic code supporting fourteen papers — three on rational right triangles, five on right
 triangles whose angle is an irrational multiple of `π`, three on the limit map of perpendicular beams in right triangles, two on
 rational triangles in general and one on rational polygons:
 
@@ -18,17 +18,18 @@ rational triangles in general and one on rational polygons:
   `lib/` + `triangles/` (Hexagon, hexagon:2611.00726)
 - **Non-periodic perpendicular billiards in rational polygons of every odd denominator N ≥ 15** — `odd_polygons/` (Hexagon, hexagon:2612.00852)
 - **Irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (Hexagon, hexagon:2612.00961)
-- **Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (in preparation)
+- **Non-degenerate finite points of a limit map lift to irrational right triangles with finitely many perpendicular beams** — `irrational_beams/` (Hexagon, hexagon:2612.01796)
+- **Irrational right triangles with finitely many perpendicular beams: the angle equations of a continued-fraction class are matrix products** — `irrational_beams/` (in preparation)
 - **Infinitely many perpendicular beams in right triangles at all but countably many irrational angles** — `lib/` + `beam_note/` (Hexagon, hexagon:2612.00369)
-- **The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points** — `tg_limit_map/` (in preparation)
-- **The limit map of perpendicular beams in right triangles II: rooms and the Aaronson–Keane walk** — `tg_limit_map/` (in preparation)
+- **The limit map of perpendicular beams in right triangles I: the integer atlas and the finite points** — `tg_limit_map/` (Hexagon, hexagon:2612.01405)
+- **The limit map of perpendicular beams in right triangles II: rooms and the Aaronson–Keane walk** — `tg_limit_map/` (Hexagon, hexagon:2612.01406)
 - **The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the
-  bottom strip of every scale** — `tg_limit_map/` (in preparation)
+  bottom strip of every scale** — `tg_limit_map/` (Hexagon, hexagon:2612.01407)
 
 `MANIFEST.md` maps each script to the statement it supports.
 
-The repository is a small core library (`lib/`) and one directory per paper (the Theorem A note
-and the correspondence paper share `irrational_beams/`, the three limit-map papers `tg_limit_map/`) holding one script per
+The repository is a small core library (`lib/`) and one directory per paper (the Theorem A note,
+the correspondence paper and the gluing note share `irrational_beams/`, the three limit-map papers `tg_limit_map/`) holding one script per
 statement, each named for what it checks.
 
 ```sh
@@ -272,12 +273,14 @@ kite census, the fold obstruction) are in releases v1.3–v1.6; that material is
 .venv/bin/python irrational_beams/run_all.py           # samples of the long computations (see below; about 50 minutes)
 .venv/bin/python irrational_beams/run_all.py --full    # every census point, every one-gluing point and every M_eff point recomputed, and strip_lift.py 1200 (about nine hours)
 .venv/bin/python irrational_beams/run_all.py --sweep   # the searches re-run first: the census sweep (about an hour), the second search (hours), the unit census (ten minutes)
+.venv/bin/python irrational_beams/run_glue.py          # the gluing note, everything recomputed (about ten minutes, one core)
 ```
 
-The directory serves two papers. Up to release v1.7 it served one, *Finite perpendicular-beam partitions at irrational angles*;
+The directory serves three papers (the third, the gluing note, since v1.11: see the paragraph *The gluing note* below; `run_all.py`
+serves the first two, `run_glue.py` the third). Up to release v1.7 it served one, *Finite perpendicular-beam partitions at irrational angles*;
 that paper is now the **Theorem A note** (*Irrational right triangles with finitely many perpendicular beams*: Theorems A and B,
 the families, the census, open problems) and the **correspondence paper** (*Non-degenerate finite points of a limit map lift to
-irrational right triangles with finitely many perpendicular beams*, in preparation; working title up to v1.9 *Finite
+irrational right triangles with finitely many perpendicular beams*, Hexagon, hexagon:2612.01796; working title up to v1.9 *Finite
 perpendicular-beam partitions in large panels and the finite points of the limit map*: the lift of finite points of the limit map,
 the effective thresholds, the converse, and what was measured near finite points).
 `MANIFEST.md` has one table per paper; releases up to v1.7 cite the numbering of the earlier paper. Both papers' theorems are
@@ -374,6 +377,21 @@ gap for `m ≤ 40` (Remark 7.1). `strip_lift.py 1200` checks every step of the p
 
 **Timings** (default run, `nice`, two cores; v1.8 run 43 min 44 s, and `unit_certify.py` 12 s; the steps added in v1.10, each run through `run_all.py`'s loop on its own, about 7.5 minutes together): `st_unimodal.py` 455 s, `census_exact.py sample` 611 s, `op_checks.py A 12` 536 s, `second_search.py` 402 s, `one_gluing.py census 0 20` 146 s, `gluing_check.py` 179 s, `e2_census.py` 150 s, `overstep_lift.py` 106 s, `strip_lift_km1.py` 71 s, `limit_points.py` 69 s, `gap_5_28.py` 54 s, `effective_M_sample.py` 49 s, `FL_list.py 20` 38 s, `wf_L.py` 37 s, `firr_hand.py` 33 s, `lift_check.py` 30 s, `limit_census.py 60` 27 s, `lift_threshold.py` 21 s, `threshold_predict.py` 13 s, every other step under 10 s. `--full` adds `census_exact.py all` (about 3.5 hours on two cores), `one_gluing.py census` and `named` (about four hours and twenty minutes on one core, the research runs' time), `effective_M.py` (about 40 minutes) and `strip_lift.py 1200` (356 s on one core in the v1.10 test, which reproduced the research record row for row); `--sweep` adds the census sweep (about an hour), the second search (`coincidence_census.py 20 2`, `census_ext.py 20 2`, `exact_partition.py census`: hours; not timed for v1.8) and `unit_census.py 3 6 2` (620 s on one core in the v1.8 test, which reproduced the record row for row).
 
+**The gluing note** (*Irrational right triangles with finitely many perpendicular beams: the angle equations of a continued-fraction class are matrix products*, in preparation; since v1.11). Its proofs are by hand except one symbolic simplification (Corollary 5.2); its Appendix A, *Computations*,
+lists the checks, and `run_glue.py` runs them in that order, nothing sampled, and compares every printed figure (exact unless the
+note says floating point; each control the appendix names must fire): `glue_proof.py` (Lemmas 3.1, 3.3–3.5 against direct
+computation, Propositions 3.6, 3.7 symbolically), `glue_product.py 60` (Theorem 1's word at the `139` class points of scale `−1`
+with `Q ≤ 60`, and the roots of (1.6) against the gluing gap in floating point), `glue_k.py 15` (Theorem 4.2 at `357` class points
+of scales `0, 1, 2`), `glue_census.py` (Remark 2.4 at the corners, Example 3.9 symbolically; it also runs the research census of
+the `154` finite points with `q ≤ 128`, which the note does not print), `glue_e2.py` (Corollary 5.1 at `203` points, Remark 3.8),
+`glue_oneblock.py` (Corollary 5.2: the one symbolic simplification a proof of the note uses, the sign criterion, Remark 6.3),
+`glue_bz_geometry.py` (Remark 6.1), and Figures 1 and 3 (`glue_fig_tiling.py`, `glue_fig_copy.py` → `figs/glue_tiling.pdf`,
+`figs/glue_copy.pdf`; Figure 2 is TikZ). Example 1.1 and the `e₂` values after Corollary 5.1 are recomputed in the runner. The
+scripts are the research keepers, copied as above (names: `glue_` and the research name without its `sNNN_` prefix; research names
+in `MANIFEST.md`), with five new helpers (`e2_digit_poly.py`, `gluing_profile.py`, `tower_lift.py`, and `selfsim_towers.py`,
+`finite_atlas.py`, which are also in `tg_limit_map/`); `run_glue.py` is new. Timings (v1.11 run, `nice`, one core; 565 s in all): `glue_census.py` 271 s, `glue_k.py 15` 171 s, `glue_e2.py` 46 s,
+`glue_oneblock.py` 38 s, `glue_product.py 60` 27 s, `glue_proof.py` 8 s, every other step under 3 s.
+
 ## The beam note: `lib/` and `beam_note/`
 
 ```sh
@@ -447,7 +465,7 @@ mirror_A/     the mirror-direction paper
 polygon/      the polygon note
 triangles/    the prime-denominator paper
 odd_polygons/ the odd-denominator polygon paper
-irrational_beams/ the Theorem A note and the correspondence paper
+irrational_beams/ the Theorem A note, the correspondence paper and the gluing note
 beam_note/    the beam note
 tg_limit_map/ the three limit-map papers (I, II, III)
 MANIFEST.md   script → paper statement
