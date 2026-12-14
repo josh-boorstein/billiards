@@ -296,7 +296,7 @@ figure in the paper and are not in the deposit.
 
 ### The gluing note (in preparation)
 
-*Irrational right triangles with finitely many perpendicular beams: the angle equations of a continued-fraction class are matrix products* (since v1.11). Its theorems are proved by hand;
+*Irrational right triangles with finitely many perpendicular beams: the angle equations of a continued-fraction class are matrix products* (since v1.11). Its Appendix A cites this directory at release v1.11 (doi:10.5281/zenodo.25193866). Its theorems are proved by hand;
 the computations (Appendix A, *Computations*) are not part of the proofs, except the symbolic simplification in the proof of
 Corollary 5.2, which `glue_oneblock.py` reproduces. `run_glue.py` (*new*) runs the scripts below in order and checks every printed
 figure, each control of Appendix A firing; `run_all.py` does not run them. Exact (Fractions, sympy) unless marked floating point.
