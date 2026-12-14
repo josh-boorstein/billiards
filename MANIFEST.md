@@ -201,7 +201,7 @@ of `Π_N`, the kite census, the fold obstruction) are in releases v1.3–v1.6; t
 
 Up to release v1.7 this directory served one paper, *Finite perpendicular-beam partitions at irrational angles*. That paper is now
 two, which share the directory: the **Theorem A note** and the **correspondence paper** (hexagon:2612.01796); since v1.11 a third paper
-of the series, the **gluing note** (in preparation), shares it too, with its own runner `run_glue.py`. One table per paper below.
+of the series, the **gluing note** (hexagon:2612.02045), shares it too, with its own runner `run_glue.py`. One table per paper below.
 The scripts are the research keepers, copied (README), except the ones marked *new*; `run_all.py` runs them in order and checks each
 record against the papers' figures. The Theorem A note's and the correspondence paper's theorems are proved by hand (the gluing note's: all but one symbolic simplification, Corollary 5.2); the scripts marked *check* verify steps of hand proofs
 and are not part of them. Statement numbers are those of the versions current at v1.10 (the Theorem A note's are unchanged since
@@ -294,7 +294,7 @@ columns of Table 2 are the research verdicts, [NCYL-752], [NCYL-779]), and the m
 Open problem 2's `250` fans. The `%` comments' checks of Lemmas 2.2 and 3.5 (random words; `probes/s1113_perp_retrace.py`) print no
 figure in the paper and are not in the deposit.
 
-### The gluing note (in preparation)
+### The gluing note (hexagon:2612.02045)
 
 *Irrational right triangles with finitely many perpendicular beams: the angle equations of a continued-fraction class are matrix products* (since v1.11). Its Appendix A cites this directory at release v1.11 (doi:10.5281/zenodo.25193866). Its theorems are proved by hand;
 the computations (Appendix A, *Computations*) are not part of the proofs, except the symbolic simplification in the proof of
