@@ -401,7 +401,7 @@ grouped by paper, and checks each record against the paper's figures; IV's scrip
 
 ### IV: the staying cells, generated and counted by one Farey tree (since v1.12)
 
-IV's proofs use no computation. `run_tree.py` (*new*) runs the nine scripts below and checks each output against the paper; `run_all.py`
+IV's proofs use no computation. Its Section 1 cites this directory at release v1.12 (doi:10.5281/zenodo.25568344). `run_tree.py` (*new*) runs the nine scripts below and checks each output against the paper; `run_all.py`
 does not run them. Exact (Fractions) unless marked floating point. Statement numbers are those of IV's version current at v1.12.
 
 | Statement | Script | Research name |
