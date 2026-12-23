@@ -26,7 +26,7 @@ rational triangles in general and one on rational polygons:
 - **The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the
   bottom strip of every scale** — `tg_limit_map/` (Hexagon, hexagon:2612.01407)
 - **The limit map of perpendicular beams in right triangles IV: the staying cells, generated and counted by one Farey tree** —
-  `tg_limit_map/` (in preparation)
+  `tg_limit_map/` (Hexagon, hexagon:2612.06574)
 
 `MANIFEST.md` maps each script to the statement it supports.
 

@@ -350,7 +350,7 @@ observations in the note and are not in this directory.
 Four papers share this directory (and its census and engines): **I** *The limit map of perpendicular beams in right triangles I:
 the integer atlas and the finite points*, **II** *… II: rooms and the Aaronson–Keane walk*, **III** *… III: one continued-fraction
 rule for the staying finite points on the bottom strip of every scale* (I–III: hexagon:2612.01405, 2612.01406, 2612.01407) and, since
-v1.12, **IV** *… IV: the staying cells, generated and counted by one Farey tree* (in preparation). Until v1.8 the directory served the one
+v1.12, **IV** *… IV: the staying cells, generated and counted by one Farey tree* (Hexagon, hexagon:2612.06574). Until v1.8 the directory served the one
 paper they were split from (*… rooms, scales and finite points*); releases ≤ v1.8 cite its numbering. The papers' proofs use no
 computation; this directory draws their figures and reproduces their measurements. Statement numbers are those of the current
 versions. The scripts are the research keepers, copied (README), except the two marked *new*; `run_all.py` runs them in order,
