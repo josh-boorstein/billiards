@@ -347,13 +347,14 @@ observations in the note and are not in this directory.
 
 ## The limit-map papers (`tg_limit_map/`)
 
-Three papers share this directory (and its census and engines): **I** *The limit map of perpendicular beams in right triangles I:
+Four papers share this directory (and its census and engines): **I** *The limit map of perpendicular beams in right triangles I:
 the integer atlas and the finite points*, **II** *… II: rooms and the Aaronson–Keane walk*, **III** *… III: one continued-fraction
-rule for the staying finite points on the bottom strip of every scale* (all in preparation). Until v1.8 the directory served the one
+rule for the staying finite points on the bottom strip of every scale* (I–III: hexagon:2612.01405, 2612.01406, 2612.01407) and, since
+v1.12, **IV** *… IV: the staying cells, generated and counted by one Farey tree* (in preparation). Until v1.8 the directory served the one
 paper they were split from (*… rooms, scales and finite points*); releases ≤ v1.8 cite its numbering. The papers' proofs use no
 computation; this directory draws their figures and reproduces their measurements. Statement numbers are those of the current
 versions. The scripts are the research keepers, copied (README), except the two marked *new*; `run_all.py` runs them in order,
-grouped by paper, and checks each record against the paper's figures.
+grouped by paper, and checks each record against the paper's figures; IV's scripts run from `run_tree.py` (*new*, v1.12).
 
 ### I: the integer atlas and the finite points
 
@@ -398,6 +399,26 @@ grouped by paper, and checks each record against the paper's figures.
 | Figure 6 (`fig5.pdf`) — the leg coloured by the closing hit, from the stored floating-point zooms (`data/s993_zoom_{c4,c3}.npz`, shipped) | `fig_zoom.py` (helper `tg_picture.py`) | `s1091_figsB_zoom.py` (`s993_tg_picture.py`) |
 | Figure 7 (`fig_block.pdf`) — one block of the renormalization, `ϑ = 13/29` | `fig_block.py` | `s1091_figsB_block.py` |
 
+### IV: the staying cells, generated and counted by one Farey tree (since v1.12)
+
+IV's proofs use no computation. `run_tree.py` (*new*) runs the nine scripts below and checks each output against the paper; `run_all.py`
+does not run them. Exact (Fractions) unless marked floating point. Statement numbers are those of IV's version current at v1.12.
+
+| Statement | Script | Research name |
+|---|---|---|
+| Figure 1 (`fig_panel.pdf`; here `figs/tree_panel.pdf`) — every staying cell of the panel: the staying closed cells of the exact atlas with `ℓ ≤ 20` are exactly the cells of Theorems 1–2 with `ℓ ≤ 20` (`28`, `L_1` included); control: the window parity reversed (`10` cells differ) | `tree_fig_panel.py` (engine `tg_atlas.py`) | `s1162_tgIV_panel_fig.py` (`engine/tg_atlas.py`) |
+| Figure 2 (`fig_circle.pdf`; `figs/tree_circle.pdf`) — the proof of Lemma 2.1 at `X = 2047/970`, `θ = 107/970`; at `171` launches of `Z` the arc visits are the Aaronson–Keane walk and `ℓ = 2N + 2 = 2p_X(u_0)` = the exact `T_G` closing hit; control: the wrong start `u_0 = v/2` (`171/171` break) | `tree_fig_circle.py` (engine `tg_atlas.py`) | `s1158_tgIV_circle_fig.py` |
+| Figure 3 (`fig_tree.pdf`; `figs/tree_tree.pdf`) — the tree of Theorem 1: `Z = B ⊔ R(Z) ⊔ T(Z) ⊔ S(Z)` (areas `1/12, 1/12, 1/48, 1/16`), the cells `W(B)` to depth `3` with their Farey edges (labelled for the wide ones, the narrow ones' edges in the caption); the `39` drawn cells with `ℓ ≤ 60`, `X ≤ 6` are atlas cells with Theorem 2.6(iii)'s `ℓ`; panel (c), the rung `(0, 3/5)` and the rescaling between two fibres | `tree_fig_tree.py` (engine `tg_atlas.py`) | `s1069_tg2_tree_fig.py` (its atlas was a cached pickle of `tg_atlas.atlas(1, 2 − 1/6, Lmax = 60)`; the deposit script makes that call) |
+| Figure 4 (`fig_window.pdf`; `figs/tree_window.pdf`) — the window of Theorem 2.6(iv): the `25` drawn cells are staying atlas cells with `ℓ = ℓ(W(B)) + 2`; control: the parity rule reversed (`15/15` words fail) | `tree_fig_window.py` (engine `tg_atlas.py`) | `s1158_tgIV_window_fig.py` |
+| Figure 5 (`fig_farey.pdf`; `figs/tree_farey.pdf`) — Theorem 2.6(ii) and Remark 2.9 (the dual tree) on `0 < X − 1 < 3`: the `147` words ↔ the `147` odd–odd Farey edges with denominators `≤ 15`, each once; both dual vertices of each edge have even denominator | `tree_fig_farey.py` | `s1158_tgIV_farey_fig.py` |
+| Figure 6 (`fig_defect.pdf`; `figs/tree_defect.pdf`) — the descent of Lemma 3.3(iii) for `SSTR(B)`: `(4, 19, 3) → (4, 11, 3) → (3, 4, 3) → (2, 3, 2) → (1, 2, 1)`; on all `3280` words of length `≤ 7`, Lemma 3.3(i) = the rules of Theorem 2.6(iii), the region rule recovers `W`, `δ = 1 + aΥ(a/b)`; control: `S`, `T` swapped (`3272` fail) | `tree_fig_defect.py` | `s1164_tgIV_defect_fig.py` |
+| Lemma 3.3 (the window defect: the innermost-letter recursion against the cells of Theorem 2.6(iii), the bijection with the coprime `a < b`, `a + b` odd, `δ = 1 + aΥ(a/b)` in exact rationals), Lemma 3.4 (`∫Υ/(1 + z) = 1/2`, floating point; control: `80` unaccelerated steps miss), Proposition 3.5 and Theorem 4(ii) (`c_U` from exact sums; `c_Z = 0.29301…`) | `tree_ztail_constant.py` | `s1163_ztail_constant.py` |
+| Remark 5.7 (*The rate, a measurement*) — `400` uniformly distributed `θ`, `L = 50, 200, 800, 3200`: `r log L` with median about `0.55` and interquartile range about `4` at every `L`, median `\|r\|` from `0.33` to `0.19`; control: the normalisation `12/π²` | `tree_count_rate.py` | `s1160_tg_count_rate.py` |
+| Figure 7 (`fig_spikes.pdf`; `figs/tree_spikes.pdf`) — an illustration of Proposition 5.3(i): `N_A(e^{−L})/(L log L)` for three random `θ`, `L ≤ 3000`, by the digit formula of Remark 5.6; labelled blocks `m = 337, 387, 17847`; control: the formula's blocks = the exact rung map's (Lemma 5.1), `56` steps, and a parity-swapped formula differs. The formula reads each rung length off a truncated tail, so its count at one `L` can differ by a block whose length is within `2 %` of `e^{−L}` | `tree_fig_spikes.py` | `s1164_tgIV_spikes_fig.py` |
+
+Not scripted: the proof checks named in IV's source comments (keepers of the research project) are not part of the deposit, and the
+paper cites none of them; Section 1's count at `m = 9` is the companion's (cited there).
+
 Helpers: `limit_census.py` (`s979_limit_census.py`, the exact splitting `split_fans` of the leg at a rational `G`) and
 `lift_check.py` (`s979_lift.py`), the same files as in `irrational_beams/`; `finite_atlas.py` is also the library (`cells_at`,
 `tight_lines`) of most of the figure scripts.
@@ -407,6 +428,6 @@ number of steps (a point whose leg is still open at the cap counts as not finite
 decided). I's census tests even `q` only (odd `q` is never finite, I, Lemma 4.3), and is complete for `q ≤ 128` by its non-finiteness
 certificates; III's one-room-up counts are lower bounds. III's Figure 6 is floating point at generic `G` (the stored data, with an
 exact spot check). Five of the research sources are scratch scripts (an audit's two, three scratch drivers), copied as they ran.
-Not scripted: none of the three papers prints a computed statement without a script here; the proof checks named in the papers'
+Not scripted: none of the four papers prints a computed statement without a script here; the proof checks named in the papers'
 source comments for III's Appendix A (`data/scratch/s1088/block_check.py`, `chain_check.py`) and II's ledger checks are not part of
 the deposit, and no paper cites them.

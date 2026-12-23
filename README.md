@@ -1,7 +1,7 @@
 # Billiards in triangles and polygons — code deposit
 
-Exact-arithmetic code supporting fourteen papers — three on rational right triangles, five on right
-triangles whose angle is an irrational multiple of `π`, three on the limit map of perpendicular beams in right triangles, two on
+Exact-arithmetic code supporting fifteen papers — three on rational right triangles, five on right
+triangles whose angle is an irrational multiple of `π`, four on the limit map of perpendicular beams in right triangles, two on
 rational triangles in general and one on rational polygons:
 
 - **The orphan theorem: degenerate perpendicular orbits in rational right triangles** —
@@ -25,11 +25,13 @@ rational triangles in general and one on rational polygons:
 - **The limit map of perpendicular beams in right triangles II: rooms and the Aaronson–Keane walk** — `tg_limit_map/` (Hexagon, hexagon:2612.01406)
 - **The limit map of perpendicular beams in right triangles III: one continued-fraction rule for the staying finite points on the
   bottom strip of every scale** — `tg_limit_map/` (Hexagon, hexagon:2612.01407)
+- **The limit map of perpendicular beams in right triangles IV: the staying cells, generated and counted by one Farey tree** —
+  `tg_limit_map/` (in preparation)
 
 `MANIFEST.md` maps each script to the statement it supports.
 
 The repository is a small core library (`lib/`) and one directory per paper (the Theorem A note,
-the correspondence paper and the gluing note share `irrational_beams/`, the three limit-map papers `tg_limit_map/`) holding one script per
+the correspondence paper and the gluing note share `irrational_beams/`, the four limit-map papers `tg_limit_map/`) holding one script per
 statement, each named for what it checks.
 
 ```sh
@@ -422,9 +424,10 @@ coincide exactly. `data/certificates_c944.txt` gives the two cylinders' strips, 
 ```sh
 .venv/bin/python tg_limit_map/run_all.py           # every figure and measurement of papers I, II, III (about fifteen minutes)
 .venv/bin/python tg_limit_map/run_all.py --full    # also the whole tower census behind III, Section 5 (about fifteen minutes more)
+.venv/bin/python tg_limit_map/run_tree.py          # every figure and measurement of paper IV (about a minute and a half)
 ```
 
-One directory for three papers, which share the census and the engines: **I** *The limit map of perpendicular beams in right
+One directory for four papers, which share the census and the engines: **I** *The limit map of perpendicular beams in right
 triangles I: the integer atlas and the finite points*, **II** *… II: rooms and the Aaronson–Keane walk* and **III** *… III: one
 continued-fraction rule for the staying finite points on the bottom strip of every scale* (until v1.8 this directory served the one
 paper they were split from, *The limit map of perpendicular beams in right triangles: rooms, scales and finite points*). The papers'
@@ -454,6 +457,13 @@ the script says how often. The one shipped input is `data/s993_zoom_{c4,c3}.npz`
 III's Figure 6 (research names kept; `tg_picture.py`'s `zoom_run` wrote them, and is not run here). `limit_census.py` and
 `lift_check.py` are the same files as in `irrational_beams/`.
 
+**IV** *The limit map of perpendicular beams in right triangles IV: the staying cells, generated and counted by one Farey tree*
+(since v1.12) has its own driver, `run_tree.py`, which `run_all.py` does not call: nine scripts (`tree_*.py`), the research keepers
+copied in the same way, draw IV's seven figures (each with a control that fires; Figure 7 is an illustration in floating point) and
+reproduce its checks of Lemmas 3.3–3.4 and Proposition 3.5 and the measurement of Remark 5.7. One change beyond paths: the research
+figure script behind Figure 3 loaded a cached pickle of the atlas, and `tree_fig_tree.py` makes the call that built it instead.
+Figures go to `figs/tree_*.pdf` (`fig_*.pdf` in IV's source, renamed because `fig_window.pdf` is III's).
+
 ## Layout
 
 ```
@@ -467,7 +477,7 @@ triangles/    the prime-denominator paper
 odd_polygons/ the odd-denominator polygon paper
 irrational_beams/ the Theorem A note, the correspondence paper and the gluing note
 beam_note/    the beam note
-tg_limit_map/ the three limit-map papers (I, II, III)
+tg_limit_map/ the four limit-map papers (I, II, III, IV)
 MANIFEST.md   script → paper statement
 ```
 
