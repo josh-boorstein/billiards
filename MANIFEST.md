@@ -345,6 +345,44 @@ floating-point tracer, which proposes the words), `launch_side.py` (`s960_launch
 ⚠ **Scope.** Remark 5.3's 60-digit traces of the leaves across the boundary at the two angles of Proposition A.1 are numerical
 observations in the note and are not in this directory.
 
+## The panel papers (`beam_panels/`, since v1.13)
+
+Two papers on the finite panels `π/(2m + 2) < α < π/(2m + 1)` share this directory: **CNT** *Perpendicular beams in right triangles:
+for all but countably many acute angles between `π/(2m + 2)` and `π/(2m + 1)`, exactly `m` beams stay in the first pair of levels*
+(in preparation) and **TGT** *Perpendicular beams in right triangles: above `G = ¼`, every staying cell of the limit map has a
+closed-form region in each panel, non-empty exactly from a threshold panel on* (in preparation). Their proofs use no computation;
+this directory draws their figures and reproduces their measurements. The scripts are the research keepers, copied under their
+**research names** (the TGT scripts import each other by name), each with a `[Deposit]` paragraph and `import _setup` (this
+directory on the path, outputs to `data/` and `figs/` here); the figure scripts write `figs/fig_*.pdf`, the file names of the
+papers' sources. Statement numbers are those of the versions current at v1.13.
+
+### CNT: exactly `m` beams stay in the first pair
+
+`run_count.py` (*new*) runs the nine scripts below and checks each output against the paper: **ALL OK, about 2.5 minutes** on one
+core (`s1173_countexc_recheck.py` 131 s, the rest ≤ 8 s each). Arithmetic: `mpmath` at 40 digits (two numbers equal within
+`10⁻²⁵`), `sympy` for the exact certificate and the identity; the lower-half scan and the top check are floating point. Figures 1–5
+reproduce the paper's PDFs byte for byte except `/CreationDate`.
+
+| Statement | Script |
+|---|---|
+| Remark 4.8 and Section 6 item 1 — at `cos 2α = y_k`, `k = 1..12` (`m = 4`), both counts (backward cut orbits under `F`; runs of equal window sequences among `2000` launches) give `2` cells; the invariant set has period `6k + 2` and between `14%` and `16%` of `L × {O}`; control: at `(m, e) = (1, 1.41), (2, 1.6), (4, 1.4), (4, 1.6), (3, 1.37), (5, 1.21), (6, 1.83)` both counts give `m` and nothing is trapped. Also the library (`System`: the map `F` of Lemma 4.1, the cut count, the trapped set) of every other CNT script | `s1171_countexc.py 12` |
+| Section 6 item 1, the exact certificate — `Q_k` irreducible over `ℚ`, `k ≤ 12`; every distance to a window end along the cut orbits reduces modulo `Q_k` to a non-zero polynomial (smallest `0.0101`), the orbits of `u_1` and `u_3` end on each other after `6k + 1` steps (difference `≡ 0`), the periodic displacement after `6k + 2` steps `≡ 0`, no step the return | `s1171_countexc_exact.py` |
+| Table 1 and Section 6 item 2 — the four cells at `(m, e) = (4, 1.1)`: exact right ends (integer combinations of `u_0..u_4`), widths, reflections `4, 8, 10, 6`, labels | `s1171_cells_table.py` |
+| Remark 4.8 and Section 6 items 3–4 — the sharpness scan: `275`, `132`, `74` distinct values of `cos 2α` (`m = 3, 4, 5`), drops at `3`, `2`, `0`; capped cut orbits continued from their state to `5·10⁵` (the two at `m = 5` reach `I` after `55 141` and `69 325` steps); per drop how each cut orbit ends and the trapped set (grid `1000`, `3000` steps; re-checked on a grid of `101` at `5·10⁴`); the `y_k` words `(O_1E_2O_1E_1O_0E_1)^k`, its reversal`^k`, `(E_1O_0E_1O_1E_2O_1)^kE_2O_1` up to rotation, block displacement `d`; `kd + u_1 − u_3 = −2(y + 1)(cubic)` symbolically; controls: `(4, 1.4)` (no collision, nothing trapped), the identity with a changed constant term | `s1173_countexc_recheck.py` |
+| Section 1 (the lower half, measured) and Section 6 item 5 — `m = 2..8`, `e = 0.05..0.95`: grids `4000` and `16 000` agree at `69` of `70` points, the last (`m = 8`, `e = 0.65`) confirmed at `64 000`; between `2` and `m + 1` cells, exactly one leaking; at `m = 8`: `2` for `e < ½`, then `3, 8, 3, 4, 7` | `s1172_lowhalf_scan.py` |
+| Lemma 5.2 (numerical check) and Section 6 item 6 — the common top on `18 240` generated systems, `0` failures; control: random gates, tops differ on `1137` of the `1138` kept (`1140` drawn) | `s1171_top_check.py` |
+| Figure 1 (`fig_unfold.pdf`, also TGT's) — the unfolding and the windows of Section 2; Lemma 2.1 on `20 000` random hits; control: shifted windows fail | `s1169_fig_unfold.py` |
+| Figure 2 (`fig_partitions.pdf`) — the two partitions of `L` at pair `0` and the four cells at `(4, 1.1)`; boundaries = Table 1's ends | `s1171_fig_partitions.py` |
+| Figures 3–5 (`fig_chains.pdf`, `fig_beams.pdf`, `fig_exception.pdf`) — the backward cut chains; the four beams in `T` (hits on `L_1` = Table 1); the exception at `y_1` (four trapped pieces per stage, `u_1` runs into `u_3` after six steps) | `s1172_figs.py` |
+
+Research history of items 3–5 (not needed to run them): the scan first ran as `s1171_lowdeg_scan.py` without de-duplication by
+value, and the drops were classified by `s1172_countexc_classify.py` with two scratch re-checks; `s1173_countexc_recheck.py` replaces
+all three. Its re-check grid is `101`, not `100`: at `(4 + 2√6)/11` the 100-point midpoint grid is resonant (every point "trapped" at
+any cap, against `0.67` on grids of `101`, `300`, `500`, `1000`). `s1172_lowhalf_scan.py`'s `64 000` confirmation is part of the script
+since v1.13 (it ran by hand before).
+
+---
+
 ## The limit-map papers (`tg_limit_map/`)
 
 Four papers share this directory (and its census and engines): **I** *The limit map of perpendicular beams in right triangles I:

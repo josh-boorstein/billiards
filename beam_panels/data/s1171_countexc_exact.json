@@ -1,0 +1,446 @@
+[
+ {
+  "k": 1,
+  "m": 4,
+  "e": 1.4182333431280036,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 7,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 7,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.10252751233088052,
+  "periodic": {
+   "period": 8,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0012131532423717707,
+   "trapped_O_fraction": 0.16
+  }
+ },
+ {
+  "k": 2,
+  "m": 4,
+  "e": 1.3687497888072764,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 13,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 13,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.05593548232796187,
+  "periodic": {
+   "period": 14,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0021560808874644954,
+   "trapped_O_fraction": 0.1525
+  }
+ },
+ {
+  "k": 3,
+  "m": 4,
+  "e": 1.3503097737486318,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 19,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 19,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.038459644631426586,
+  "periodic": {
+   "period": 20,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.005304152230283827,
+   "trapped_O_fraction": 0.1425
+  }
+ },
+ {
+  "k": 4,
+  "m": 4,
+  "e": 1.3406752837894031,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 25,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 25,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.02930436067904328,
+  "periodic": {
+   "period": 26,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0008235216776537308,
+   "trapped_O_fraction": 0.1425
+  }
+ },
+ {
+  "k": 5,
+  "m": 4,
+  "e": 1.3347546487360966,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 31,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 31,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.023669837776617447,
+  "periodic": {
+   "period": 32,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0036633989642356193,
+   "trapped_O_fraction": 0.135
+  }
+ },
+ {
+  "k": 6,
+  "m": 4,
+  "e": 1.3307474530408494,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 37,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 37,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.019852668885750723,
+  "periodic": {
+   "period": 38,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.003421118930123219,
+   "trapped_O_fraction": 0.14
+  }
+ },
+ {
+  "k": 7,
+  "m": 4,
+  "e": 1.3278551448379057,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 43,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 43,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.01709570161740485,
+  "periodic": {
+   "period": 44,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0013812886704691867,
+   "trapped_O_fraction": 0.1425
+  }
+ },
+ {
+  "k": 8,
+  "m": 4,
+  "e": 1.325669263808985,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 49,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 49,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.015011094682507746,
+  "periodic": {
+   "period": 50,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.004888240737844596,
+   "trapped_O_fraction": 0.125
+  }
+ },
+ {
+  "k": 9,
+  "m": 4,
+  "e": 1.3239591650235962,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 55,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 55,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.013379619716645757,
+  "periodic": {
+   "period": 56,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0009433946992182503,
+   "trapped_O_fraction": 0.14
+  }
+ },
+ {
+  "k": 10,
+  "m": 4,
+  "e": 1.322584755017742,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 61,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 61,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.012068013653176838,
+  "periodic": {
+   "period": 62,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0031473940377136508,
+   "trapped_O_fraction": 0.14
+  }
+ },
+ {
+  "k": 11,
+  "m": 4,
+  "e": 1.3214560251766665,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 67,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 67,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.010990603929942245,
+  "periodic": {
+   "period": 68,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0049577577758273435,
+   "trapped_O_fraction": 0.1375
+  }
+ },
+ {
+  "k": 12,
+  "m": 4,
+  "e": 1.3205125057099496,
+  "Q_irreducible": true,
+  "cuts": [
+   {
+    "cut": 3,
+    "stage": "O",
+    "fate": "connection to u_1",
+    "steps": 73,
+    "certified": true
+   },
+   {
+    "cut": 0,
+    "stage": "E",
+    "fate": "enters I",
+    "steps": 3,
+    "certified": true
+   },
+   {
+    "cut": 1,
+    "stage": "E",
+    "fate": "connection to u_3",
+    "steps": 73,
+    "certified": true
+   }
+  ],
+  "min_margin": 0.010089805431856037,
+  "periodic": {
+   "period": 74,
+   "returns_to_identity_exactly": true,
+   "uses_return_rule": false,
+   "itinerary_margin": 0.0036185091376985164,
+   "trapped_O_fraction": 0.1425
+  }
+ }
+]

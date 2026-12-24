@@ -1,0 +1,460 @@
+{
+ "rows": [
+  {
+   "k": 1,
+   "y": 0.7856007112740608,
+   "m": 4,
+   "e": 1.4182333431280036,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.205055024661761,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 7
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5712014225481217,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 7
+    }
+   ],
+   "O_fraction_trapped": 0.156,
+   "period": 8,
+   "O_measure_trapped": 0.40796575154170417,
+   "period_predicted": 8
+  },
+  {
+   "k": 2,
+   "y": 0.7834156529724442,
+   "m": 4,
+   "e": 1.3687497888072764,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1678064469838856,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 13
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5668313059448886,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 13
+    }
+   ],
+   "O_fraction_trapped": 0.15,
+   "period": 14,
+   "O_measure_trapped": 0.39704944321562946,
+   "period_predicted": 14
+  },
+  {
+   "k": 3,
+   "y": 0.7825929651492123,
+   "m": 4,
+   "e": 1.3503097737486318,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1538385785257064,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 19
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5651859302984246,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 19
+    }
+   ],
+   "O_fraction_trapped": 0.145,
+   "period": 20,
+   "O_measure_trapped": 0.38553006205359797,
+   "period_predicted": 20
+  },
+  {
+   "k": 4,
+   "y": 0.7821612907013782,
+   "m": 4,
+   "e": 1.3406752837894031,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1465218033952165,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 25
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5643225814027564,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 25
+    }
+   ],
+   "O_fraction_trapped": 0.143,
+   "period": 26,
+   "O_measure_trapped": 0.3810954163665469,
+   "period_predicted": 26
+  },
+  {
+   "k": 5,
+   "y": 0.7818953870633099,
+   "m": 4,
+   "e": 1.3347546487360966,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1420190266597046,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 31
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5637907741266197,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 31
+    }
+   ],
+   "O_fraction_trapped": 0.143,
+   "period": 32,
+   "O_measure_trapped": 0.3816377031390032,
+   "period_predicted": 32
+  },
+  {
+   "k": 6,
+   "y": 0.7817151461745038,
+   "m": 4,
+   "e": 1.3307474530408494,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.138968682200255,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 37
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5634302923490075,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 37
+    }
+   ],
+   "O_fraction_trapped": 0.142,
+   "period": 38,
+   "O_measure_trapped": 0.37933322090936133,
+   "period_predicted": 38
+  },
+  {
+   "k": 7,
+   "y": 0.7815849152953285,
+   "m": 4,
+   "e": 1.3278551448379057,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.136765612939239,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 43
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.563169830590657,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 43
+    }
+   ],
+   "O_fraction_trapped": 0.139,
+   "period": 44,
+   "O_measure_trapped": 0.3715764622355016,
+   "period_predicted": 44
+  },
+  {
+   "k": 8,
+   "y": 0.7814864162280957,
+   "m": 4,
+   "e": 1.325669263808985,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1350998521425697,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 49
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5629728324561913,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 49
+    }
+   ],
+   "O_fraction_trapped": 0.15,
+   "period": 50,
+   "O_measure_trapped": 0.40119161271368603,
+   "period_predicted": 50
+  },
+  {
+   "k": 9,
+   "y": 0.7814093108306882,
+   "m": 4,
+   "e": 1.3239591650235962,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1337961971664576,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 55
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5628186216613766,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 55
+    }
+   ],
+   "O_fraction_trapped": 0.14,
+   "period": 56,
+   "O_measure_trapped": 0.37459868599774776,
+   "period_predicted": 56
+  },
+  {
+   "k": 10,
+   "y": 0.7813473119034836,
+   "m": 4,
+   "e": 1.322584755017742,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1327481501849452,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 61
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5626946238069674,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 61
+    }
+   ],
+   "O_fraction_trapped": 0.14,
+   "period": 62,
+   "O_measure_trapped": 0.37472178155104896,
+   "period_predicted": 62
+  },
+  {
+   "k": 11,
+   "y": 0.7812963760394558,
+   "m": 4,
+   "e": 1.3214560251766665,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.131887247159307,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 67
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5625927520789116,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 67
+    }
+   ],
+   "O_fraction_trapped": 0.14,
+   "period": 68,
+   "O_measure_trapped": 0.3748228625674849,
+   "period_predicted": 68
+  },
+  {
+   "k": 12,
+   "y": 0.7812537846495137,
+   "m": 4,
+   "e": 1.3205125057099496,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "cuts": [
+    {
+     "cut": 2.1311674706141286,
+     "stage": "O",
+     "fate": "partition point",
+     "steps": 73
+    },
+    {
+     "cut": 1.0,
+     "stage": "E",
+     "fate": "boundary",
+     "steps": 3
+    },
+    {
+     "cut": 2.5625075692990276,
+     "stage": "E",
+     "fate": "partition point",
+     "steps": 73
+    }
+   ],
+   "O_fraction_trapped": 0.14,
+   "period": 74,
+   "O_measure_trapped": 0.37490734995743774,
+   "period_predicted": 74
+  }
+ ],
+ "controls": [
+  {
+   "m": 1,
+   "e": 1.41,
+   "cells_cuts": 1,
+   "cells_grid_runs": 1,
+   "grid_trapped_launches": 0,
+   "O_fraction_trapped": 0.0
+  },
+  {
+   "m": 2,
+   "e": 1.6,
+   "cells_cuts": 2,
+   "cells_grid_runs": 2,
+   "grid_trapped_launches": 0,
+   "O_fraction_trapped": 0.0
+  },
+  {
+   "m": 4,
+   "e": 1.4,
+   "cells_cuts": 4,
+   "cells_grid_runs": 4,
+   "grid_trapped_launches": 0,
+   "O_fraction_trapped": 0.0
+  },
+  {
+   "m": 4,
+   "e": 1.6,
+   "cells_cuts": 4,
+   "cells_grid_runs": 4,
+   "grid_trapped_launches": 0,
+   "O_fraction_trapped": 0.0
+  },
+  {
+   "m": 3,
+   "e": 1.37,
+   "cells_cuts": 3,
+   "cells_grid_runs": 3,
+   "grid_trapped_launches": 0,
+   "O_fraction_trapped": 0.0
+  },
+  {
+   "m": 5,
+   "e": 1.21,
+   "cells_cuts": 5,
+   "cells_grid_runs": 5,
+   "grid_trapped_launches": 0,
+   "O_fraction_trapped": 0.0
+  },
+  {
+   "m": 6,
+   "e": 1.83,
+   "cells_cuts": 6,
+   "cells_grid_runs": 6,
+   "grid_trapped_launches": 0,
+   "O_fraction_trapped": 0.0
+  }
+ ],
+ "N_grid": 2000,
+ "dps": 40
+}

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below, together with the paper it supports."
 type: software
-title: "Billiards in triangles: code deposit for fifteen papers"
+title: "Billiards in triangles: code deposit for sixteen papers"
 abstract: >-
   Exact-arithmetic code supporting fifteen papers on billiards in triangles and polygons: The orphan
   theorem; The necklace of a rational right triangle; No arrivals; Non-perpendicular

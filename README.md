@@ -1,8 +1,8 @@
 # Billiards in triangles and polygons — code deposit
 
-Exact-arithmetic code supporting fifteen papers — three on rational right triangles, five on right
-triangles whose angle is an irrational multiple of `π`, four on the limit map of perpendicular beams in right triangles, two on
-rational triangles in general and one on rational polygons:
+Exact-arithmetic code supporting sixteen papers — three on rational right triangles, five on right
+triangles whose angle is an irrational multiple of `π`, four on the limit map of perpendicular beams in right triangles, one on
+the beams of a fixed panel of angles, two on rational triangles in general and one on rational polygons:
 
 - **The orphan theorem: degenerate perpendicular orbits in rational right triangles** —
   `lib/` + `orphan/` (Hexagon, hexagon:2611.00191)
@@ -27,11 +27,14 @@ rational triangles in general and one on rational polygons:
   bottom strip of every scale** — `tg_limit_map/` (Hexagon, hexagon:2612.01407)
 - **The limit map of perpendicular beams in right triangles IV: the staying cells, generated and counted by one Farey tree** —
   `tg_limit_map/` (Hexagon, hexagon:2612.06574)
+- **Perpendicular beams in right triangles: for all but countably many acute angles between π/(2m + 2) and π/(2m + 1), exactly m
+  beams stay in the first pair of levels** — `beam_panels/` (in preparation)
 
 `MANIFEST.md` maps each script to the statement it supports.
 
 The repository is a small core library (`lib/`) and one directory per paper (the Theorem A note,
-the correspondence paper and the gluing note share `irrational_beams/`, the four limit-map papers `tg_limit_map/`) holding one script per
+the correspondence paper and the gluing note share `irrational_beams/`, the four limit-map papers `tg_limit_map/`, the panel papers
+`beam_panels/`) holding one script per
 statement, each named for what it checks.
 
 ```sh
@@ -464,6 +467,23 @@ reproduce its checks of Lemmas 3.3–3.4 and Proposition 3.5 and the measurement
 figure script behind Figure 3 loaded a cached pickle of the atlas, and `tree_fig_tree.py` makes the call that built it instead.
 Figures go to `figs/tree_*.pdf` (`fig_*.pdf` in IV's source, renamed because `fig_window.pdf` is III's).
 
+## The panel papers: `beam_panels/` (since v1.13)
+
+```sh
+.venv/bin/python beam_panels/run_count.py         # every figure, table and measurement of CNT (about two and a half minutes)
+```
+
+**CNT** *Perpendicular beams in right triangles: for all but countably many acute angles between `π/(2m + 2)` and `π/(2m + 1)`,
+exactly `m` beams stay in the first pair of levels*. Its proofs use no computation; `run_count.py` runs nine scripts and checks each
+output against the paper: the exceptions of Remark 4.8 at `cos 2α = y_k` (two counts in `40`-digit arithmetic, and an exact
+certificate in `ℚ(y_k)`), Table 1, the sharpness scan and the `y_k` words (items 3–4 of Section 6), the lower half (Section 1),
+the numerical check of Lemma 5.2, and Figures 1–5, each with a control that fires. The scripts are the research keepers, copied
+under their research names (the directory's second paper imports its modules by name), with a first docstring paragraph naming the
+paper, the statement and the research file, `import _setup` (this directory on the path) and their output paths (records to
+`beam_panels/data/`, figures to `beam_panels/figs/` under the file names of the paper's source). One script,
+`s1173_countexc_recheck.py`, was written for the deposit: it replaces a scan, a classification and two scratch re-checks of the
+research project (MANIFEST).
+
 ## Layout
 
 ```
@@ -478,6 +498,7 @@ odd_polygons/ the odd-denominator polygon paper
 irrational_beams/ the Theorem A note, the correspondence paper and the gluing note
 beam_note/    the beam note
 tg_limit_map/ the four limit-map papers (I, II, III, IV)
+beam_panels/  the panel papers (CNT)
 MANIFEST.md   script → paper statement
 ```
 

@@ -1,0 +1,424 @@
+{
+ "scan": {
+  "3": {
+   "angle_keys": 337,
+   "distinct_values": 275,
+   "rows": [
+    {
+     "cos2a": "(-1+sqrt13)/4",
+     "e": 1.2942888031800046,
+     "count_cap2e4": 1,
+     "count": 1,
+     "cuts": [
+      "u2:partition point(u0)@3",
+      "u0:partition point(u2)@3"
+     ],
+     "runs": {},
+     "trapped_3000_N1000": {
+      "N": 1000,
+      "cap": 3000,
+      "fraction": 0.302,
+      "period": 4
+     },
+     "trapped_5e4_N101": {
+      "N": 101,
+      "cap": 50000,
+      "fraction": 0.297029702970297,
+      "period": 4
+     }
+    },
+    {
+     "cos2a": "(-1+3sqrt3)/6",
+     "e": 1.8905109207353883,
+     "count_cap2e4": 2,
+     "count": 2,
+     "cuts": [
+      "u2:partition point(u2)@40",
+      "u0:boundary@19"
+     ],
+     "runs": {},
+     "trapped_3000_N1000": {
+      "N": 1000,
+      "cap": 3000,
+      "fraction": 0.0,
+      "period": null
+     },
+     "trapped_5e4_N101": {
+      "N": 101,
+      "cap": 50000,
+      "fraction": 0.0,
+      "period": null
+     }
+    },
+    {
+     "cos2a": "7/10",
+     "e": 1.8994148202669094,
+     "count_cap2e4": 1,
+     "count": 1,
+     "cuts": [
+      "u2:partition point(u0)@21",
+      "u0:partition point(u2)@21"
+     ],
+     "runs": {},
+     "trapped_3000_N1000": {
+      "N": 1000,
+      "cap": 3000,
+      "fraction": 0.294,
+      "period": 22
+     },
+     "trapped_5e4_N101": {
+      "N": 101,
+      "cap": 50000,
+      "fraction": 0.297029702970297,
+      "period": 22
+     }
+    }
+   ],
+   "drops": 3
+  },
+  "4": {
+   "angle_keys": 163,
+   "distinct_values": 132,
+   "rows": [
+    {
+     "cos2a": "sqrt10/4",
+     "e": 1.5335842454313553,
+     "count_cap2e4": 2,
+     "count": 2,
+     "cuts": [
+      "u3:boundary@4",
+      "u0:partition point(u1)@8",
+      "u1:partition point(u0)@8"
+     ],
+     "runs": {},
+     "trapped_3000_N1000": {
+      "N": 1000,
+      "cap": 3000,
+      "fraction": 0.128,
+      "period": 8
+     },
+     "trapped_5e4_N101": {
+      "N": 101,
+      "cap": 50000,
+      "fraction": 0.12871287128712872,
+      "period": 8
+     }
+    },
+    {
+     "cos2a": "(4+2sqrt6)/11",
+     "e": 1.9994893823882791,
+     "count_cap2e4": 2,
+     "count": 2,
+     "cuts": [
+      "u3:boundary@4050",
+      "u0:cap@500000",
+      "u1:cap@500000"
+     ],
+     "runs": {
+      "u0": [
+       [
+        20000,
+        "cap"
+       ],
+       [
+        500000,
+        "cap"
+       ]
+      ],
+      "u1": [
+       [
+        20000,
+        "cap"
+       ],
+       [
+        500000,
+        "cap"
+       ]
+      ]
+     },
+     "trapped_3000_N1000": {
+      "N": 1000,
+      "cap": 3000,
+      "fraction": 0.67,
+      "period": 8104
+     },
+     "trapped_5e4_N101": {
+      "N": 101,
+      "cap": 50000,
+      "fraction": 0.5346534653465347,
+      "period": null
+     }
+    }
+   ],
+   "drops": 2
+  },
+  "5": {
+   "angle_keys": 94,
+   "distinct_values": 74,
+   "rows": [
+    {
+     "cos2a": "(5+sqrt7)/9",
+     "e": 1.306660788732759,
+     "count_cap2e4": 4,
+     "count": 5,
+     "cuts": [
+      "u3:boundary@178",
+      "u4:boundary@2",
+      "u0:boundary@67",
+      "u1:boundary@69325"
+     ],
+     "runs": {
+      "u1": [
+       [
+        20000,
+        "cap"
+       ],
+       [
+        500000,
+        "boundary"
+       ]
+      ]
+     },
+     "trapped_3000_N1000": {
+      "N": 1000,
+      "cap": 3000,
+      "fraction": 0.071,
+      "period": null
+     },
+     "trapped_5e4_N101": {
+      "N": 101,
+      "cap": 50000,
+      "fraction": 0.019801980198019802,
+      "period": null
+     }
+    },
+    {
+     "cos2a": "(-1+3sqrt10)/10",
+     "e": 1.2742202432335794,
+     "count_cap2e4": 4,
+     "count": 5,
+     "cuts": [
+      "u3:boundary@16",
+      "u4:boundary@2",
+      "u0:boundary@55141",
+      "u1:boundary@6127"
+     ],
+     "runs": {
+      "u0": [
+       [
+        20000,
+        "cap"
+       ],
+       [
+        500000,
+        "boundary"
+       ]
+      ]
+     },
+     "trapped_3000_N1000": {
+      "N": 1000,
+      "cap": 3000,
+      "fraction": 0.179,
+      "period": null
+     },
+     "trapped_5e4_N101": {
+      "N": 101,
+      "cap": 50000,
+      "fraction": 0.009900990099009901,
+      "period": null
+     }
+    }
+   ],
+   "drops": 0
+  }
+ },
+ "words": {
+  "k": {
+   "1": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@7",
+    "u3": "u3:partition point(u1)@7",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 8,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 2.2958874039497803e-40
+   },
+   "2": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@13",
+    "u3": "u3:partition point(u1)@13",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 14,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 0.0
+   },
+   "3": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@19",
+    "u3": "u3:partition point(u1)@19",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 20,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 2.7550648847397363e-40
+   },
+   "4": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@25",
+    "u3": "u3:partition point(u1)@25",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 26,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 2.2958874039497803e-40
+   },
+   "5": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@31",
+    "u3": "u3:partition point(u1)@31",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 32,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 7.346839692639297e-40
+   },
+   "6": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@37",
+    "u3": "u3:partition point(u1)@37",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 38,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 4.591774807899561e-41
+   },
+   "7": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@43",
+    "u3": "u3:partition point(u1)@43",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 44,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 4.5917748078995606e-40
+   },
+   "8": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@49",
+    "u3": "u3:partition point(u1)@49",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 50,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 5.969307250269429e-40
+   },
+   "9": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@55",
+    "u3": "u3:partition point(u1)@55",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 56,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 1.3775324423698682e-40
+   },
+   "10": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@61",
+    "u3": "u3:partition point(u1)@61",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 62,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 2.2958874039497803e-40
+   },
+   "11": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@67",
+    "u3": "u3:partition point(u1)@67",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 68,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 1.3775324423698682e-40
+   },
+   "12": {
+    "u1_word_is_Bk": true,
+    "u3_word_is_Brev_k": true,
+    "u1": "u1:partition point(u3)@73",
+    "u3": "u3:partition point(u1)@73",
+    "u0": "u0:boundary@3",
+    "collide_6k1": true,
+    "u0_enters_I": true,
+    "cells": 2,
+    "period": 74,
+    "period_6k2": true,
+    "periodic_word_ok": true,
+    "block_disp_err": 1.1020259538958945e-39
+   }
+  },
+  "words_ok": true,
+  "identity": true,
+  "identity_control_fires": true
+ },
+ "control": {
+  "cuts": [
+   "u3:boundary@10",
+   "u0:boundary@3",
+   "u1:boundary@21"
+  ],
+  "trapped": {
+   "N": 101,
+   "cap": 3000,
+   "fraction": 0.0,
+   "period": null
+  },
+  "fires": true
+ }
+}
