@@ -1,7 +1,7 @@
 # Billiards in triangles and polygons — code deposit
 
-Exact-arithmetic code supporting sixteen papers — three on rational right triangles, five on right
-triangles whose angle is an irrational multiple of `π`, four on the limit map of perpendicular beams in right triangles, one on
+Exact-arithmetic code supporting seventeen papers — three on rational right triangles, five on right
+triangles whose angle is an irrational multiple of `π`, four on the limit map of perpendicular beams in right triangles, two on
 the beams of a fixed panel of angles, two on rational triangles in general and one on rational polygons:
 
 - **The orphan theorem: degenerate perpendicular orbits in rational right triangles** —
@@ -29,6 +29,8 @@ the beams of a fixed panel of angles, two on rational triangles in general and o
   `tg_limit_map/` (Hexagon, hexagon:2612.06574)
 - **Perpendicular beams in right triangles: for all but countably many acute angles between π/(2m + 2) and π/(2m + 1), exactly m
   beams stay in the first pair of levels** — `beam_panels/` (in preparation)
+- **Perpendicular beams in right triangles: above G = 1/4, every staying cell of the limit map has a closed-form region in each
+  panel, non-empty exactly from a threshold panel on** — `beam_panels/` (in preparation)
 
 `MANIFEST.md` maps each script to the statement it supports.
 
@@ -471,6 +473,8 @@ Figures go to `figs/tree_*.pdf` (`fig_*.pdf` in IV's source, renamed because `fi
 
 ```sh
 .venv/bin/python beam_panels/run_count.py         # every figure, table and measurement of CNT (about two and a half minutes)
+.venv/bin/python beam_panels/run_tgt.py           # every figure, table and measurement of TGT (about fifteen minutes)
+.venv/bin/python beam_panels/run_tgt.py --full    # also re-runs its three long scripts (about 1 h 40 min more)
 ```
 
 **CNT** *Perpendicular beams in right triangles: for all but countably many acute angles between `π/(2m + 2)` and `π/(2m + 1)`,
@@ -483,6 +487,13 @@ paper, the statement and the research file, `import _setup` (this directory on t
 `beam_panels/data/`, figures to `beam_panels/figs/` under the file names of the paper's source). One script,
 `s1173_countexc_recheck.py`, was written for the deposit: it replaces a scan, a classification and two scratch re-checks of the
 research project (MANIFEST).
+
+**TGT** *Perpendicular beams in right triangles: above `G = ¼`, every staying cell of the limit map has a closed-form region
+in each panel, non-empty exactly from a threshold panel on*. `run_tgt.py` runs 24 scripts (58 check lines): Figures 1–7, Tables
+2–5 and every measured remark, each against the printed figures, with controls. Its scripts import 29 library modules of the research
+project under their names (the billiard propagation, the limit calculus, the word regions and pair systems; `numba`). Three long
+scripts (about 27, 35 and 40 minutes) are checked against their shipped records unless `--full` is given. Six scripts were written
+for the deposit, five of them promoting scratch runs of the research project (MANIFEST).
 
 ## Layout
 
@@ -498,7 +509,7 @@ odd_polygons/ the odd-denominator polygon paper
 irrational_beams/ the Theorem A note, the correspondence paper and the gluing note
 beam_note/    the beam note
 tg_limit_map/ the four limit-map papers (I, II, III, IV)
-beam_panels/  the panel papers (CNT)
+beam_panels/  the panel papers (CNT, TGT)
 MANIFEST.md   script → paper statement
 ```
 

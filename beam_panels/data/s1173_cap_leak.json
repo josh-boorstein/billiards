@@ -1,0 +1,26 @@
+{
+ "leak": {
+  "m": 3,
+  "e": 1.2,
+  "a": -0.1,
+  "b": 0.0,
+  "launch_index": 45,
+  "launch": 1.328344399912543,
+  "f0": 1.256686558739828,
+  "L0": 1.3511804152313205,
+  "word": "ZZZZZZZZZZU",
+  "token": "U",
+  "labels": [
+   2.0,
+   3.9
+  ],
+  "half_N": 3.6,
+  "swapped": true
+ },
+ "control": {
+  "m": 3,
+  "e": 1.2,
+  "generated_pairs": 10,
+  "leaking": 0
+ }
+}

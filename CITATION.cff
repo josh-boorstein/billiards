@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite it as below, together with the paper it supports."
 type: software
-title: "Billiards in triangles: code deposit for sixteen papers"
+title: "Billiards in triangles: code deposit for seventeen papers"
 abstract: >-
   Exact-arithmetic code supporting fifteen papers on billiards in triangles and polygons: The orphan
   theorem; The necklace of a rational right triangle; No arrivals; Non-perpendicular
@@ -15,8 +15,8 @@ authors:
   - family-names: Boorstein
     given-names: Joshua
     orcid: "https://orcid.org/0009-0007-1291-2321"
-version: "v1.12"
-date-released: "2026-12-23"
+version: "v1.13"
+date-released: "2026-12-24"
 license: MIT
 repository-code: "https://github.com/josh-boorstein/billiards"
 keywords:
