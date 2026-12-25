@@ -28,7 +28,7 @@ the beams of a fixed panel of angles, two on rational triangles in general and o
 - **The limit map of perpendicular beams in right triangles IV: the staying cells, generated and counted by one Farey tree** —
   `tg_limit_map/` (Hexagon, hexagon:2612.06574)
 - **Perpendicular beams in right triangles: for all but countably many acute angles between π/(2m + 2) and π/(2m + 1), exactly m
-  beams stay in the first pair of levels** — `beam_panels/` (in preparation)
+  beams stay in the first pair of levels** — `beam_panels/` (Hexagon, hexagon:2612.07487)
 - **Perpendicular beams in right triangles: above G = 1/4, every staying cell of the limit map has a closed-form region in each
   panel, non-empty exactly from a threshold panel on** — `beam_panels/` (in preparation)
 

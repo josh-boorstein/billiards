@@ -349,7 +349,7 @@ observations in the note and are not in this directory.
 
 Two papers on the finite panels `π/(2m + 2) < α < π/(2m + 1)` share this directory: **CNT** *Perpendicular beams in right triangles:
 for all but countably many acute angles between `π/(2m + 2)` and `π/(2m + 1)`, exactly `m` beams stay in the first pair of levels*
-(in preparation) and **TGT** *Perpendicular beams in right triangles: above `G = ¼`, every staying cell of the limit map has a
+(Hexagon, hexagon:2612.07487) and **TGT** *Perpendicular beams in right triangles: above `G = ¼`, every staying cell of the limit map has a
 closed-form region in each panel, non-empty exactly from a threshold panel on* (in preparation). Their proofs use no computation;
 this directory draws their figures and reproduces their measurements. The scripts are the research keepers, copied under their
 **research names** (the TGT scripts import each other by name), each with a `[Deposit]` paragraph and `import _setup` (this
